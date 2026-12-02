@@ -27,10 +27,10 @@
 "variant_id": "46739541164357",
 "sku": "5740007809514",
 "barcode": "5740007809514",
-"shopify_qty": 609,
+"shopify_qty": 605,
 "unit_cost": 160.5,
 "levels": {
-"Stockgroup": 609
+"Stockgroup": 605
 },
 "ean": "5740007809514",
 "components": null
@@ -45,10 +45,10 @@
 "variant_id": "46739541229893",
 "sku": "5740007809538",
 "barcode": "5740007809538",
-"shopify_qty": 376,
+"shopify_qty": 375,
 "unit_cost": 160.5,
 "levels": {
-"Stockgroup": 376
+"Stockgroup": 375
 },
 "ean": "5740007809538",
 "components": null
@@ -63,10 +63,10 @@
 "variant_id": "46739541262661",
 "sku": "5740007809552",
 "barcode": "5740007809552",
-"shopify_qty": 441,
+"shopify_qty": 438,
 "unit_cost": 160.5,
 "levels": {
-"Stockgroup": 441
+"Stockgroup": 438
 },
 "ean": "5740007809552",
 "components": null
@@ -81,10 +81,10 @@
 "variant_id": "46739541295429",
 "sku": "5740007809576",
 "barcode": "5740007809576",
-"shopify_qty": 268,
+"shopify_qty": 264,
 "unit_cost": 100.32,
 "levels": {
-"Stockgroup": 268
+"Stockgroup": 264
 },
 "ean": "5740007809576",
 "components": null
@@ -99,10 +99,10 @@
 "variant_id": "46741755429189",
 "sku": "5740007812583",
 "barcode": "5740007812583",
-"shopify_qty": 2007,
+"shopify_qty": 1991,
 "unit_cost": 112.2,
 "levels": {
-"Stockgroup": 2007
+"Stockgroup": 1991
 },
 "ean": "5740007812583",
 "components": null
@@ -117,10 +117,10 @@
 "variant_id": "46741789245765",
 "sku": "5740007812569",
 "barcode": "5740007812569",
-"shopify_qty": 1439,
+"shopify_qty": 1411,
 "unit_cost": 135.03,
 "levels": {
-"Stockgroup": 1439
+"Stockgroup": 1411
 },
 "ean": "5740007812569",
 "components": null
@@ -135,10 +135,10 @@
 "variant_id": "46739541852485",
 "sku": "5740007809859",
 "barcode": "5740007809859",
-"shopify_qty": 663,
+"shopify_qty": 656,
 "unit_cost": 179.77,
 "levels": {
-"Stockgroup": 663
+"Stockgroup": 656
 },
 "ean": "5740007809859",
 "components": null
@@ -153,10 +153,10 @@
 "variant_id": "46741385740613",
 "sku": "5740007809873",
 "barcode": "5740007809873",
-"shopify_qty": 1966,
+"shopify_qty": 1956,
 "unit_cost": 125.21,
 "levels": {
-"Stockgroup": 1966
+"Stockgroup": 1956
 },
 "ean": "5740007809873",
 "components": null
@@ -171,10 +171,10 @@
 "variant_id": "46741529362757",
 "sku": "5740007809897",
 "barcode": "5740007809897",
-"shopify_qty": 1689,
+"shopify_qty": 1674,
 "unit_cost": 150.11,
 "levels": {
-"Stockgroup": 1689
+"Stockgroup": 1674
 },
 "ean": "5740007809897",
 "components": null
@@ -189,10 +189,10 @@
 "variant_id": "46741562589509",
 "sku": "5740007809910",
 "barcode": "5740007809910",
-"shopify_qty": 1475,
+"shopify_qty": 1468,
 "unit_cost": 200.64,
 "levels": {
-"Stockgroup": 1475
+"Stockgroup": 1468
 },
 "ean": "5740007809910",
 "components": null
@@ -207,10 +207,10 @@
 "variant_id": "46741683700037",
 "sku": "5740007809934",
 "barcode": "5740007809934",
-"shopify_qty": 956,
+"shopify_qty": 945,
 "unit_cost": 89.57,
 "levels": {
-"Stockgroup": 956
+"Stockgroup": 945
 },
 "ean": "5740007809934",
 "components": null
@@ -225,10 +225,10 @@
 "variant_id": "46739542212933",
 "sku": "5740007809996",
 "barcode": "5740007809996",
-"shopify_qty": 2088,
+"shopify_qty": 2084,
 "unit_cost": 159.68,
 "levels": {
-"Stockgroup": 2088
+"Stockgroup": 2084
 },
 "ean": "5740007809996",
 "components": null
@@ -243,10 +243,10 @@
 "variant_id": "47651014082885",
 "sku": "5740007814440",
 "barcode": "5740007814440",
-"shopify_qty": 1837,
+"shopify_qty": 1827,
 "unit_cost": 96.28,
 "levels": {
-"Stockgroup": 1837
+"Stockgroup": 1827
 },
 "ean": "5740007814440",
 "components": null
@@ -261,10 +261,10 @@
 "variant_id": "46835527254341",
 "sku": "5740007810473",
 "barcode": "5740007810473",
-"shopify_qty": 286,
+"shopify_qty": 284,
 "unit_cost": 60.0,
 "levels": {
-"Stockgroup": 286
+"Stockgroup": 284
 },
 "ean": "5740007810473",
 "components": null
@@ -297,10 +297,10 @@
 "variant_id": "46835527319877",
 "sku": "5740007810398",
 "barcode": "5740007810398",
-"shopify_qty": 999,
+"shopify_qty": 997,
 "unit_cost": 24.0,
 "levels": {
-"Stockgroup": 999
+"Stockgroup": 997
 },
 "ean": "5740007810398",
 "components": null
@@ -333,7 +333,7 @@
 "variant_id": "47027956187461",
 "sku": "",
 "barcode": null,
-"shopify_qty": 956,
+"shopify_qty": 945,
 "unit_cost": 201.94,
 "levels": {
 "Stockgroup": null
@@ -351,7 +351,7 @@
 "variant_id": "47027978568005",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1439,
+"shopify_qty": 1411,
 "unit_cost": 246.34,
 "levels": {
 "Stockgroup": null
@@ -369,7 +369,7 @@
 "variant_id": "47028042989893",
 "sku": "",
 "barcode": null,
-"shopify_qty": 956,
+"shopify_qty": 945,
 "unit_cost": 335.91,
 "levels": {
 "Stockgroup": null
@@ -387,7 +387,7 @@
 "variant_id": "47028047937861",
 "sku": "",
 "barcode": null,
-"shopify_qty": 663,
+"shopify_qty": 656,
 "unit_cost": 515.08,
 "levels": {
 "Stockgroup": null
@@ -405,7 +405,7 @@
 "variant_id": "47028055966021",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1837,
+"shopify_qty": 1827,
 "unit_cost": 221.49,
 "levels": {
 "Stockgroup": null
@@ -423,7 +423,7 @@
 "variant_id": "47028059144517",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1966,
+"shopify_qty": 1956,
 "unit_cost": 275.32,
 "levels": {
 "Stockgroup": null
@@ -441,7 +441,7 @@
 "variant_id": "47028060684613",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1837,
+"shopify_qty": 1827,
 "unit_cost": 371.6,
 "levels": {
 "Stockgroup": null
@@ -459,7 +459,7 @@
 "variant_id": "47028065730885",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1966,
+"shopify_qty": 1956,
 "unit_cost": 237.41,
 "levels": {
 "Stockgroup": null
@@ -477,7 +477,7 @@
 "variant_id": "47028066910533",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1439,
+"shopify_qty": 1411,
 "unit_cost": 285.14,
 "levels": {
 "Stockgroup": null
@@ -495,7 +495,7 @@
 "variant_id": "47028068352325",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1966,
+"shopify_qty": 1956,
 "unit_cost": 522.55,
 "levels": {
 "Stockgroup": null
@@ -513,7 +513,7 @@
 "variant_id": "47028069925189",
 "sku": "",
 "barcode": null,
-"shopify_qty": 2088,
+"shopify_qty": 2084,
 "unit_cost": 335.94,
 "levels": {
 "Stockgroup": null
@@ -765,7 +765,7 @@
 "variant_id": "47324771975493",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1475,
+"shopify_qty": 1468,
 "unit_cost": 1123.28,
 "levels": {
 "Stockgroup": null
@@ -783,7 +783,7 @@
 "variant_id": "47324878569797",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1475,
+"shopify_qty": 1468,
 "unit_cost": 350.75,
 "levels": {
 "Stockgroup": null
@@ -801,7 +801,7 @@
 "variant_id": "47324928835909",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1475,
+"shopify_qty": 1468,
 "unit_cost": 447.03,
 "levels": {
 "Stockgroup": null
@@ -819,7 +819,7 @@
 "variant_id": "47325019865413",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1475,
+"shopify_qty": 1468,
 "unit_cost": 597.88,
 "levels": {
 "Stockgroup": null
@@ -837,7 +837,7 @@
 "variant_id": "47346986877253",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1475,
+"shopify_qty": 1468,
 "unit_cost": 1248.49,
 "levels": {
 "Stockgroup": null
@@ -873,10 +873,10 @@
 "variant_id": "47366255870277",
 "sku": "5740007814013",
 "barcode": "5740007814013",
-"shopify_qty": 98,
+"shopify_qty": 97,
 "unit_cost": 36.0,
 "levels": {
-"Stockgroup": 98
+"Stockgroup": 97
 },
 "ean": "5740007814013",
 "components": null
@@ -909,10 +909,10 @@
 "variant_id": "47535622750533",
 "sku": "5740007814839",
 "barcode": "5740007814839",
-"shopify_qty": 811,
+"shopify_qty": 807,
 "unit_cost": 158.38,
 "levels": {
-"Stockgroup": 811
+"Stockgroup": 807
 },
 "ean": "5740007814839",
 "components": null
@@ -945,10 +945,10 @@
 "variant_id": "47619177382213",
 "sku": "5740007815720",
 "barcode": "5740007815720",
-"shopify_qty": 819,
+"shopify_qty": 818,
 "unit_cost": 212.0,
 "levels": {
-"Stockgroup": 819
+"Stockgroup": 818
 },
 "ean": "5740007815720",
 "components": null
@@ -963,10 +963,10 @@
 "variant_id": "47619215688005",
 "sku": "5740007815874",
 "barcode": "5740007815874",
-"shopify_qty": 1088,
+"shopify_qty": 1081,
 "unit_cost": 100.77,
 "levels": {
-"Stockgroup": 1088
+"Stockgroup": 1081
 },
 "ean": "5740007815874",
 "components": null
@@ -981,10 +981,10 @@
 "variant_id": "47619255533893",
 "sku": "5740007814808",
 "barcode": "5740007814808",
-"shopify_qty": -1,
+"shopify_qty": 0,
 "unit_cost": 179.18,
 "levels": {
-"Stockgroup": -1
+"Stockgroup": 0
 },
 "ean": "5740007814808",
 "components": null
@@ -999,10 +999,10 @@
 "variant_id": "47619277521221",
 "sku": "5740007816604",
 "barcode": "5740007816604",
-"shopify_qty": 564,
+"shopify_qty": 563,
 "unit_cost": 40.0,
 "levels": {
-"Stockgroup": 564
+"Stockgroup": 563
 },
 "ean": "5740007816604",
 "components": null
@@ -1017,10 +1017,10 @@
 "variant_id": "47619284730181",
 "sku": "5740007816611",
 "barcode": "5740007816611",
-"shopify_qty": 305,
+"shopify_qty": 303,
 "unit_cost": 40.0,
 "levels": {
-"Stockgroup": 305
+"Stockgroup": 303
 },
 "ean": "5740007816611",
 "components": null
@@ -1089,7 +1089,7 @@
 "variant_id": "48567880614213",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1475,
+"shopify_qty": 1468,
 "unit_cost": 475.96,
 "levels": {
 "Stockgroup": null
@@ -1107,7 +1107,7 @@
 "variant_id": "48567985635653",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1475,
+"shopify_qty": 1468,
 "unit_cost": 817.61,
 "levels": {
 "Stockgroup": null
@@ -1125,7 +1125,7 @@
 "variant_id": "48807155794245",
 "sku": "",
 "barcode": null,
-"shopify_qty": 811,
+"shopify_qty": 807,
 "unit_cost": 494.28,
 "levels": {
 "Stockgroup": null
@@ -1323,10 +1323,10 @@
 "variant_id": "50103317397829",
 "sku": "5740007819865",
 "barcode": "5740007819865",
-"shopify_qty": 416,
+"shopify_qty": 382,
 "unit_cost": 50.0,
 "levels": {
-"Stockgroup": 416
+"Stockgroup": 382
 },
 "ean": "5740007819865",
 "components": null
@@ -1359,10 +1359,10 @@
 "variant_id": "50171129725253",
 "sku": "5740007822056",
 "barcode": "5740007822056",
-"shopify_qty": 388,
+"shopify_qty": 387,
 "unit_cost": 160.5,
 "levels": {
-"Stockgroup": 388
+"Stockgroup": 387
 },
 "ean": "5740007822056",
 "components": null
@@ -1467,10 +1467,10 @@
 "variant_id": "54427162607941",
 "sku": "D-5740007812583",
 "barcode": "5740007812583",
-"shopify_qty": 20,
+"shopify_qty": 19,
 "unit_cost": 112.2,
 "levels": {
-"Stockgroup": 20
+"Stockgroup": 19
 },
 "ean": "5740007812583",
 "components": null
@@ -1575,10 +1575,10 @@
 "variant_id": "54527514837317",
 "sku": "5740007826023",
 "barcode": "5740007826023",
-"shopify_qty": 67,
+"shopify_qty": 53,
 "unit_cost": 425.0,
 "levels": {
-"Stockgroup": 67
+"Stockgroup": 53
 },
 "ean": "5740007826023",
 "components": null
@@ -1593,10 +1593,10 @@
 "variant_id": "54654058529093",
 "sku": "5740007825835",
 "barcode": "5740007825835",
-"shopify_qty": 1453,
+"shopify_qty": 1443,
 "unit_cost": 200.0,
 "levels": {
-"Stockgroup": 1453
+"Stockgroup": 1443
 },
 "ean": "5740007825835",
 "components": null
@@ -1611,10 +1611,10 @@
 "variant_id": "54659824648517",
 "sku": "5740007825699",
 "barcode": "5740007825699",
-"shopify_qty": 318,
+"shopify_qty": 317,
 "unit_cost": 24.0,
 "levels": {
-"Stockgroup": 318
+"Stockgroup": 317
 },
 "ean": "5740007825699",
 "components": null
@@ -1629,10 +1629,10 @@
 "variant_id": "54659828646213",
 "sku": "5740007825712",
 "barcode": "5740007825712",
-"shopify_qty": 58,
+"shopify_qty": 57,
 "unit_cost": 24.0,
 "levels": {
-"Stockgroup": 58
+"Stockgroup": 57
 },
 "ean": "5740007825712",
 "components": null
@@ -1647,10 +1647,10 @@
 "variant_id": "54659835560261",
 "sku": "5740007825736",
 "barcode": "5740007825736",
-"shopify_qty": 215,
+"shopify_qty": 214,
 "unit_cost": 24.0,
 "levels": {
-"Stockgroup": 215
+"Stockgroup": 214
 },
 "ean": "5740007825736",
 "components": null
@@ -1665,10 +1665,10 @@
 "variant_id": "54659839721797",
 "sku": "5740007825750",
 "barcode": "5740007825750",
-"shopify_qty": 48,
+"shopify_qty": 47,
 "unit_cost": 24.0,
 "levels": {
-"Stockgroup": 48
+"Stockgroup": 47
 },
 "ean": "5740007825750",
 "components": null
@@ -1683,10 +1683,10 @@
 "variant_id": "54727337836869",
 "sku": "5740007825859",
 "barcode": "5740007825859",
-"shopify_qty": 654,
+"shopify_qty": 652,
 "unit_cost": 332.0,
 "levels": {
-"Stockgroup": 654
+"Stockgroup": 652
 },
 "ean": "5740007825859",
 "components": null
@@ -1701,10 +1701,10 @@
 "variant_id": "54733357384005",
 "sku": "5740007830556",
 "barcode": "5740007830556",
-"shopify_qty": 301,
+"shopify_qty": 297,
 "unit_cost": 585.0,
 "levels": {
-"Stockgroup": 301
+"Stockgroup": 297
 },
 "ean": "5740007830556",
 "components": null
@@ -1755,10 +1755,10 @@
 "variant_id": "54739166298437",
 "sku": "5740007826276",
 "barcode": "5740007826276",
-"shopify_qty": 15,
+"shopify_qty": 14,
 "unit_cost": 44.0,
 "levels": {
-"Stockgroup": 15
+"Stockgroup": 14
 },
 "ean": "5740007826276",
 "components": null
@@ -1863,10 +1863,10 @@
 "variant_id": "55111512752453",
 "sku": "R2-5740007826023",
 "barcode": "5740007818875",
-"shopify_qty": 224,
+"shopify_qty": 225,
 "unit_cost": 55.0,
 "levels": {
-"Stockgroup": 224
+"Stockgroup": 225
 },
 "ean": "5740007818875",
 "components": null
@@ -1899,7 +1899,7 @@
 "variant_id": "55150658617669",
 "sku": null,
 "barcode": null,
-"shopify_qty": 67,
+"shopify_qty": 53,
 "unit_cost": 535.0,
 "levels": {
 "Stockgroup": null
@@ -1917,10 +1917,10 @@
 "variant_id": "55284253917509",
 "sku": "5740007828294",
 "barcode": "5740007828294",
-"shopify_qty": 15,
+"shopify_qty": 11,
 "unit_cost": 100.0,
 "levels": {
-"Stockgroup": 15
+"Stockgroup": 11
 },
 "ean": "5740007828294",
 "components": null
@@ -1971,10 +1971,10 @@
 "variant_id": "55535957737797",
 "sku": "5740007830136",
 "barcode": "5740007830136",
-"shopify_qty": 280,
+"shopify_qty": 281,
 "unit_cost": 60.0,
 "levels": {
-"Stockgroup": 280
+"Stockgroup": 281
 },
 "ean": "5740007830136",
 "components": null
@@ -1989,10 +1989,10 @@
 "variant_id": "55620452417861",
 "sku": "5206492030111",
 "barcode": "5206492030111",
-"shopify_qty": 2811,
+"shopify_qty": 2810,
 "unit_cost": 3.5,
 "levels": {
-"Stockgroup": 2811
+"Stockgroup": 2810
 },
 "ean": "5206492030111",
 "components": null
@@ -2025,10 +2025,10 @@
 "variant_id": "55714183577925",
 "sku": "5740007826450",
 "barcode": "5740007826450",
-"shopify_qty": 1154,
+"shopify_qty": 1153,
 "unit_cost": 720.0,
 "levels": {
-"Stockgroup": 1154
+"Stockgroup": 1153
 },
 "ean": "5740007826450",
 "components": null
@@ -2043,10 +2043,10 @@
 "variant_id": "55714279227717",
 "sku": "5740007832765",
 "barcode": "5740007832765",
-"shopify_qty": 811,
+"shopify_qty": 806,
 "unit_cost": 135.0,
 "levels": {
-"Stockgroup": 811
+"Stockgroup": 806
 },
 "ean": "5740007832765",
 "components": null
@@ -2079,10 +2079,10 @@
 "variant_id": "55714312913221",
 "sku": "5740007832550",
 "barcode": "5740007832550",
-"shopify_qty": 2910,
+"shopify_qty": 2884,
 "unit_cost": 10.67,
 "levels": {
-"Stockgroup": 2910
+"Stockgroup": 2884
 },
 "ean": "5740007832550",
 "components": null
@@ -2097,10 +2097,10 @@
 "variant_id": "55714317304133",
 "sku": "5740007832543",
 "barcode": "5740007832543",
-"shopify_qty": 726,
+"shopify_qty": 719,
 "unit_cost": 16.0,
 "levels": {
-"Stockgroup": 726
+"Stockgroup": 719
 },
 "ean": "5740007832543",
 "components": null
@@ -2115,10 +2115,10 @@
 "variant_id": "55714517320005",
 "sku": "5740007832185",
 "barcode": "5740007832185",
-"shopify_qty": 94,
+"shopify_qty": 88,
 "unit_cost": 228.0,
 "levels": {
-"Stockgroup": 94
+"Stockgroup": 88
 },
 "ean": "5740007832185",
 "components": null
@@ -2133,10 +2133,10 @@
 "variant_id": "55714532360517",
 "sku": "5740007831812",
 "barcode": "5740007831812",
-"shopify_qty": 886,
+"shopify_qty": 883,
 "unit_cost": 240.0,
 "levels": {
-"Stockgroup": 886
+"Stockgroup": 883
 },
 "ean": "5740007831812",
 "components": null
@@ -2169,10 +2169,10 @@
 "variant_id": "55714563621189",
 "sku": "5740007831706",
 "barcode": "5740007831706",
-"shopify_qty": 98,
+"shopify_qty": 97,
 "unit_cost": 600.0,
 "levels": {
-"Stockgroup": 98
+"Stockgroup": 97
 },
 "ean": "5740007831706",
 "components": null
@@ -2259,10 +2259,10 @@
 "variant_id": "55971785736517",
 "sku": "5740007832369",
 "barcode": "5740007832369",
-"shopify_qty": 262,
+"shopify_qty": 260,
 "unit_cost": 100.32,
 "levels": {
-"Stockgroup": 262
+"Stockgroup": 260
 },
 "ean": "5740007832369",
 "components": null
@@ -2277,10 +2277,10 @@
 "variant_id": "56140068094277",
 "sku": "5740007833281",
 "barcode": "5740007833281",
-"shopify_qty": 2940,
+"shopify_qty": 2936,
 "unit_cost": 4.2,
 "levels": {
-"Stockgroup": 2940
+"Stockgroup": 2936
 },
 "ean": "5740007833281",
 "components": null
@@ -2295,7 +2295,7 @@
 "variant_id": "56140394168645",
 "sku": null,
 "barcode": null,
-"shopify_qty": 506,
+"shopify_qty": 505,
 "unit_cost": 869.3,
 "levels": {
 "Stockgroup": null
@@ -2313,10 +2313,10 @@
 "variant_id": "56148965753157",
 "sku": "5740007832475",
 "barcode": "5740007832475",
-"shopify_qty": 596,
+"shopify_qty": 594,
 "unit_cost": 40.0,
 "levels": {
-"Stockgroup": 596
+"Stockgroup": 594
 },
 "ean": "5740007832475",
 "components": null
@@ -2331,10 +2331,10 @@
 "variant_id": "56183737057605",
 "sku": "5740007816666",
 "barcode": "5740007816666",
-"shopify_qty": 756,
+"shopify_qty": 754,
 "unit_cost": 140.0,
 "levels": {
-"Stockgroup": 756
+"Stockgroup": 754
 },
 "ean": "5740007816666",
 "components": null
@@ -2349,10 +2349,10 @@
 "variant_id": "56460912034117",
 "sku": "5740007829666",
 "barcode": "5740007829666",
-"shopify_qty": 409,
+"shopify_qty": 405,
 "unit_cost": 60.0,
 "levels": {
-"Stockgroup": 409
+"Stockgroup": 405
 },
 "ean": "5740007829666",
 "components": null
@@ -2367,10 +2367,10 @@
 "variant_id": "56544028459333",
 "sku": "5740007832703",
 "barcode": "5740007832703",
-"shopify_qty": 294,
+"shopify_qty": 291,
 "unit_cost": 32.0,
 "levels": {
-"Stockgroup": 294
+"Stockgroup": 291
 },
 "ean": "5740007832703",
 "components": null
@@ -2403,10 +2403,10 @@
 "variant_id": "56575226806597",
 "sku": "5740007831836",
 "barcode": "5740007831836",
-"shopify_qty": 440,
+"shopify_qty": 441,
 "unit_cost": 43.68,
 "levels": {
-"Stockgroup": 440
+"Stockgroup": 441
 },
 "ean": "5740007831836",
 "components": null
@@ -2421,7 +2421,7 @@
 "variant_id": "56585055338821",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1453,
+"shopify_qty": 1443,
 "unit_cost": 485.14,
 "levels": {
 "Stockgroup": null
@@ -2439,7 +2439,7 @@
 "variant_id": "56586206282053",
 "sku": null,
 "barcode": null,
-"shopify_qty": 609,
+"shopify_qty": 605,
 "unit_cost": 407.73,
 "levels": {
 "Stockgroup": null
@@ -2493,10 +2493,10 @@
 "variant_id": "57263591784773",
 "sku": "5740007834431",
 "barcode": "5740007834431",
-"shopify_qty": 167,
+"shopify_qty": 164,
 "unit_cost": 152.0,
 "levels": {
-"Stockgroup": 167
+"Stockgroup": 164
 },
 "ean": "5740007834431",
 "components": null
@@ -2511,10 +2511,10 @@
 "variant_id": "57281289552197",
 "sku": "5740007837326",
 "barcode": "5740007837326",
-"shopify_qty": 574,
+"shopify_qty": 573,
 "unit_cost": 44.0,
 "levels": {
-"Stockgroup": 574
+"Stockgroup": 573
 },
 "ean": "5740007837326",
 "components": null
@@ -2529,10 +2529,10 @@
 "variant_id": "57355492950341",
 "sku": "5740007831942",
 "barcode": "5740007831942",
-"shopify_qty": 281,
+"shopify_qty": 279,
 "unit_cost": 103.2,
 "levels": {
-"Stockgroup": 281
+"Stockgroup": 279
 },
 "ean": "5740007831942",
 "components": null
@@ -2547,10 +2547,10 @@
 "variant_id": "57356097585477",
 "sku": "5740007831959",
 "barcode": "5740007831959",
-"shopify_qty": 315,
+"shopify_qty": 311,
 "unit_cost": 127.2,
 "levels": {
-"Stockgroup": 315
+"Stockgroup": 311
 },
 "ean": "5740007831959",
 "components": null
@@ -2565,10 +2565,10 @@
 "variant_id": "57356235505989",
 "sku": "5740007831966",
 "barcode": "5740007831966",
-"shopify_qty": 521,
+"shopify_qty": 517,
 "unit_cost": 151.2,
 "levels": {
-"Stockgroup": 521
+"Stockgroup": 517
 },
 "ean": "5740007831966",
 "components": null
@@ -2655,10 +2655,10 @@
 "variant_id": "57403739046213",
 "sku": "5740007840579",
 "barcode": "5740007840579",
-"shopify_qty": 1456,
+"shopify_qty": 1407,
 "unit_cost": 172.0,
 "levels": {
-"Stockgroup": 1456
+"Stockgroup": 1407
 },
 "ean": "5740007840579",
 "components": null
@@ -2673,10 +2673,10 @@
 "variant_id": "57403745239365",
 "sku": "5740007836657",
 "barcode": "5740007836657",
-"shopify_qty": 335,
+"shopify_qty": 334,
 "unit_cost": 100.0,
 "levels": {
-"Stockgroup": 335
+"Stockgroup": 334
 },
 "ean": "5740007836657",
 "components": null
@@ -2745,10 +2745,10 @@
 "variant_id": "57477082906949",
 "sku": "5740007837296",
 "barcode": "5740007837296",
-"shopify_qty": 561,
+"shopify_qty": 559,
 "unit_cost": 60.0,
 "levels": {
-"Stockgroup": 561
+"Stockgroup": 559
 },
 "ean": "5740007837296",
 "components": null
@@ -2763,7 +2763,7 @@
 "variant_id": "57636103848261",
 "sku": null,
 "barcode": null,
-"shopify_qty": 301,
+"shopify_qty": 297,
 "unit_cost": 637.0,
 "levels": {
 "Stockgroup": null
@@ -2799,10 +2799,10 @@
 "variant_id": "57738891690309",
 "sku": "5740007838309",
 "barcode": "5740007838309",
-"shopify_qty": 125,
+"shopify_qty": 108,
 "unit_cost": 18.4,
 "levels": {
-"Stockgroup": 125
+"Stockgroup": 108
 },
 "ean": "5740007838309",
 "components": null
@@ -2817,10 +2817,10 @@
 "variant_id": "57766453969221",
 "sku": "5740007838378",
 "barcode": "5740007838378",
-"shopify_qty": 237,
+"shopify_qty": 236,
 "unit_cost": 24.0,
 "levels": {
-"Stockgroup": 237
+"Stockgroup": 236
 },
 "ean": "5740007838378",
 "components": null
@@ -2835,10 +2835,10 @@
 "variant_id": "57779794936133",
 "sku": "R1-5740007826023",
 "barcode": null,
-"shopify_qty": 53,
+"shopify_qty": 51,
 "unit_cost": null,
 "levels": {
-"Stockgroup": 53
+"Stockgroup": 51
 },
 "ean": null,
 "components": null
@@ -2889,7 +2889,7 @@
 "variant_id": "58205024223557",
 "sku": null,
 "barcode": null,
-"shopify_qty": 281,
+"shopify_qty": 279,
 "unit_cost": 230.4,
 "levels": {
 "Stockgroup": null
@@ -2907,7 +2907,7 @@
 "variant_id": "58205173907781",
 "sku": null,
 "barcode": null,
-"shopify_qty": 315,
+"shopify_qty": 311,
 "unit_cost": 278.4,
 "levels": {
 "Stockgroup": null
@@ -2925,7 +2925,7 @@
 "variant_id": "58205191209285",
 "sku": null,
 "barcode": null,
-"shopify_qty": 281,
+"shopify_qty": 279,
 "unit_cost": 381.6,
 "levels": {
 "Stockgroup": null
@@ -3015,10 +3015,10 @@
 "variant_id": "58367222350149",
 "sku": "5740007845925",
 "barcode": "5740007845925",
-"shopify_qty": 102,
+"shopify_qty": 94,
 "unit_cost": 41.0,
 "levels": {
-"Stockgroup": 102
+"Stockgroup": 94
 },
 "ean": "5740007845925",
 "components": null
@@ -3033,10 +3033,10 @@
 "variant_id": "58372654432581",
 "sku": "5740007845949",
 "barcode": "5740007845949",
-"shopify_qty": 209,
+"shopify_qty": 202,
 "unit_cost": 41.0,
 "levels": {
-"Stockgroup": 209
+"Stockgroup": 202
 },
 "ean": "5740007845949",
 "components": null
@@ -3051,7 +3051,7 @@
 "variant_id": "58374836846917",
 "sku": null,
 "barcode": null,
-"shopify_qty": 506,
+"shopify_qty": 505,
 "unit_cost": 1552.3,
 "levels": {
 "Stockgroup": null
@@ -3069,7 +3069,7 @@
 "variant_id": "58417819582789",
 "sku": null,
 "barcode": null,
-"shopify_qty": 102,
+"shopify_qty": 94,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -3087,7 +3087,7 @@
 "variant_id": "58419716620613",
 "sku": null,
 "barcode": null,
-"shopify_qty": 102,
+"shopify_qty": 94,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -3105,10 +3105,10 @@
 "variant_id": "58427704934725",
 "sku": "5740007840593",
 "barcode": "5740007840593",
-"shopify_qty": 116,
+"shopify_qty": 113,
 "unit_cost": 56.0,
 "levels": {
-"Stockgroup": 116
+"Stockgroup": 113
 },
 "ean": "5740007840593",
 "components": null
@@ -3123,10 +3123,10 @@
 "variant_id": "58427922841925",
 "sku": "5740007839795",
 "barcode": "5740007839795",
-"shopify_qty": 79,
+"shopify_qty": 77,
 "unit_cost": 48.0,
 "levels": {
-"Stockgroup": 79
+"Stockgroup": 77
 },
 "ean": "5740007839795",
 "components": null
@@ -3177,10 +3177,10 @@
 "variant_id": "58522426507589",
 "sku": "5745001275211",
 "barcode": "5745001275211",
-"shopify_qty": 647,
+"shopify_qty": 646,
 "unit_cost": 49.6,
 "levels": {
-"Stockgroup": 647
+"Stockgroup": 646
 },
 "ean": "5745001275211",
 "components": null
@@ -3195,10 +3195,10 @@
 "variant_id": "58522588938565",
 "sku": "5745001275174",
 "barcode": "5745001275174",
-"shopify_qty": 506,
+"shopify_qty": 505,
 "unit_cost": 49.6,
 "levels": {
-"Stockgroup": 506
+"Stockgroup": 505
 },
 "ean": "5745001275174",
 "components": null
@@ -3249,10 +3249,10 @@
 "variant_id": "58547370033477",
 "sku": "5740007843112",
 "barcode": "5740007843112",
-"shopify_qty": 1657,
+"shopify_qty": 1656,
 "unit_cost": 12.0,
 "levels": {
-"Stockgroup": 1657
+"Stockgroup": 1656
 },
 "ean": "5740007843112",
 "components": null
@@ -3339,7 +3339,7 @@
 "variant_id": "58783509938501",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1439,
+"shopify_qty": 1411,
 "unit_cost": 247.23,
 "levels": {
 "Stockgroup": null
@@ -3357,7 +3357,7 @@
 "variant_id": "58783509971269",
 "sku": null,
 "barcode": null,
-"shopify_qty": 811,
+"shopify_qty": 806,
 "unit_cost": 247.2,
 "levels": {
 "Stockgroup": null
@@ -3375,7 +3375,7 @@
 "variant_id": "58783510004037",
 "sku": null,
 "barcode": null,
-"shopify_qty": 811,
+"shopify_qty": 806,
 "unit_cost": 270.03,
 "levels": {
 "Stockgroup": null
@@ -3393,7 +3393,7 @@
 "variant_id": "58783510036805",
 "sku": null,
 "barcode": null,
-"shopify_qty": 811,
+"shopify_qty": 806,
 "unit_cost": 280.7,
 "levels": {
 "Stockgroup": null
@@ -3411,7 +3411,7 @@
 "variant_id": "58783513674053",
 "sku": null,
 "barcode": null,
-"shopify_qty": 521,
+"shopify_qty": 517,
 "unit_cost": 296.87,
 "levels": {
 "Stockgroup": null
@@ -3429,7 +3429,7 @@
 "variant_id": "58783513706821",
 "sku": null,
 "barcode": null,
-"shopify_qty": 811,
+"shopify_qty": 807,
 "unit_cost": 405.61,
 "levels": {
 "Stockgroup": null
@@ -3447,7 +3447,7 @@
 "variant_id": "58783513739589",
 "sku": null,
 "barcode": null,
-"shopify_qty": 811,
+"shopify_qty": 806,
 "unit_cost": 375.0,
 "levels": {
 "Stockgroup": null
@@ -3465,7 +3465,7 @@
 "variant_id": "58783513772357",
 "sku": null,
 "barcode": null,
-"shopify_qty": 281,
+"shopify_qty": 279,
 "unit_cost": 381.6,
 "levels": {
 "Stockgroup": null
@@ -3501,10 +3501,10 @@
 "variant_id": "58877118775621",
 "sku": "5740007845826",
 "barcode": "5740007845826",
-"shopify_qty": 1021,
+"shopify_qty": 1020,
 "unit_cost": 28.0,
 "levels": {
-"Stockgroup": 1021
+"Stockgroup": 1020
 },
 "ean": "5740007845826",
 "components": null
@@ -3537,10 +3537,10 @@
 "variant_id": "58937433653573",
 "sku": "5740007843037",
 "barcode": "5740007843037",
-"shopify_qty": 350,
+"shopify_qty": 347,
 "unit_cost": 16.0,
 "levels": {
-"Stockgroup": 350
+"Stockgroup": 347
 },
 "ean": "5740007843037",
 "components": null
@@ -3555,10 +3555,10 @@
 "variant_id": "58938557268293",
 "sku": "5740007843679",
 "barcode": "5740007843679",
-"shopify_qty": 173,
+"shopify_qty": 171,
 "unit_cost": 24.0,
 "levels": {
-"Stockgroup": 173
+"Stockgroup": 171
 },
 "ean": "5740007843679",
 "components": null
@@ -3573,10 +3573,10 @@
 "variant_id": "58938561102149",
 "sku": "5740007843693",
 "barcode": "5740007843693",
-"shopify_qty": 60,
+"shopify_qty": 57,
 "unit_cost": 24.0,
 "levels": {
-"Stockgroup": 60
+"Stockgroup": 57
 },
 "ean": "5740007843693",
 "components": null
@@ -3591,10 +3591,10 @@
 "variant_id": "58938582925637",
 "sku": "5740007844379",
 "barcode": "5740007844379",
-"shopify_qty": 2737,
+"shopify_qty": 2723,
 "unit_cost": 16.0,
 "levels": {
-"Stockgroup": 2737
+"Stockgroup": 2723
 },
 "ean": "5740007844379",
 "components": null
@@ -3609,7 +3609,7 @@
 "variant_id": "58938593739077",
 "sku": null,
 "barcode": null,
-"shopify_qty": 60,
+"shopify_qty": 57,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -3627,10 +3627,10 @@
 "variant_id": "58938604093765",
 "sku": "5740007842559",
 "barcode": "5740007842559",
-"shopify_qty": 54,
+"shopify_qty": 53,
 "unit_cost": 128.0,
 "levels": {
-"Stockgroup": 54
+"Stockgroup": 53
 },
 "ean": "5740007842559",
 "components": null
@@ -3645,10 +3645,10 @@
 "variant_id": "58974680908101",
 "sku": "5740007842290",
 "barcode": "5740007842290",
-"shopify_qty": 47,
+"shopify_qty": 31,
 "unit_cost": 64.0,
 "levels": {
-"Stockgroup": 47
+"Stockgroup": 31
 },
 "ean": "5740007842290",
 "components": null
@@ -3663,7 +3663,7 @@
 "variant_id": "58982625313093",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1021,
+"shopify_qty": 1020,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -3681,7 +3681,7 @@
 "variant_id": "59050642342213",
 "sku": null,
 "barcode": null,
-"shopify_qty": 268,
+"shopify_qty": 264,
 "unit_cost": 742.32,
 "levels": {
 "Stockgroup": null
@@ -3699,7 +3699,7 @@
 "variant_id": "59050642997573",
 "sku": null,
 "barcode": null,
-"shopify_qty": 268,
+"shopify_qty": 264,
 "unit_cost": 421.32,
 "levels": {
 "Stockgroup": null
@@ -3753,10 +3753,10 @@
 "variant_id": "59228689858885",
 "sku": "5740007842061",
 "barcode": "5740007842061",
-"shopify_qty": 763,
+"shopify_qty": 754,
 "unit_cost": 640.0,
 "levels": {
-"Stockgroup": 763
+"Stockgroup": 754
 },
 "ean": "5740007842061",
 "components": null
@@ -3897,7 +3897,7 @@
 "variant_id": "59288120656197",
 "sku": null,
 "barcode": null,
-"shopify_qty": 15,
+"shopify_qty": 11,
 "unit_cost": 221.57,
 "levels": {
 "Stockgroup": null
@@ -3915,7 +3915,7 @@
 "variant_id": "59288592318789",
 "sku": null,
 "barcode": null,
-"shopify_qty": 561,
+"shopify_qty": 559,
 "unit_cost": 452.72,
 "levels": {
 "Stockgroup": null
@@ -3933,7 +3933,7 @@
 "variant_id": "59288666276165",
 "sku": null,
 "barcode": null,
-"shopify_qty": 94,
+"shopify_qty": 88,
 "unit_cost": 590.5,
 "levels": {
 "Stockgroup": null
@@ -4185,10 +4185,10 @@
 "variant_id": "59476319142213",
 "sku": "5740007843853",
 "barcode": "5740007843853",
-"shopify_qty": 549,
+"shopify_qty": 548,
 "unit_cost": 120.0,
 "levels": {
-"Stockgroup": 549
+"Stockgroup": 548
 },
 "ean": "5740007843853",
 "components": null
@@ -4203,10 +4203,10 @@
 "variant_id": "59477005992261",
 "sku": "5740007845727",
 "barcode": "5740007845727",
-"shopify_qty": 285,
+"shopify_qty": 282,
 "unit_cost": 80.0,
 "levels": {
-"Stockgroup": 285
+"Stockgroup": 282
 },
 "ean": "5740007845727",
 "components": null
@@ -4221,10 +4221,10 @@
 "variant_id": "59477010809157",
 "sku": "5740007846243",
 "barcode": "5740007846243",
-"shopify_qty": 237,
+"shopify_qty": 235,
 "unit_cost": 280.0,
 "levels": {
-"Stockgroup": 237
+"Stockgroup": 235
 },
 "ean": "5740007846243",
 "components": null
@@ -4293,10 +4293,10 @@
 "variant_id": "59586740191557",
 "sku": "5740007844737",
 "barcode": "5740007844737",
-"shopify_qty": 703,
+"shopify_qty": 702,
 "unit_cost": 168.0,
 "levels": {
-"Stockgroup": 703
+"Stockgroup": 702
 },
 "ean": "5740007844737",
 "components": null
@@ -4311,10 +4311,10 @@
 "variant_id": "59586833023301",
 "sku": "5740007841866",
 "barcode": "5740007841866",
-"shopify_qty": 155,
+"shopify_qty": 154,
 "unit_cost": 128.0,
 "levels": {
-"Stockgroup": 155
+"Stockgroup": 154
 },
 "ean": "5740007841866",
 "components": null
@@ -4329,10 +4329,10 @@
 "variant_id": "59665286594885",
 "sku": "5740007842962",
 "barcode": "5740007842962",
-"shopify_qty": 112,
+"shopify_qty": 111,
 "unit_cost": 480.0,
 "levels": {
-"Stockgroup": 112
+"Stockgroup": 111
 },
 "ean": "5740007842962",
 "components": null
@@ -4347,7 +4347,7 @@
 "variant_id": "59835525890373",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1453,
+"shopify_qty": 1443,
 "unit_cost": 306.95,
 "levels": {
 "Stockgroup": null
@@ -4365,7 +4365,7 @@
 "variant_id": "59835525923141",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1837,
+"shopify_qty": 1827,
 "unit_cost": 436.83,
 "levels": {
 "Stockgroup": null
@@ -4383,7 +4383,7 @@
 "variant_id": "59835525955909",
 "sku": null,
 "barcode": null,
-"shopify_qty": 440,
+"shopify_qty": 441,
 "unit_cost": 748.51,
 "levels": {
 "Stockgroup": null
@@ -4401,7 +4401,7 @@
 "variant_id": "59835525988677",
 "sku": null,
 "barcode": null,
-"shopify_qty": 335,
+"shopify_qty": 334,
 "unit_cost": 1291.0,
 "levels": {
 "Stockgroup": null
@@ -4491,7 +4491,7 @@
 "variant_id": "59951976874309",
 "sku": null,
 "barcode": null,
-"shopify_qty": 440,
+"shopify_qty": 441,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -4509,7 +4509,7 @@
 "variant_id": "59951976939845",
 "sku": null,
 "barcode": null,
-"shopify_qty": 67,
+"shopify_qty": 53,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -4527,7 +4527,7 @@
 "variant_id": "60050761515333",
 "sku": null,
 "barcode": null,
-"shopify_qty": 564,
+"shopify_qty": 563,
 "unit_cost": 260.0,
 "levels": {
 "Stockgroup": null
@@ -4545,7 +4545,7 @@
 "variant_id": "60050761646405",
 "sku": null,
 "barcode": null,
-"shopify_qty": 67,
+"shopify_qty": 53,
 "unit_cost": 619.0,
 "levels": {
 "Stockgroup": null
@@ -4563,7 +4563,7 @@
 "variant_id": "60050761777477",
 "sku": null,
 "barcode": null,
-"shopify_qty": 67,
+"shopify_qty": 53,
 "unit_cost": 905.5,
 "levels": {
 "Stockgroup": null
@@ -4581,7 +4581,7 @@
 "variant_id": "60378603946309",
 "sku": null,
 "barcode": null,
-"shopify_qty": 48,
+"shopify_qty": 47,
 "unit_cost": 96.0,
 "levels": {
 "Stockgroup": null
@@ -4599,10 +4599,10 @@
 "variant_id": "55674259538255",
 "sku": "5740007827457",
 "barcode": "5740007827457",
-"shopify_qty": 1357,
+"shopify_qty": 1325,
 "unit_cost": 129.82,
 "levels": {
-"Stockgroup": 1357
+"Stockgroup": 1325
 },
 "ean": "5740007827457",
 "components": null
@@ -4617,10 +4617,10 @@
 "variant_id": "55674311803215",
 "sku": "5740007827433",
 "barcode": "5740007827433",
-"shopify_qty": 1538,
+"shopify_qty": 1474,
 "unit_cost": 162.28,
 "levels": {
-"Stockgroup": 1538
+"Stockgroup": 1474
 },
 "ean": "5740007827433",
 "components": null
@@ -4635,10 +4635,10 @@
 "variant_id": "55714487894351",
 "sku": "5740007827396",
 "barcode": "5740007827396",
-"shopify_qty": 2232,
+"shopify_qty": 2220,
 "unit_cost": 229.53,
 "levels": {
-"Stockgroup": 2232
+"Stockgroup": 2220
 },
 "ean": "5740007827396",
 "components": null
@@ -4653,10 +4653,10 @@
 "variant_id": "55714491400527",
 "sku": "5740007827419",
 "barcode": "5740007827419",
-"shopify_qty": 1678,
+"shopify_qty": 1590,
 "unit_cost": 194.75,
 "levels": {
-"Stockgroup": 1678
+"Stockgroup": 1590
 },
 "ean": "5740007827419",
 "components": null
@@ -4671,10 +4671,10 @@
 "variant_id": "55714493956431",
 "sku": "5740007827471",
 "barcode": "5740007827471",
-"shopify_qty": 456,
+"shopify_qty": 443,
 "unit_cost": 289.86,
 "levels": {
-"Stockgroup": 456
+"Stockgroup": 443
 },
 "ean": "5740007827471",
 "components": null
@@ -4689,10 +4689,10 @@
 "variant_id": "55714494939471",
 "sku": "5740007827495",
 "barcode": "5740007827495",
-"shopify_qty": 368,
+"shopify_qty": 342,
 "unit_cost": 216.81,
 "levels": {
-"Stockgroup": 368
+"Stockgroup": 342
 },
 "ean": "5740007827495",
 "components": null
@@ -4707,10 +4707,10 @@
 "variant_id": "55714495922511",
 "sku": "5740007827518",
 "barcode": "5740007827518",
-"shopify_qty": 312,
+"shopify_qty": 274,
 "unit_cost": 180.87,
 "levels": {
-"Stockgroup": 312
+"Stockgroup": 274
 },
 "ean": "5740007827518",
 "components": null
@@ -4725,10 +4725,10 @@
 "variant_id": "55714503360847",
 "sku": "5740007827532",
 "barcode": "5740007827532",
-"shopify_qty": 285,
+"shopify_qty": 251,
 "unit_cost": 139.1,
 "levels": {
-"Stockgroup": 285
+"Stockgroup": 251
 },
 "ean": "5740007827532",
 "components": null
@@ -4743,10 +4743,10 @@
 "variant_id": "55714519286095",
 "sku": "5740007827556",
 "barcode": "5740007827556",
-"shopify_qty": 502,
+"shopify_qty": 491,
 "unit_cost": 227.21,
 "levels": {
-"Stockgroup": 502
+"Stockgroup": 491
 },
 "ean": "5740007827556",
 "components": null
@@ -4761,10 +4761,10 @@
 "variant_id": "55714527019343",
 "sku": "5740007827570",
 "barcode": "5740007827570",
-"shopify_qty": 2040,
+"shopify_qty": 2019,
 "unit_cost": 259.68,
 "levels": {
-"Stockgroup": 2040
+"Stockgroup": 2019
 },
 "ean": "5740007827570",
 "components": null
@@ -4779,10 +4779,10 @@
 "variant_id": "55714555625807",
 "sku": "5740007827594",
 "barcode": "5740007827594",
-"shopify_qty": 1486,
+"shopify_qty": 1470,
 "unit_cost": 307.25,
 "levels": {
-"Stockgroup": 1486
+"Stockgroup": 1470
 },
 "ean": "5740007827594",
 "components": null
@@ -4797,10 +4797,10 @@
 "variant_id": "55714581807439",
 "sku": "5740007827716",
 "barcode": "5740007827716",
-"shopify_qty": 1752,
+"shopify_qty": 1740,
 "unit_cost": 289.86,
 "levels": {
-"Stockgroup": 1752
+"Stockgroup": 1740
 },
 "ean": "5740007827716",
 "components": null
@@ -4815,10 +4815,10 @@
 "variant_id": "55714585510223",
 "sku": "5740007827730",
 "barcode": "5740007827730",
-"shopify_qty": 1143,
+"shopify_qty": 1141,
 "unit_cost": 481.16,
 "levels": {
-"Stockgroup": 1143
+"Stockgroup": 1141
 },
 "ean": "5740007827730",
 "components": null
@@ -4833,10 +4833,10 @@
 "variant_id": "55714595209551",
 "sku": "5740007827778",
 "barcode": "5740007827778",
-"shopify_qty": 615,
+"shopify_qty": 614,
 "unit_cost": 231.88,
 "levels": {
-"Stockgroup": 615
+"Stockgroup": 614
 },
 "ean": "5740007827778",
 "components": null
@@ -4851,10 +4851,10 @@
 "variant_id": "55714596356431",
 "sku": "5740007827754",
 "barcode": "5740007827754",
-"shopify_qty": 565,
+"shopify_qty": 564,
 "unit_cost": 231.88,
 "levels": {
-"Stockgroup": 565
+"Stockgroup": 564
 },
 "ean": "5740007827754",
 "components": null
@@ -4905,10 +4905,10 @@
 "variant_id": "55714602582351",
 "sku": "5740007827990",
 "barcode": "5740007827990",
-"shopify_qty": 1215,
+"shopify_qty": 1194,
 "unit_cost": 144.93,
 "levels": {
-"Stockgroup": 1215
+"Stockgroup": 1194
 },
 "ean": "5740007827990",
 "components": null
@@ -4959,10 +4959,10 @@
 "variant_id": "55714621555023",
 "sku": "5740007829147",
 "barcode": "5740007829147",
-"shopify_qty": 561,
+"shopify_qty": 559,
 "unit_cost": 174.7,
 "levels": {
-"Stockgroup": 561
+"Stockgroup": 559
 },
 "ean": "5740007829147",
 "components": null
@@ -4977,10 +4977,10 @@
 "variant_id": "55714643476815",
 "sku": "5740007828034",
 "barcode": "5740007828034",
-"shopify_qty": 647,
+"shopify_qty": 644,
 "unit_cost": 194.75,
 "levels": {
-"Stockgroup": 647
+"Stockgroup": 644
 },
 "ean": "5740007828034",
 "components": null
@@ -4995,10 +4995,10 @@
 "variant_id": "55714659008847",
 "sku": "5740007828058",
 "barcode": "5740007828058",
-"shopify_qty": 865,
+"shopify_qty": 863,
 "unit_cost": 259.68,
 "levels": {
-"Stockgroup": 865
+"Stockgroup": 863
 },
 "ean": "5740007828058",
 "components": null
@@ -5031,10 +5031,10 @@
 "variant_id": "55733841953103",
 "sku": "5740007827792",
 "barcode": "5740007827792",
-"shopify_qty": 552,
+"shopify_qty": 551,
 "unit_cost": 231.88,
 "levels": {
-"Stockgroup": 552
+"Stockgroup": 551
 },
 "ean": "5740007827792",
 "components": null
@@ -5067,7 +5067,7 @@
 "variant_id": "55733996093775",
 "sku": null,
 "barcode": null,
-"shopify_qty": 368,
+"shopify_qty": 342,
 "unit_cost": 1936.68,
 "levels": {
 "Stockgroup": null
@@ -5085,7 +5085,7 @@
 "variant_id": "55734030238031",
 "sku": null,
 "barcode": null,
-"shopify_qty": 502,
+"shopify_qty": 491,
 "unit_cost": 529.5,
 "levels": {
 "Stockgroup": null
@@ -5103,7 +5103,7 @@
 "variant_id": "55734051602767",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1357,
+"shopify_qty": 1325,
 "unit_cost": 525.4,
 "levels": {
 "Stockgroup": null
@@ -5121,7 +5121,7 @@
 "variant_id": "55734082404687",
 "sku": null,
 "barcode": null,
-"shopify_qty": 368,
+"shopify_qty": 342,
 "unit_cost": 1002.58,
 "levels": {
 "Stockgroup": null
@@ -5139,7 +5139,7 @@
 "variant_id": "55734103376207",
 "sku": null,
 "barcode": null,
-"shopify_qty": 368,
+"shopify_qty": 342,
 "unit_cost": 460.5,
 "levels": {
 "Stockgroup": null
@@ -5157,7 +5157,7 @@
 "variant_id": "55734109602127",
 "sku": null,
 "barcode": null,
-"shopify_qty": 368,
+"shopify_qty": 342,
 "unit_cost": 474.6,
 "levels": {
 "Stockgroup": null
@@ -5175,7 +5175,7 @@
 "variant_id": "55734126051663",
 "sku": null,
 "barcode": null,
-"shopify_qty": 561,
+"shopify_qty": 559,
 "unit_cost": 454.2,
 "levels": {
 "Stockgroup": null
@@ -5193,7 +5193,7 @@
 "variant_id": "55734140764495",
 "sku": null,
 "barcode": null,
-"shopify_qty": 561,
+"shopify_qty": 559,
 "unit_cost": 384.3,
 "levels": {
 "Stockgroup": null
@@ -5211,7 +5211,7 @@
 "variant_id": "55796914127183",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1357,
+"shopify_qty": 1325,
 "unit_cost": 314.7,
 "levels": {
 "Stockgroup": null
@@ -5229,7 +5229,7 @@
 "variant_id": "55797453390159",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2040,
+"shopify_qty": 2019,
 "unit_cost": 805.7,
 "levels": {
 "Stockgroup": null
@@ -5247,7 +5247,7 @@
 "variant_id": "55797710258511",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2232,
+"shopify_qty": 2220,
 "unit_cost": 772.4,
 "levels": {
 "Stockgroup": null
@@ -5265,7 +5265,7 @@
 "variant_id": "55797934162255",
 "sku": null,
 "barcode": null,
-"shopify_qty": 285,
+"shopify_qty": 251,
 "unit_cost": 364.9,
 "levels": {
 "Stockgroup": null
@@ -5283,7 +5283,7 @@
 "variant_id": "55798098755919",
 "sku": null,
 "barcode": null,
-"shopify_qty": 368,
+"shopify_qty": 342,
 "unit_cost": 813.48,
 "levels": {
 "Stockgroup": null
@@ -5301,7 +5301,7 @@
 "variant_id": "55798352544079",
 "sku": null,
 "barcode": null,
-"shopify_qty": 368,
+"shopify_qty": 342,
 "unit_cost": 628.9,
 "levels": {
 "Stockgroup": null
@@ -5319,7 +5319,7 @@
 "variant_id": "55798479814991",
 "sku": null,
 "barcode": null,
-"shopify_qty": 312,
+"shopify_qty": 274,
 "unit_cost": 371.5,
 "levels": {
 "Stockgroup": null
@@ -5337,7 +5337,7 @@
 "variant_id": "55799104307535",
 "sku": null,
 "barcode": null,
-"shopify_qty": 368,
+"shopify_qty": 342,
 "unit_cost": 846.1,
 "levels": {
 "Stockgroup": null
@@ -5355,7 +5355,7 @@
 "variant_id": "55799158374735",
 "sku": null,
 "barcode": null,
-"shopify_qty": 368,
+"shopify_qty": 342,
 "unit_cost": 1002.58,
 "levels": {
 "Stockgroup": null
@@ -5373,7 +5373,7 @@
 "variant_id": "55799186817359",
 "sku": null,
 "barcode": null,
-"shopify_qty": 368,
+"shopify_qty": 342,
 "unit_cost": 1683.7,
 "levels": {
 "Stockgroup": null
@@ -5391,7 +5391,7 @@
 "variant_id": "55889921573199",
 "sku": null,
 "barcode": null,
-"shopify_qty": 368,
+"shopify_qty": 342,
 "unit_cost": 403.7,
 "levels": {
 "Stockgroup": null
@@ -5409,7 +5409,7 @@
 "variant_id": "55890193219919",
 "sku": null,
 "barcode": null,
-"shopify_qty": 502,
+"shopify_qty": 491,
 "unit_cost": 496.2,
 "levels": {
 "Stockgroup": null
@@ -5427,7 +5427,7 @@
 "variant_id": "55890230378831",
 "sku": null,
 "barcode": null,
-"shopify_qty": 456,
+"shopify_qty": 443,
 "unit_cost": 717.88,
 "levels": {
 "Stockgroup": null
@@ -5445,7 +5445,7 @@
 "variant_id": "55890388517199",
 "sku": null,
 "barcode": null,
-"shopify_qty": 561,
+"shopify_qty": 559,
 "unit_cost": 663.8,
 "levels": {
 "Stockgroup": null
@@ -5463,7 +5463,7 @@
 "variant_id": "55890449662287",
 "sku": null,
 "barcode": null,
-"shopify_qty": 312,
+"shopify_qty": 274,
 "unit_cost": 336.2,
 "levels": {
 "Stockgroup": null
@@ -5481,7 +5481,7 @@
 "variant_id": "55890478858575",
 "sku": null,
 "barcode": null,
-"shopify_qty": 456,
+"shopify_qty": 443,
 "unit_cost": 492.68,
 "levels": {
 "Stockgroup": null
@@ -5499,10 +5499,10 @@
 "variant_id": "55970748760399",
 "sku": "5740007827617",
 "barcode": "5740007827617",
-"shopify_qty": 635,
+"shopify_qty": 630,
 "unit_cost": 579.71,
 "levels": {
-"Stockgroup": 635
+"Stockgroup": 630
 },
 "ean": "5740007827617",
 "components": null
@@ -5517,10 +5517,10 @@
 "variant_id": "55986345148751",
 "sku": "5740007827693",
 "barcode": "5740007827693",
-"shopify_qty": -40,
+"shopify_qty": 301,
 "unit_cost": 775.0,
 "levels": {
-"Stockgroup": -40
+"Stockgroup": 301
 },
 "ean": "5740007827693",
 "components": null
@@ -5535,10 +5535,10 @@
 "variant_id": "55987865059663",
 "sku": "5740007827679",
 "barcode": "5740007827679",
-"shopify_qty": -4,
+"shopify_qty": 8,
 "unit_cost": 371.01,
 "levels": {
-"Stockgroup": -4
+"Stockgroup": 8
 },
 "ean": "5740007827679",
 "components": null
@@ -5751,10 +5751,10 @@
 "variant_id": "56127034917199",
 "sku": "5740007813993",
 "barcode": "5740007813993",
-"shopify_qty": 27,
+"shopify_qty": 25,
 "unit_cost": 43.48,
 "levels": {
-"Stockgroup": 27
+"Stockgroup": 25
 },
 "ean": "5740007813993",
 "components": null
@@ -5805,10 +5805,10 @@
 "variant_id": "56127760793935",
 "sku": "5740007832598",
 "barcode": "5740007832598",
-"shopify_qty": 61,
+"shopify_qty": 52,
 "unit_cost": 23.19,
 "levels": {
-"Stockgroup": 61
+"Stockgroup": 52
 },
 "ean": "5740007832598",
 "components": null
@@ -5823,10 +5823,10 @@
 "variant_id": "56137843933519",
 "sku": "5740007832581",
 "barcode": "5740007832581",
-"shopify_qty": 581,
+"shopify_qty": 538,
 "unit_cost": 23.19,
 "levels": {
-"Stockgroup": 581
+"Stockgroup": 538
 },
 "ean": "5740007832581",
 "components": null
@@ -5841,10 +5841,10 @@
 "variant_id": "56138016063823",
 "sku": "5740007832574",
 "barcode": "5740007832574",
-"shopify_qty": 502,
+"shopify_qty": 479,
 "unit_cost": 23.19,
 "levels": {
-"Stockgroup": 502
+"Stockgroup": 479
 },
 "ean": "5740007832574",
 "components": null
@@ -5859,10 +5859,10 @@
 "variant_id": "56138189734223",
 "sku": "5740007832192",
 "barcode": "5740007832192",
-"shopify_qty": 2357,
+"shopify_qty": 2337,
 "unit_cost": 330.43,
 "levels": {
-"Stockgroup": 2357
+"Stockgroup": 2337
 },
 "ean": "5740007832192",
 "components": null
@@ -5877,10 +5877,10 @@
 "variant_id": "56138349478223",
 "sku": "5740007831829",
 "barcode": "5740007831829",
-"shopify_qty": 1902,
+"shopify_qty": 1891,
 "unit_cost": 347.83,
 "levels": {
-"Stockgroup": 1902
+"Stockgroup": 1891
 },
 "ean": "5740007831829",
 "components": null
@@ -5913,10 +5913,10 @@
 "variant_id": "56148645380431",
 "sku": "5740007832840",
 "barcode": "5740007832840",
-"shopify_qty": 89,
+"shopify_qty": 87,
 "unit_cost": 69.57,
 "levels": {
-"Stockgroup": 89
+"Stockgroup": 87
 },
 "ean": "5740007832840",
 "components": null
@@ -5967,10 +5967,10 @@
 "variant_id": "56148692074831",
 "sku": "5740007832789",
 "barcode": "5740007832789",
-"shopify_qty": 115,
+"shopify_qty": 113,
 "unit_cost": 249.28,
 "levels": {
-"Stockgroup": 115
+"Stockgroup": 113
 },
 "ean": "5740007832789",
 "components": null
@@ -6021,10 +6021,10 @@
 "variant_id": "56163086958927",
 "sku": "5206492030111",
 "barcode": "5206492030111",
-"shopify_qty": 641,
+"shopify_qty": 639,
 "unit_cost": 7.25,
 "levels": {
-"Stockgroup": 641
+"Stockgroup": 639
 },
 "ean": "5206492030111",
 "components": null
@@ -6039,10 +6039,10 @@
 "variant_id": "56163782459727",
 "sku": "R2-5740007827617",
 "barcode": "5740007818899",
-"shopify_qty": 106,
+"shopify_qty": 105,
 "unit_cost": 92.75,
 "levels": {
-"Stockgroup": 106
+"Stockgroup": 105
 },
 "ean": "5740007818899",
 "components": null
@@ -6057,10 +6057,10 @@
 "variant_id": "56163782492495",
 "sku": "R1-5740007827617",
 "barcode": "5740007818875",
-"shopify_qty": 97,
+"shopify_qty": 96,
 "unit_cost": 92.75,
 "levels": {
-"Stockgroup": 97
+"Stockgroup": 96
 },
 "ean": "5740007818875",
 "components": null
@@ -6075,10 +6075,10 @@
 "variant_id": "56321621524815",
 "sku": "5740007833281",
 "barcode": "5740007833281",
-"shopify_qty": 2324,
+"shopify_qty": 2171,
 "unit_cost": 7.25,
 "levels": {
-"Stockgroup": 2324
+"Stockgroup": 2171
 },
 "ean": "5740007833281",
 "components": null
@@ -6111,10 +6111,10 @@
 "variant_id": "56321642004815",
 "sku": "5740007835186",
 "barcode": "5740007835186",
-"shopify_qty": 265,
+"shopify_qty": 266,
 "unit_cost": 43.48,
 "levels": {
-"Stockgroup": 265
+"Stockgroup": 266
 },
 "ean": "5740007835186",
 "components": null
@@ -6129,7 +6129,7 @@
 "variant_id": "56321989673295",
 "sku": null,
 "barcode": null,
-"shopify_qty": 265,
+"shopify_qty": 266,
 "unit_cost": 1284.07,
 "levels": {
 "Stockgroup": null
@@ -6165,10 +6165,10 @@
 "variant_id": "56493071597903",
 "sku": "5740007832949",
 "barcode": "5740007832949",
-"shopify_qty": 227,
+"shopify_qty": 222,
 "unit_cost": 221.53,
 "levels": {
-"Stockgroup": 227
+"Stockgroup": 222
 },
 "ean": "5740007832949",
 "components": null
@@ -6201,10 +6201,10 @@
 "variant_id": "56548250222927",
 "sku": "5740007831836",
 "barcode": "5740007831836",
-"shopify_qty": 732,
+"shopify_qty": 867,
 "unit_cost": 43.43,
 "levels": {
-"Stockgroup": 732
+"Stockgroup": 867
 },
 "ean": "5740007831836",
 "components": null
@@ -6219,7 +6219,7 @@
 "variant_id": "56557458030927",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1538,
+"shopify_qty": 1474,
 "unit_cost": 385.6,
 "levels": {
 "Stockgroup": null
@@ -6237,10 +6237,10 @@
 "variant_id": "56767795462479",
 "sku": "5740007832505",
 "barcode": "5740007832505",
-"shopify_qty": 204,
+"shopify_qty": 199,
 "unit_cost": 86.96,
 "levels": {
-"Stockgroup": 204
+"Stockgroup": 199
 },
 "ean": "5740007832505",
 "components": null
@@ -6273,10 +6273,10 @@
 "variant_id": "57146703446351",
 "sku": "5740007837326",
 "barcode": "5740007837326",
-"shopify_qty": 0,
+"shopify_qty": 194,
 "unit_cost": 43.48,
 "levels": {
-"Stockgroup": 0
+"Stockgroup": 194
 },
 "ean": "5740007837326",
 "components": null
@@ -6309,10 +6309,10 @@
 "variant_id": "57459268682063",
 "sku": "5740007838187",
 "barcode": "5740007838187",
-"shopify_qty": 209,
+"shopify_qty": 204,
 "unit_cost": 1449.28,
 "levels": {
-"Stockgroup": 209
+"Stockgroup": 204
 },
 "ean": "5740007838187",
 "components": null
@@ -6417,10 +6417,10 @@
 "variant_id": "57545256403279",
 "sku": "5740007838378",
 "barcode": "5740007838378",
-"shopify_qty": 399,
+"shopify_qty": 397,
 "unit_cost": 43.48,
 "levels": {
-"Stockgroup": 399
+"Stockgroup": 397
 },
 "ean": "5740007838378",
 "components": null
@@ -6453,10 +6453,10 @@
 "variant_id": "57583399076175",
 "sku": "5740007841583",
 "barcode": "5740007841583",
-"shopify_qty": 50,
+"shopify_qty": 43,
 "unit_cost": 252.84,
 "levels": {
-"Stockgroup": 50
+"Stockgroup": 43
 },
 "ean": "5740007841583",
 "components": null
@@ -6471,10 +6471,10 @@
 "variant_id": "57797700026703",
 "sku": "5740007838163",
 "barcode": "5740007838163",
-"shopify_qty": 1210,
+"shopify_qty": 1205,
 "unit_cost": 231.88,
 "levels": {
-"Stockgroup": 1210
+"Stockgroup": 1205
 },
 "ean": "5740007838163",
 "components": null
@@ -6507,7 +6507,7 @@
 "variant_id": "57891858645327",
 "sku": null,
 "barcode": null,
-"shopify_qty": 97,
+"shopify_qty": 96,
 "unit_cost": 765.21,
 "levels": {
 "Stockgroup": null
@@ -6525,7 +6525,7 @@
 "variant_id": "57891903144271",
 "sku": null,
 "barcode": null,
-"shopify_qty": 97,
+"shopify_qty": 96,
 "unit_cost": 173.74,
 "levels": {
 "Stockgroup": null
@@ -6579,10 +6579,10 @@
 "variant_id": "58116016931151",
 "sku": "5740007839719",
 "barcode": "5740007839719",
-"shopify_qty": 2070,
+"shopify_qty": 2067,
 "unit_cost": 48.14,
 "levels": {
-"Stockgroup": 2070
+"Stockgroup": 2067
 },
 "ean": "5740007839719",
 "components": null
@@ -6597,10 +6597,10 @@
 "variant_id": "58127137603919",
 "sku": "7072719024427",
 "barcode": "7072719024427",
-"shopify_qty": 64,
+"shopify_qty": 56,
 "unit_cost": 39.0,
 "levels": {
-"Stockgroup": 64
+"Stockgroup": 56
 },
 "ean": "7072719024427",
 "components": null
@@ -6633,10 +6633,10 @@
 "variant_id": "58127540060495",
 "sku": "7072719024434",
 "barcode": "7072719024434",
-"shopify_qty": 86,
+"shopify_qty": 78,
 "unit_cost": 39.0,
 "levels": {
-"Stockgroup": 86
+"Stockgroup": 78
 },
 "ean": "7072719024434",
 "components": null
@@ -6651,10 +6651,10 @@
 "variant_id": "58127584133455",
 "sku": "7072719024458",
 "barcode": "7072719024458",
-"shopify_qty": 7,
+"shopify_qty": 2,
 "unit_cost": 39.0,
 "levels": {
-"Stockgroup": 7
+"Stockgroup": 2
 },
 "ean": "7072719024458",
 "components": null
@@ -6687,10 +6687,10 @@
 "variant_id": "58127604711759",
 "sku": "7072719024441",
 "barcode": "7072719024441",
-"shopify_qty": 19,
+"shopify_qty": 14,
 "unit_cost": 39.0,
 "levels": {
-"Stockgroup": 19
+"Stockgroup": 14
 },
 "ean": "7072719024441",
 "components": null
@@ -6723,10 +6723,10 @@
 "variant_id": "58216102560079",
 "sku": "5740007843112",
 "barcode": "5740007843112",
-"shopify_qty": 1123,
+"shopify_qty": 1119,
 "unit_cost": 17.93,
 "levels": {
-"Stockgroup": 1123
+"Stockgroup": 1119
 },
 "ean": "5740007843112",
 "components": null
@@ -6741,10 +6741,10 @@
 "variant_id": "58290568134991",
 "sku": "5740007836671",
 "barcode": "5740007836671",
-"shopify_qty": 164,
+"shopify_qty": 162,
 "unit_cost": 147.04,
 "levels": {
-"Stockgroup": 164
+"Stockgroup": 162
 },
 "ean": "5740007836671",
 "components": null
@@ -6759,10 +6759,10 @@
 "variant_id": "58345930326351",
 "sku": "5740007841569",
 "barcode": "5740007841569",
-"shopify_qty": 2146,
+"shopify_qty": 2144,
 "unit_cost": 181.05,
 "levels": {
-"Stockgroup": 2146
+"Stockgroup": 2144
 },
 "ean": "5740007841569",
 "components": null
@@ -6777,7 +6777,7 @@
 "variant_id": "58387492503887",
 "sku": null,
 "barcode": null,
-"shopify_qty": 265,
+"shopify_qty": 266,
 "unit_cost": 2059.07,
 "levels": {
 "Stockgroup": null
@@ -6795,10 +6795,10 @@
 "variant_id": "58437821432143",
 "sku": "5740007842535",
 "barcode": "5740007842535",
-"shopify_qty": 43,
+"shopify_qty": 37,
 "unit_cost": 187.93,
 "levels": {
-"Stockgroup": 43
+"Stockgroup": 37
 },
 "ean": "5740007842535",
 "components": null
@@ -6831,10 +6831,10 @@
 "variant_id": "58437911150927",
 "sku": "5740007843754",
 "barcode": "5740007843754",
-"shopify_qty": 428,
+"shopify_qty": 421,
 "unit_cost": 35.24,
 "levels": {
-"Stockgroup": 428
+"Stockgroup": 421
 },
 "ean": "5740007843754",
 "components": null
@@ -6849,10 +6849,10 @@
 "variant_id": "58437913084239",
 "sku": "5740007843778",
 "barcode": "5740007843778",
-"shopify_qty": 563,
+"shopify_qty": 559,
 "unit_cost": 35.24,
 "levels": {
-"Stockgroup": 563
+"Stockgroup": 559
 },
 "ean": "5740007843778",
 "components": null
@@ -6867,7 +6867,7 @@
 "variant_id": "58438085738831",
 "sku": null,
 "barcode": null,
-"shopify_qty": 428,
+"shopify_qty": 421,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -6885,10 +6885,10 @@
 "variant_id": "58473912140111",
 "sku": "5740007844096",
 "barcode": "5740007844096",
-"shopify_qty": 294,
+"shopify_qty": 286,
 "unit_cost": 76.14,
 "levels": {
-"Stockgroup": 294
+"Stockgroup": 286
 },
 "ean": "5740007844096",
 "components": null
@@ -6903,7 +6903,7 @@
 "variant_id": "56524910035288",
 "sku": "5740007835223",
 "barcode": "5740007835223",
-"shopify_qty": 7064,
+"shopify_qty": 7042,
 "unit_cost": 11.98,
 "levels": {},
 "ean": "5740007835223",
@@ -6919,7 +6919,7 @@
 "variant_id": "56524922913112",
 "sku": "5740007835247",
 "barcode": "5740007835247",
-"shopify_qty": 11027,
+"shopify_qty": 10988,
 "unit_cost": 14.97,
 "levels": {},
 "ean": "5740007835247",
@@ -6935,7 +6935,7 @@
 "variant_id": "56524925370712",
 "sku": "5740007835261",
 "barcode": "5740007835261",
-"shopify_qty": 10906,
+"shopify_qty": 10846,
 "unit_cost": 17.96,
 "levels": {},
 "ean": "5740007835261",
@@ -6951,7 +6951,7 @@
 "variant_id": "56524928418136",
 "sku": "5740007836138",
 "barcode": "5740007836138",
-"shopify_qty": 2088,
+"shopify_qty": 2068,
 "unit_cost": 21.17,
 "levels": {},
 "ean": "5740007836138",
@@ -6967,7 +6967,7 @@
 "variant_id": "56524934644056",
 "sku": "5740007835346",
 "barcode": "5740007835346",
-"shopify_qty": 2242,
+"shopify_qty": 2231,
 "unit_cost": 12.88,
 "levels": {},
 "ean": "5740007835346",
@@ -6983,7 +6983,7 @@
 "variant_id": "56524935889240",
 "sku": "5740007835285",
 "barcode": "5740007835285",
-"shopify_qty": 2132,
+"shopify_qty": 2123,
 "unit_cost": 16.75,
 "levels": {},
 "ean": "5740007835285",
@@ -6999,7 +6999,7 @@
 "variant_id": "56524936282456",
 "sku": "5740007835308",
 "barcode": "5740007835308",
-"shopify_qty": 2396,
+"shopify_qty": 2385,
 "unit_cost": 20.08,
 "levels": {},
 "ean": "5740007835308",
@@ -7015,7 +7015,7 @@
 "variant_id": "56524937298264",
 "sku": "5740007835322",
 "barcode": "5740007835322",
-"shopify_qty": 1525,
+"shopify_qty": 1522,
 "unit_cost": 26.84,
 "levels": {},
 "ean": "5740007835322",
@@ -7031,7 +7031,7 @@
 "variant_id": "56524943327576",
 "sku": "5740007835360",
 "barcode": "5740007835360",
-"shopify_qty": 3477,
+"shopify_qty": 3452,
 "unit_cost": 21.04,
 "levels": {},
 "ean": "5740007835360",
@@ -7047,7 +7047,7 @@
 "variant_id": "56524944539992",
 "sku": "5740007835384",
 "barcode": "5740007835384",
-"shopify_qty": 5167,
+"shopify_qty": 5141,
 "unit_cost": 24.05,
 "levels": {},
 "ean": "5740007835384",
@@ -7079,7 +7079,7 @@
 "variant_id": "56539783496024",
 "sku": "5740007835421",
 "barcode": "5740007835421",
-"shopify_qty": 3283,
+"shopify_qty": 3277,
 "unit_cost": 28.45,
 "levels": {},
 "ean": "5740007835421",
@@ -7095,7 +7095,7 @@
 "variant_id": "56539784675672",
 "sku": "5740007835445",
 "barcode": "5740007835445",
-"shopify_qty": 660,
+"shopify_qty": 655,
 "unit_cost": 21.47,
 "levels": {},
 "ean": "5740007835445",
@@ -7111,7 +7111,7 @@
 "variant_id": "56539785789784",
 "sku": "5740007835469",
 "barcode": "5740007835469",
-"shopify_qty": 577,
+"shopify_qty": 574,
 "unit_cost": 21.47,
 "levels": {},
 "ean": "5740007835469",
@@ -7127,7 +7127,7 @@
 "variant_id": "56539796373848",
 "sku": "5740007835483",
 "barcode": "5740007835483",
-"shopify_qty": 714,
+"shopify_qty": 713,
 "unit_cost": 21.47,
 "levels": {},
 "ean": "5740007835483",
@@ -7143,7 +7143,7 @@
 "variant_id": "56539799683416",
 "sku": "5740007835506",
 "barcode": "5740007835506",
-"shopify_qty": 609,
+"shopify_qty": 607,
 "unit_cost": 13.42,
 "levels": {},
 "ean": "5740007835506",
@@ -7159,7 +7159,7 @@
 "variant_id": "56539804762456",
 "sku": "5740007835520",
 "barcode": "5740007835520",
-"shopify_qty": 680,
+"shopify_qty": 677,
 "unit_cost": 21.47,
 "levels": {},
 "ean": "5740007835520",
@@ -7175,7 +7175,7 @@
 "variant_id": "56539814920536",
 "sku": "5740007835568",
 "barcode": "5740007835568",
-"shopify_qty": 664,
+"shopify_qty": 651,
 "unit_cost": 10.73,
 "levels": {},
 "ean": "5740007835568",
@@ -7207,7 +7207,7 @@
 "variant_id": "56539849556312",
 "sku": "5740007835834",
 "barcode": "5740007835834",
-"shopify_qty": 2839,
+"shopify_qty": 2836,
 "unit_cost": 26.84,
 "levels": {},
 "ean": "5740007835834",
@@ -7239,7 +7239,7 @@
 "variant_id": "56845343555928",
 "sku": null,
 "barcode": null,
-"shopify_qty": 10906,
+"shopify_qty": 10846,
 "unit_cost": 32.98,
 "levels": {},
 "ean": null,
@@ -7255,7 +7255,7 @@
 "variant_id": "56845652296024",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1525,
+"shopify_qty": 1522,
 "unit_cost": 38.77,
 "levels": {},
 "ean": null,
@@ -7271,7 +7271,7 @@
 "variant_id": "56845700563288",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2132,
+"shopify_qty": 2123,
 "unit_cost": 28.7,
 "levels": {},
 "ean": null,
@@ -7287,7 +7287,7 @@
 "variant_id": "56845714227544",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1525,
+"shopify_qty": 1522,
 "unit_cost": 56.34,
 "levels": {},
 "ean": null,
@@ -7303,7 +7303,7 @@
 "variant_id": "56845733036376",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2088,
+"shopify_qty": 2068,
 "unit_cost": 41.98,
 "levels": {},
 "ean": null,
@@ -7319,7 +7319,7 @@
 "variant_id": "56845747552600",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2396,
+"shopify_qty": 2385,
 "unit_cost": 32.02,
 "levels": {},
 "ean": null,
@@ -7335,7 +7335,7 @@
 "variant_id": "56845801357656",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2132,
+"shopify_qty": 2123,
 "unit_cost": 139.54,
 "levels": {},
 "ean": null,
@@ -7351,7 +7351,7 @@
 "variant_id": "56845820920152",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1525,
+"shopify_qty": 1522,
 "unit_cost": 79.79,
 "levels": {},
 "ean": null,
@@ -7367,7 +7367,7 @@
 "variant_id": "56845908509016",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2132,
+"shopify_qty": 2123,
 "unit_cost": 69.72,
 "levels": {},
 "ean": null,
@@ -7383,7 +7383,7 @@
 "variant_id": "56845996163416",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2132,
+"shopify_qty": 2123,
 "unit_cost": 31.7,
 "levels": {},
 "ean": null,
@@ -7399,7 +7399,7 @@
 "variant_id": "56846180614488",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2132,
+"shopify_qty": 2123,
 "unit_cost": 49.59,
 "levels": {},
 "ean": null,
@@ -7415,7 +7415,7 @@
 "variant_id": "56846239727960",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1525,
+"shopify_qty": 1522,
 "unit_cost": 63.52,
 "levels": {},
 "ean": null,
@@ -7431,7 +7431,7 @@
 "variant_id": "56846285799768",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2132,
+"shopify_qty": 2123,
 "unit_cost": 29.56,
 "levels": {},
 "ean": null,
@@ -7447,7 +7447,7 @@
 "variant_id": "56846319026520",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2088,
+"shopify_qty": 2068,
 "unit_cost": 65.96,
 "levels": {},
 "ean": null,
@@ -7463,7 +7463,7 @@
 "variant_id": "56846365360472",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1480,
+"shopify_qty": 1472,
 "unit_cost": 80.0,
 "levels": {},
 "ean": null,
@@ -7479,7 +7479,7 @@
 "variant_id": "56846403436888",
 "sku": null,
 "barcode": null,
-"shopify_qty": 7064,
+"shopify_qty": 7042,
 "unit_cost": 26.98,
 "levels": {},
 "ean": null,
@@ -7495,7 +7495,7 @@
 "variant_id": "56846459699544",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2396,
+"shopify_qty": 2385,
 "unit_cost": 38.02,
 "levels": {},
 "ean": null,
@@ -7511,7 +7511,7 @@
 "variant_id": "56846497251672",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2132,
+"shopify_qty": 2123,
 "unit_cost": 36.74,
 "levels": {},
 "ean": null,
@@ -7527,7 +7527,7 @@
 "variant_id": "56846543421784",
 "sku": null,
 "barcode": null,
-"shopify_qty": 7064,
+"shopify_qty": 7042,
 "unit_cost": 44.97,
 "levels": {},
 "ean": null,
@@ -7543,7 +7543,7 @@
 "variant_id": "56846612300120",
 "sku": null,
 "barcode": null,
-"shopify_qty": 3477,
+"shopify_qty": 3452,
 "unit_cost": 44.98,
 "levels": {},
 "ean": null,
@@ -7559,7 +7559,7 @@
 "variant_id": "56846684979544",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1525,
+"shopify_qty": 1522,
 "unit_cost": 187.31,
 "levels": {},
 "ean": null,
@@ -7575,7 +7575,7 @@
 "variant_id": "56846737342808",
 "sku": null,
 "barcode": null,
-"shopify_qty": 427,
+"shopify_qty": 426,
 "unit_cost": 125.9,
 "levels": {},
 "ean": null,
@@ -7591,7 +7591,7 @@
 "variant_id": "57044518142296",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2132,
+"shopify_qty": 2123,
 "unit_cost": 118.54,
 "levels": {},
 "ean": null,
@@ -7607,7 +7607,7 @@
 "variant_id": "57044753187160",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1525,
+"shopify_qty": 1522,
 "unit_cost": 166.31,
 "levels": {},
 "ean": null,
@@ -7623,7 +7623,7 @@
 "variant_id": "57058624110936",
 "sku": null,
 "barcode": null,
-"shopify_qty": -11,
+"shopify_qty": -12,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -7735,7 +7735,7 @@
 "variant_id": "57199905243480",
 "sku": "5740007841361",
 "barcode": "5740007841361",
-"shopify_qty": 300,
+"shopify_qty": 299,
 "unit_cost": 23.01,
 "levels": {},
 "ean": "5740007841361",
@@ -7751,7 +7751,7 @@
 "variant_id": "57230763426136",
 "sku": "5740007837449",
 "barcode": "5740007837449",
-"shopify_qty": 38,
+"shopify_qty": 30,
 "unit_cost": 3.31,
 "levels": {},
 "ean": "5740007837449",
@@ -7767,7 +7767,7 @@
 "variant_id": "57230779613528",
 "sku": "5740007837326",
 "barcode": "5740007837326",
-"shopify_qty": 50,
+"shopify_qty": 42,
 "unit_cost": 3.31,
 "levels": {},
 "ean": "5740007837326",
@@ -7799,7 +7799,7 @@
 "variant_id": "57230785249624",
 "sku": "5740007837401",
 "barcode": "5740007837401",
-"shopify_qty": 96,
+"shopify_qty": 95,
 "unit_cost": 3.31,
 "levels": {},
 "ean": "5740007837401",
@@ -7815,7 +7815,7 @@
 "variant_id": "57230898037080",
 "sku": "5740007831836",
 "barcode": "5740007831836",
-"shopify_qty": 1480,
+"shopify_qty": 1472,
 "unit_cost": 6.63,
 "levels": {},
 "ean": "5740007831836",
@@ -7831,7 +7831,7 @@
 "variant_id": "57246109106520",
 "sku": "5740007835629",
 "barcode": "5740007835629",
-"shopify_qty": 1554,
+"shopify_qty": 1552,
 "unit_cost": 2.25,
 "levels": {},
 "ean": "5740007835629",
@@ -7847,7 +7847,7 @@
 "variant_id": "57246109434200",
 "sku": "5740007835643",
 "barcode": "5740007835643",
-"shopify_qty": 982,
+"shopify_qty": 969,
 "unit_cost": 2.25,
 "levels": {},
 "ean": "5740007835643",
@@ -7863,7 +7863,7 @@
 "variant_id": "57272421613912",
 "sku": null,
 "barcode": null,
-"shopify_qty": 94,
+"shopify_qty": 91,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -7879,7 +7879,7 @@
 "variant_id": "57272839209304",
 "sku": "9789083455617",
 "barcode": "9789083455617",
-"shopify_qty": 94,
+"shopify_qty": 91,
 "unit_cost": 8.53,
 "levels": {},
 "ean": "9789083455617",
@@ -7911,7 +7911,7 @@
 "variant_id": "57282980938072",
 "sku": "5740007835902",
 "barcode": "5740007835902",
-"shopify_qty": 289,
+"shopify_qty": 279,
 "unit_cost": 10.73,
 "levels": {},
 "ean": "5740007835902",
@@ -7959,7 +7959,7 @@
 "variant_id": "57517224132952",
 "sku": null,
 "barcode": null,
-"shopify_qty": 38,
+"shopify_qty": 30,
 "unit_cost": 21.34,
 "levels": {},
 "ean": null,
@@ -7975,7 +7975,7 @@
 "variant_id": "57517224198488",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2396,
+"shopify_qty": 2385,
 "unit_cost": 38.11,
 "levels": {},
 "ean": null,
@@ -7991,7 +7991,7 @@
 "variant_id": "57532210053464",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2088,
+"shopify_qty": 2068,
 "unit_cost": 39.24,
 "levels": {},
 "ean": null,
@@ -8007,7 +8007,7 @@
 "variant_id": "57544542224728",
 "sku": null,
 "barcode": null,
-"shopify_qty": 3477,
+"shopify_qty": 3452,
 "unit_cost": 39.07,
 "levels": {},
 "ean": null,
@@ -8023,7 +8023,7 @@
 "variant_id": "57544542585176",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2088,
+"shopify_qty": 2068,
 "unit_cost": 63.0,
 "levels": {},
 "ean": null,
@@ -8039,7 +8039,7 @@
 "variant_id": "57544543404376",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1525,
+"shopify_qty": 1522,
 "unit_cost": 84.52,
 "levels": {},
 "ean": null,
@@ -8055,7 +8055,7 @@
 "variant_id": "57544577417560",
 "sku": null,
 "barcode": null,
-"shopify_qty": 38,
+"shopify_qty": 30,
 "unit_cost": 24.35,
 "levels": {},
 "ean": null,
@@ -8071,7 +8071,7 @@
 "variant_id": "57544631026008",
 "sku": null,
 "barcode": null,
-"shopify_qty": 38,
+"shopify_qty": 30,
 "unit_cost": 59.43,
 "levels": {},
 "ean": null,
@@ -8087,7 +8087,7 @@
 "variant_id": "57669325259096",
 "sku": "5740007835780",
 "barcode": "5740007835780",
-"shopify_qty": 1876,
+"shopify_qty": 1874,
 "unit_cost": 53.69,
 "levels": {},
 "ean": "5740007835780",
@@ -8103,7 +8103,7 @@
 "variant_id": "57704661352792",
 "sku": "5740007843112",
 "barcode": "5740007843112",
-"shopify_qty": 972,
+"shopify_qty": 971,
 "unit_cost": 1.61,
 "levels": {},
 "ean": "5740007843112",
@@ -8119,7 +8119,7 @@
 "variant_id": "57709835452760",
 "sku": "5740007835605",
 "barcode": "5740007835605",
-"shopify_qty": 1237,
+"shopify_qty": 1233,
 "unit_cost": 7.52,
 "levels": {},
 "ean": "5740007835605",
@@ -8135,7 +8135,7 @@
 "variant_id": "57710225293656",
 "sku": "5740007835766",
 "barcode": "5740007835766",
-"shopify_qty": 1626,
+"shopify_qty": 1619,
 "unit_cost": 13.42,
 "levels": {},
 "ean": "5740007835766",
@@ -8151,7 +8151,7 @@
 "variant_id": "57762209726808",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1876,
+"shopify_qty": 1874,
 "unit_cost": 71.72,
 "levels": {},
 "ean": null,
@@ -8167,7 +8167,7 @@
 "variant_id": "57762210447704",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1876,
+"shopify_qty": 1874,
 "unit_cost": 86.75,
 "levels": {},
 "ean": null,
@@ -8183,7 +8183,7 @@
 "variant_id": "57762211561816",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1876,
+"shopify_qty": 1874,
 "unit_cost": 77.74,
 "levels": {},
 "ean": null,
@@ -8199,7 +8199,7 @@
 "variant_id": "57762211725656",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1876,
+"shopify_qty": 1874,
 "unit_cost": 80.53,
 "levels": {},
 "ean": null,
@@ -8215,7 +8215,7 @@
 "variant_id": "57762212053336",
 "sku": null,
 "barcode": null,
-"shopify_qty": 664,
+"shopify_qty": 651,
 "unit_cost": 85.36,
 "levels": {},
 "ean": null,
@@ -8231,7 +8231,7 @@
 "variant_id": "57813161869656",
 "sku": null,
 "barcode": null,
-"shopify_qty": 38,
+"shopify_qty": 30,
 "unit_cost": 6.62,
 "levels": {},
 "ean": null,
@@ -8279,7 +8279,7 @@
 "variant_id": "57821716447576",
 "sku": "5740007835247+5740007835261",
 "barcode": null,
-"shopify_qty": 10906,
+"shopify_qty": 10846,
 "unit_cost": 33.06,
 "levels": {},
 "ean": null,
@@ -8298,7 +8298,7 @@
 "variant_id": "57822031216984",
 "sku": "5740007835223+5740007835247",
 "barcode": null,
-"shopify_qty": 7064,
+"shopify_qty": 7042,
 "unit_cost": 27.06,
 "levels": {},
 "ean": null,
@@ -8317,7 +8317,7 @@
 "variant_id": "57822033936728",
 "sku": "5740007835261+5740007836138",
 "barcode": null,
-"shopify_qty": 2088,
+"shopify_qty": 2068,
 "unit_cost": 39.28,
 "levels": {},
 "ean": null,
@@ -8336,7 +8336,7 @@
 "variant_id": "57822035837272",
 "sku": "5740007835247+5740007835261+5740007836138",
 "barcode": null,
-"shopify_qty": 2088,
+"shopify_qty": 2068,
 "unit_cost": 54.31,
 "levels": {},
 "ean": null,
@@ -8356,7 +8356,7 @@
 "variant_id": "57931864211800",
 "sku": "5740007841934",
 "barcode": "5740007841934",
-"shopify_qty": 730,
+"shopify_qty": 722,
 "unit_cost": 10.7,
 "levels": {},
 "ean": "5740007841934",
@@ -8372,7 +8372,7 @@
 "variant_id": "57931879874904",
 "sku": "5740007842498",
 "barcode": "5740007842498",
-"shopify_qty": 427,
+"shopify_qty": 426,
 "unit_cost": 17.12,
 "levels": {},
 "ean": "5740007842498",
@@ -8388,7 +8388,7 @@
 "variant_id": "57931936923992",
 "sku": "5740007842658",
 "barcode": "5740007842658",
-"shopify_qty": 0,
+"shopify_qty": -1,
 "unit_cost": 11.19,
 "levels": {},
 "ean": "5740007842658",
@@ -8420,7 +8420,7 @@
 "variant_id": "57931938988376",
 "sku": "5740007843099",
 "barcode": "5740007843099",
-"shopify_qty": 1837,
+"shopify_qty": 1830,
 "unit_cost": 2.14,
 "levels": {},
 "ean": "5740007843099",
@@ -8452,7 +8452,7 @@
 "variant_id": "58110808162648",
 "sku": null,
 "barcode": null,
-"shopify_qty": 5167,
+"shopify_qty": 5141,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8468,7 +8468,7 @@
 "variant_id": "58110808195416",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2088,
+"shopify_qty": 2068,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8484,7 +8484,7 @@
 "variant_id": "58110808228184",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2088,
+"shopify_qty": 2068,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8500,7 +8500,7 @@
 "variant_id": "58110808260952",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1480,
+"shopify_qty": 1472,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8516,7 +8516,7 @@
 "variant_id": "58110808293720",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1525,
+"shopify_qty": 1522,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8532,7 +8532,7 @@
 "variant_id": "58374831636824",
 "sku": "5740007842313",
 "barcode": "5740007842313",
-"shopify_qty": 331,
+"shopify_qty": 332,
 "unit_cost": 5.37,
 "levels": {},
 "ean": "5740007842313",
@@ -8548,7 +8548,7 @@
 "variant_id": "58420951810392",
 "sku": null,
 "barcode": null,
-"shopify_qty": 0,
+"shopify_qty": -1,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8564,7 +8564,7 @@
 "variant_id": "58420961116504",
 "sku": null,
 "barcode": null,
-"shopify_qty": 331,
+"shopify_qty": 332,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8580,7 +8580,7 @@
 "variant_id": "58420967113048",
 "sku": null,
 "barcode": null,
-"shopify_qty": 0,
+"shopify_qty": -1,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8596,7 +8596,7 @@
 "variant_id": "58439971995992",
 "sku": null,
 "barcode": null,
-"shopify_qty": 300,
+"shopify_qty": 299,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8612,7 +8612,7 @@
 "variant_id": "58467325509976",
 "sku": "5740007844416",
 "barcode": null,
-"shopify_qty": 3011,
+"shopify_qty": 2999,
 "unit_cost": 1.35,
 "levels": {},
 "ean": "5740007844416",
@@ -8628,7 +8628,7 @@
 "variant_id": "58536224424280",
 "sku": "5740007843655",
 "barcode": null,
-"shopify_qty": 3867,
+"shopify_qty": 3855,
 "unit_cost": 21.48,
 "levels": {},
 "ean": "5740007843655",
@@ -8644,7 +8644,7 @@
 "variant_id": "58536224588120",
 "sku": "5740007843891",
 "barcode": null,
-"shopify_qty": 2474,
+"shopify_qty": 2471,
 "unit_cost": 16.11,
 "levels": {},
 "ean": "5740007843891",
@@ -8660,7 +8660,7 @@
 "variant_id": "58607974613336",
 "sku": "5740007844478",
 "barcode": null,
-"shopify_qty": 1642,
+"shopify_qty": 1641,
 "unit_cost": 18.15,
 "levels": {},
 "ean": "5740007844478",
@@ -8676,7 +8676,7 @@
 "variant_id": "58607981658456",
 "sku": "5740007844492",
 "barcode": null,
-"shopify_qty": 1304,
+"shopify_qty": 1297,
 "unit_cost": 24.16,
 "levels": {},
 "ean": "5740007844492",
@@ -8692,7 +8692,7 @@
 "variant_id": "58608049160536",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1626,
+"shopify_qty": 1619,
 "unit_cost": 44.02,
 "levels": {},
 "ean": null,
@@ -8708,7 +8708,7 @@
 "variant_id": "58682887602520",
 "sku": null,
 "barcode": null,
-"shopify_qty": 289,
+"shopify_qty": 279,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8724,7 +8724,7 @@
 "variant_id": "58784246890840",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1304,
+"shopify_qty": 1297,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8740,7 +8740,7 @@
 "variant_id": "58786116206936",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1642,
+"shopify_qty": 1641,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8788,7 +8788,7 @@
 "variant_id": "58860373082456",
 "sku": "5740007845680",
 "barcode": "5740007845680",
-"shopify_qty": 528,
+"shopify_qty": 492,
 "unit_cost": 10.74,
 "levels": {},
 "ean": "5740007845680",
@@ -8804,7 +8804,7 @@
 "variant_id": "58860373147992",
 "sku": "5740007846281",
 "barcode": "5740007846281",
-"shopify_qty": 798,
+"shopify_qty": 797,
 "unit_cost": 37.58,
 "levels": {},
 "ean": "5740007846281",
@@ -8820,7 +8820,7 @@
 "variant_id": "58860373213528",
 "sku": "5740007841262",
 "barcode": "5740007841262",
-"shopify_qty": 2936,
+"shopify_qty": 2888,
 "unit_cost": 23.09,
 "levels": {},
 "ean": "5740007841262",
@@ -8836,7 +8836,7 @@
 "variant_id": "58860373442904",
 "sku": "5740007845765",
 "barcode": "5740007845765",
-"shopify_qty": 539,
+"shopify_qty": 534,
 "unit_cost": 13.53,
 "levels": {},
 "ean": "5740007845765",
@@ -8900,7 +8900,7 @@
 "variant_id": "58907804434776",
 "sku": null,
 "barcode": null,
-"shopify_qty": 3477,
+"shopify_qty": 3452,
 "unit_cost": 63.05,
 "levels": {},
 "ean": null,
@@ -8968,10 +8968,10 @@
 "variant_id": "54804378190166",
 "sku": "5740007841781",
 "barcode": "5740007841781",
-"shopify_qty": 188,
+"shopify_qty": 182,
 "unit_cost": 1.43,
 "levels": {
-"3PL - Finland": 188
+"3PL - Finland": 182
 },
 "ean": "5740007841781",
 "components": null
@@ -8986,10 +8986,10 @@
 "variant_id": "54804378222934",
 "sku": "5740007838910",
 "barcode": "5740007838910",
-"shopify_qty": 54,
+"shopify_qty": 52,
 "unit_cost": 21.47,
 "levels": {
-"3PL - Finland": 54
+"3PL - Finland": 52
 },
 "ean": "5740007838910",
 "components": null
@@ -9004,10 +9004,10 @@
 "variant_id": "54804378288470",
 "sku": "5740007839368",
 "barcode": "5740007839368",
-"shopify_qty": 42,
+"shopify_qty": 40,
 "unit_cost": 2.25,
 "levels": {
-"3PL - Finland": 42
+"3PL - Finland": 40
 },
 "ean": "5740007839368",
 "components": null
@@ -9040,10 +9040,10 @@
 "variant_id": "54804388151638",
 "sku": "5740007840326",
 "barcode": "5740007840326",
-"shopify_qty": 2194,
+"shopify_qty": 2193,
 "unit_cost": 28.45,
 "levels": {
-"3PL - Finland": 2194
+"3PL - Finland": 2193
 },
 "ean": "5740007840326",
 "components": null
@@ -9058,10 +9058,10 @@
 "variant_id": "54804388282710",
 "sku": "5740007838996",
 "barcode": "5740007838996",
-"shopify_qty": 90,
+"shopify_qty": 91,
 "unit_cost": 13.42,
 "levels": {
-"3PL - Finland": 90
+"3PL - Finland": 91
 },
 "ean": "5740007838996",
 "components": null
@@ -9130,10 +9130,10 @@
 "variant_id": "54804397490518",
 "sku": "5740007840234",
 "barcode": "5740007840234",
-"shopify_qty": 1069,
+"shopify_qty": 1065,
 "unit_cost": 12.88,
 "levels": {
-"3PL - Finland": 1069
+"3PL - Finland": 1065
 },
 "ean": "5740007840234",
 "components": null
@@ -9148,10 +9148,10 @@
 "variant_id": "54804397523286",
 "sku": "5740007840111",
 "barcode": "5740007840111",
-"shopify_qty": 294,
+"shopify_qty": 290,
 "unit_cost": 12.03,
 "levels": {
-"3PL - Finland": 294
+"3PL - Finland": 290
 },
 "ean": "5740007840111",
 "components": null
@@ -9202,10 +9202,10 @@
 "variant_id": "54804405387606",
 "sku": "5740007840081",
 "barcode": "5740007840081",
-"shopify_qty": 444,
+"shopify_qty": 399,
 "unit_cost": 15.03,
 "levels": {
-"3PL - Finland": 444
+"3PL - Finland": 399
 },
 "ean": "5740007840081",
 "components": null
@@ -9238,10 +9238,10 @@
 "variant_id": "54804414497110",
 "sku": "5740007840050",
 "barcode": "5740007840050",
-"shopify_qty": 219,
+"shopify_qty": 162,
 "unit_cost": 18.03,
 "levels": {
-"3PL - Finland": 219
+"3PL - Finland": 162
 },
 "ean": "5740007840050",
 "components": null
@@ -9256,10 +9256,10 @@
 "variant_id": "54804414890326",
 "sku": "5740007840203",
 "barcode": "5740007840203",
-"shopify_qty": 977,
+"shopify_qty": 973,
 "unit_cost": 16.75,
 "levels": {
-"3PL - Finland": 977
+"3PL - Finland": 973
 },
 "ean": "5740007840203",
 "components": null
@@ -9292,10 +9292,10 @@
 "variant_id": "54804415381846",
 "sku": "5740007840029",
 "barcode": "5740007840029",
-"shopify_qty": 1241,
+"shopify_qty": 1239,
 "unit_cost": 21.25,
 "levels": {
-"3PL - Finland": 1241
+"3PL - Finland": 1239
 },
 "ean": "5740007840029",
 "components": null
@@ -9310,10 +9310,10 @@
 "variant_id": "54804435599702",
 "sku": "5740007840173",
 "barcode": "5740007840173",
-"shopify_qty": 942,
+"shopify_qty": 940,
 "unit_cost": 20.08,
 "levels": {
-"3PL - Finland": 942
+"3PL - Finland": 940
 },
 "ean": "5740007840173",
 "components": null
@@ -9346,10 +9346,10 @@
 "variant_id": "54804435665238",
 "sku": "5740007839931",
 "barcode": "5740007839931",
-"shopify_qty": 365,
+"shopify_qty": 364,
 "unit_cost": 53.69,
 "levels": {
-"3PL - Finland": 365
+"3PL - Finland": 364
 },
 "ean": "5740007839931",
 "components": null
@@ -9382,10 +9382,10 @@
 "variant_id": "54804435763542",
 "sku": "5740007840296",
 "barcode": "5740007840296",
-"shopify_qty": 230,
+"shopify_qty": 202,
 "unit_cost": 24.05,
 "levels": {
-"3PL - Finland": 230
+"3PL - Finland": 202
 },
 "ean": "5740007840296",
 "components": null
@@ -9400,10 +9400,10 @@
 "variant_id": "54804435796310",
 "sku": "5740007840388",
 "barcode": "5740007840388",
-"shopify_qty": 3423,
+"shopify_qty": 3422,
 "unit_cost": 30.6,
 "levels": {
-"3PL - Finland": 3423
+"3PL - Finland": 3422
 },
 "ean": "5740007840388",
 "components": null
@@ -9418,10 +9418,10 @@
 "variant_id": "54804445430102",
 "sku": "5740007839429",
 "barcode": "5740007839429",
-"shopify_qty": 57,
+"shopify_qty": 41,
 "unit_cost": 10.73,
 "levels": {
-"3PL - Finland": 57
+"3PL - Finland": 41
 },
 "ean": "5740007839429",
 "components": null
@@ -9436,10 +9436,10 @@
 "variant_id": "54940824895830",
 "sku": "5740007839672",
 "barcode": "5740007839672",
-"shopify_qty": 290,
+"shopify_qty": 284,
 "unit_cost": 6.71,
 "levels": {
-"3PL - Finland": 290
+"3PL - Finland": 284
 },
 "ean": "5740007839672",
 "components": null
@@ -9490,10 +9490,10 @@
 "variant_id": "54940824994134",
 "sku": "5740007839634",
 "barcode": "5740007839634",
-"shopify_qty": 27,
+"shopify_qty": 22,
 "unit_cost": 5.83,
 "levels": {
-"3PL - Finland": 27
+"3PL - Finland": 22
 },
 "ean": "5740007839634",
 "components": null
@@ -9526,10 +9526,10 @@
 "variant_id": "54940825092438",
 "sku": "5740007839658",
 "barcode": "5740007839658",
-"shopify_qty": 87,
+"shopify_qty": 84,
 "unit_cost": 11.19,
 "levels": {
-"3PL - Finland": 87
+"3PL - Finland": 84
 },
 "ean": "5740007839658",
 "components": null
@@ -9544,10 +9544,10 @@
 "variant_id": "54940825157974",
 "sku": "5740007843075",
 "barcode": "5740007843075",
-"shopify_qty": 221,
+"shopify_qty": 217,
 "unit_cost": 2.14,
 "levels": {
-"3PL - Finland": 221
+"3PL - Finland": 217
 },
 "ean": "5740007843075",
 "components": null
@@ -9562,10 +9562,10 @@
 "variant_id": "54940825190742",
 "sku": "5740007841880",
 "barcode": "5740007841880",
-"shopify_qty": 75,
+"shopify_qty": 74,
 "unit_cost": 10.7,
 "levels": {
-"3PL - Finland": 75
+"3PL - Finland": 74
 },
 "ean": "5740007841880",
 "components": null
@@ -9580,10 +9580,10 @@
 "variant_id": "54940825813334",
 "sku": "5740007843730",
 "barcode": "5740007843730",
-"shopify_qty": 111,
+"shopify_qty": 107,
 "unit_cost": 3.22,
 "levels": {
-"3PL - Finland": 111
+"3PL - Finland": 107
 },
 "ean": "5740007843730",
 "components": null
@@ -9598,10 +9598,10 @@
 "variant_id": "54940825846102",
 "sku": "5740007843716",
 "barcode": "5740007843716",
-"shopify_qty": 6,
+"shopify_qty": 1,
 "unit_cost": 3.22,
 "levels": {
-"3PL - Finland": 6
+"3PL - Finland": 1
 },
 "ean": "5740007843716",
 "components": null
@@ -9616,10 +9616,10 @@
 "variant_id": "54940825878870",
 "sku": "5740007841682",
 "barcode": "5740007841682",
-"shopify_qty": 147,
+"shopify_qty": 146,
 "unit_cost": 20.13,
 "levels": {
-"3PL - Finland": 147
+"3PL - Finland": 146
 },
 "ean": "5740007841682",
 "components": null
@@ -9670,10 +9670,10 @@
 "variant_id": "54940826009942",
 "sku": "5740007843914",
 "barcode": "5740007843914",
-"shopify_qty": 156,
+"shopify_qty": 152,
 "unit_cost": 16.11,
 "levels": {
-"3PL - Finland": 156
+"3PL - Finland": 152
 },
 "ean": "5740007843914",
 "components": null
@@ -9688,10 +9688,10 @@
 "variant_id": "54940826042710",
 "sku": "5740007841248",
 "barcode": "5740007841248",
-"shopify_qty": 286,
+"shopify_qty": 285,
 "unit_cost": 18.79,
 "levels": {
-"3PL - Finland": 286
+"3PL - Finland": 285
 },
 "ean": "5740007841248",
 "components": null
@@ -9706,10 +9706,10 @@
 "variant_id": "54940826075478",
 "sku": "5740007844393",
 "barcode": "5740007844393",
-"shopify_qty": 1301,
+"shopify_qty": 1294,
 "unit_cost": 2.15,
 "levels": {
-"3PL - Finland": 1301
+"3PL - Finland": 1294
 },
 "ean": "5740007844393",
 "components": null
@@ -9760,10 +9760,10 @@
 "variant_id": "54941995762006",
 "sku": "5740007843112",
 "barcode": "5740007843112",
-"shopify_qty": 426,
+"shopify_qty": 425,
 "unit_cost": 1.61,
 "levels": {
-"3PL - Finland": 426
+"3PL - Finland": 425
 },
 "ean": "5740007843112",
 "components": null
@@ -9886,7 +9886,7 @@
 "variant_id": "54983403340118",
 "sku": null,
 "barcode": null,
-"shopify_qty": 294,
+"shopify_qty": 290,
 "unit_cost": 27.06,
 "levels": {
 "3PL - Finland": null
@@ -9904,7 +9904,7 @@
 "variant_id": "54983521468758",
 "sku": null,
 "barcode": null,
-"shopify_qty": 219,
+"shopify_qty": 162,
 "unit_cost": 33.06,
 "levels": {
 "3PL - Finland": null
@@ -9922,7 +9922,7 @@
 "variant_id": "54983521435990",
 "sku": null,
 "barcode": null,
-"shopify_qty": 219,
+"shopify_qty": 162,
 "unit_cost": 39.28,
 "levels": {
 "3PL - Finland": null
@@ -9940,7 +9940,7 @@
 "variant_id": "54983521403222",
 "sku": null,
 "barcode": null,
-"shopify_qty": 219,
+"shopify_qty": 162,
 "unit_cost": 45.09,
 "levels": {
 "3PL - Finland": null
@@ -9958,7 +9958,7 @@
 "variant_id": "54983521501526",
 "sku": null,
 "barcode": null,
-"shopify_qty": 219,
+"shopify_qty": 162,
 "unit_cost": 54.31,
 "levels": {
 "3PL - Finland": null
@@ -9976,7 +9976,7 @@
 "variant_id": "54983521534294",
 "sku": null,
 "barcode": null,
-"shopify_qty": 219,
+"shopify_qty": 162,
 "unit_cost": 66.34,
 "levels": {
 "3PL - Finland": null
@@ -9994,7 +9994,7 @@
 "variant_id": "54983521567062",
 "sku": null,
 "barcode": null,
-"shopify_qty": 219,
+"shopify_qty": 162,
 "unit_cost": 39.07,
 "levels": {
 "3PL - Finland": null
@@ -10012,7 +10012,7 @@
 "variant_id": "54983521599830",
 "sku": null,
 "barcode": null,
-"shopify_qty": 977,
+"shopify_qty": 973,
 "unit_cost": 29.63,
 "levels": {
 "3PL - Finland": null
@@ -10030,7 +10030,7 @@
 "variant_id": "54983521632598",
 "sku": null,
 "barcode": null,
-"shopify_qty": 942,
+"shopify_qty": 940,
 "unit_cost": 36.83,
 "levels": {
 "3PL - Finland": null
@@ -10048,7 +10048,7 @@
 "variant_id": "54983521665366",
 "sku": null,
 "barcode": null,
-"shopify_qty": 942,
+"shopify_qty": 940,
 "unit_cost": 49.71,
 "levels": {
 "3PL - Finland": null
@@ -10066,7 +10066,7 @@
 "variant_id": "54983521698134",
 "sku": null,
 "barcode": null,
-"shopify_qty": 230,
+"shopify_qty": 202,
 "unit_cost": 45.09,
 "levels": {
 "3PL - Finland": null
@@ -10102,7 +10102,7 @@
 "variant_id": "54983522648406",
 "sku": null,
 "barcode": null,
-"shopify_qty": 444,
+"shopify_qty": 399,
 "unit_cost": 31.78,
 "levels": {
 "3PL - Finland": null
@@ -10120,7 +10120,7 @@
 "variant_id": "54983522615638",
 "sku": null,
 "barcode": null,
-"shopify_qty": 219,
+"shopify_qty": 162,
 "unit_cost": 69.89,
 "levels": {
 "3PL - Finland": null
@@ -10156,7 +10156,7 @@
 "variant_id": "54983522681174",
 "sku": null,
 "barcode": null,
-"shopify_qty": 219,
+"shopify_qty": 162,
 "unit_cost": 48.63,
 "levels": {
 "3PL - Finland": null
@@ -10174,7 +10174,7 @@
 "variant_id": "54983522746710",
 "sku": null,
 "barcode": null,
-"shopify_qty": 219,
+"shopify_qty": 162,
 "unit_cost": 139.89,
 "levels": {
 "3PL - Finland": null
@@ -10192,7 +10192,7 @@
 "variant_id": "54983522877782",
 "sku": null,
 "barcode": null,
-"shopify_qty": 54,
+"shopify_qty": 52,
 "unit_cost": 99.3,
 "levels": {
 "3PL - Finland": null
@@ -10210,7 +10210,7 @@
 "variant_id": "54983525138774",
 "sku": null,
 "barcode": null,
-"shopify_qty": 27,
+"shopify_qty": 22,
 "unit_cost": 27.3,
 "levels": {
 "3PL - Finland": null
@@ -10264,7 +10264,7 @@
 "variant_id": "54983525237078",
 "sku": null,
 "barcode": null,
-"shopify_qty": 290,
+"shopify_qty": 284,
 "unit_cost": 60.4,
 "levels": {
 "3PL - Finland": null
@@ -10282,7 +10282,7 @@
 "variant_id": "54983525302614",
 "sku": null,
 "barcode": null,
-"shopify_qty": 365,
+"shopify_qty": 364,
 "unit_cost": 80.53,
 "levels": {
 "3PL - Finland": null
@@ -10318,7 +10318,7 @@
 "variant_id": "54983525400918",
 "sku": null,
 "barcode": null,
-"shopify_qty": 27,
+"shopify_qty": 22,
 "unit_cost": 23.86,
 "levels": {
 "3PL - Finland": null
@@ -10426,10 +10426,10 @@
 "variant_id": "55254408266070",
 "sku": "5740007831836",
 "barcode": "5740007831836",
-"shopify_qty": 5,
+"shopify_qty": 4,
 "unit_cost": 5.84,
 "levels": {
-"3PL - Finland": 5
+"3PL - Finland": 4
 },
 "ean": "5740007831836",
 "components": null
@@ -10444,7 +10444,7 @@
 "variant_id": "55260337963350",
 "sku": null,
 "barcode": null,
-"shopify_qty": 54,
+"shopify_qty": 52,
 "unit_cost": 36.5,
 "levels": {
 "3PL - Finland": null
@@ -10498,7 +10498,7 @@
 "variant_id": "55260362441046",
 "sku": null,
 "barcode": null,
-"shopify_qty": 290,
+"shopify_qty": 284,
 "unit_cost": 41.82,
 "levels": {
 "3PL - Finland": null
@@ -10552,7 +10552,7 @@
 "variant_id": "55260363718998",
 "sku": null,
 "barcode": null,
-"shopify_qty": 87,
+"shopify_qty": 84,
 "unit_cost": 32.66,
 "levels": {
 "3PL - Finland": null
@@ -10588,7 +10588,7 @@
 "variant_id": "55260364636502",
 "sku": null,
 "barcode": null,
-"shopify_qty": 6,
+"shopify_qty": 1,
 "unit_cost": 8.69,
 "levels": {
 "3PL - Finland": null
@@ -10624,7 +10624,7 @@
 "variant_id": "55359067488598",
 "sku": null,
 "barcode": null,
-"shopify_qty": 54,
+"shopify_qty": 52,
 "unit_cost": 34.27,
 "levels": {
 "3PL - Finland": null
@@ -10750,7 +10750,7 @@
 "variant_id": "55447136665942",
 "sku": null,
 "barcode": null,
-"shopify_qty": 27,
+"shopify_qty": 22,
 "unit_cost": 138.77,
 "levels": {
 "3PL - Finland": null
@@ -10876,7 +10876,7 @@
 "variant_id": "55513072927062",
 "sku": null,
 "barcode": null,
-"shopify_qty": 5,
+"shopify_qty": 4,
 "unit_cost": 34.29,
 "levels": {
 "3PL - Finland": null
@@ -10894,7 +10894,7 @@
 "variant_id": "55513072992598",
 "sku": null,
 "barcode": null,
-"shopify_qty": 5,
+"shopify_qty": 4,
 "unit_cost": 57.9,
 "levels": {
 "3PL - Finland": null
@@ -10930,7 +10930,7 @@
 "variant_id": "56277028962646",
 "sku": null,
 "barcode": null,
-"shopify_qty": 219,
+"shopify_qty": 162,
 "unit_cost": 42.08,
 "levels": {
 "3PL - Finland": null
@@ -11002,7 +11002,7 @@
 "variant_id": "56928739656022",
 "sku": null,
 "barcode": null,
-"shopify_qty": 57,
+"shopify_qty": 41,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11020,7 +11020,7 @@
 "variant_id": "56928742605142",
 "sku": null,
 "barcode": null,
-"shopify_qty": 219,
+"shopify_qty": 162,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11038,7 +11038,7 @@
 "variant_id": "56928743915862",
 "sku": null,
 "barcode": null,
-"shopify_qty": 188,
+"shopify_qty": 182,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11056,7 +11056,7 @@
 "variant_id": "56928749093206",
 "sku": null,
 "barcode": null,
-"shopify_qty": 190,
+"shopify_qty": 162,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11074,7 +11074,7 @@
 "variant_id": "56929871987030",
 "sku": null,
 "barcode": null,
-"shopify_qty": 219,
+"shopify_qty": 162,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11092,7 +11092,7 @@
 "variant_id": "56929876050262",
 "sku": null,
 "barcode": null,
-"shopify_qty": 230,
+"shopify_qty": 202,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11128,7 +11128,7 @@
 "variant_id": "56929887977814",
 "sku": null,
 "barcode": null,
-"shopify_qty": 75,
+"shopify_qty": 74,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11146,7 +11146,7 @@
 "variant_id": "56929891942742",
 "sku": null,
 "barcode": null,
-"shopify_qty": 219,
+"shopify_qty": 162,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11164,7 +11164,7 @@
 "variant_id": "60378603979077",
 "sku": null,
 "barcode": null,
-"shopify_qty": 125,
+"shopify_qty": 108,
 "unit_cost": 106.4,
 "levels": {
 "Stockgroup": null
@@ -11182,7 +11182,7 @@
 "variant_id": "60378603913541",
 "sku": null,
 "barcode": null,
-"shopify_qty": 416,
+"shopify_qty": 382,
 "unit_cost": 76.67,
 "levels": {
 "Stockgroup": null
@@ -11200,7 +11200,7 @@
 "variant_id": "60378604011845",
 "sku": null,
 "barcode": null,
-"shopify_qty": 285,
+"shopify_qty": 282,
 "unit_cost": 140.0,
 "levels": {
 "Stockgroup": null
@@ -11218,7 +11218,7 @@
 "variant_id": "60378604044613",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2737,
+"shopify_qty": 2723,
 "unit_cost": 138.87,
 "levels": {
 "Stockgroup": null
@@ -11236,7 +11236,7 @@
 "variant_id": "60378604077381",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2088,
+"shopify_qty": 2084,
 "unit_cost": 186.35,
 "levels": {
 "Stockgroup": null
@@ -11254,7 +11254,7 @@
 "variant_id": "60378604110149",
 "sku": null,
 "barcode": null,
-"shopify_qty": 416,
+"shopify_qty": 382,
 "unit_cost": 150.77,
 "levels": {
 "Stockgroup": null
@@ -11272,7 +11272,7 @@
 "variant_id": "60378604142917",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1088,
+"shopify_qty": 1081,
 "unit_cost": 190.34,
 "levels": {
 "Stockgroup": null
@@ -11290,7 +11290,7 @@
 "variant_id": "60378604175685",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1837,
+"shopify_qty": 1827,
 "unit_cost": 185.85,
 "levels": {
 "Stockgroup": null
@@ -11308,7 +11308,7 @@
 "variant_id": "60378604208453",
 "sku": null,
 "barcode": null,
-"shopify_qty": 549,
+"shopify_qty": 548,
 "unit_cost": 280.5,
 "levels": {
 "Stockgroup": null
@@ -11326,10 +11326,10 @@
 "variant_id": "58474307354959",
 "sku": "5740007845840",
 "barcode": "5740007845840",
-"shopify_qty": 737,
+"shopify_qty": 736,
 "unit_cost": 40.95,
 "levels": {
-"Stockgroup": 737
+"Stockgroup": 736
 },
 "ean": "5740007845840",
 "components": null
@@ -11362,10 +11362,10 @@
 "variant_id": "58474308239695",
 "sku": "5740007845888",
 "barcode": "5740007845888",
-"shopify_qty": 3,
+"shopify_qty": 0,
 "unit_cost": 40.95,
 "levels": {
-"Stockgroup": 3
+"Stockgroup": 0
 },
 "ean": "5740007845888",
 "components": null
@@ -11380,7 +11380,7 @@
 "variant_id": "58488070308175",
 "sku": null,
 "barcode": null,
-"shopify_qty": 3,
+"shopify_qty": 0,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -11398,10 +11398,10 @@
 "variant_id": "58551211065679",
 "sku": "5740007842610",
 "barcode": "5740007842610",
-"shopify_qty": 269,
+"shopify_qty": 239,
 "unit_cost": 93.02,
 "levels": {
-"Stockgroup": 269
+"Stockgroup": 239
 },
 "ean": "5740007842610",
 "components": null
@@ -11416,10 +11416,10 @@
 "variant_id": "58579473695055",
 "sku": "5740007841286",
 "barcode": "5740007841286",
-"shopify_qty": 421,
+"shopify_qty": 420,
 "unit_cost": 186.21,
 "levels": {
-"Stockgroup": 421
+"Stockgroup": 420
 },
 "ean": "5740007841286",
 "components": null
@@ -11434,10 +11434,10 @@
 "variant_id": "58579628556623",
 "sku": "5740007844430",
 "barcode": "5740007844430",
-"shopify_qty": 2006,
+"shopify_qty": 1970,
 "unit_cost": 23.34,
 "levels": {
-"Stockgroup": 2006
+"Stockgroup": 1970
 },
 "ean": "5740007844430",
 "components": null
@@ -11452,10 +11452,10 @@
 "variant_id": "58724167418191",
 "sku": "8032685820040",
 "barcode": "8032685820040",
-"shopify_qty": 346,
+"shopify_qty": 343,
 "unit_cost": 17.0,
 "levels": {
-"Stockgroup": 346
+"Stockgroup": 343
 },
 "ean": "8032685820040",
 "components": null
@@ -11470,7 +11470,7 @@
 "variant_id": "58724331716943",
 "sku": null,
 "barcode": null,
-"shopify_qty": 173,
+"shopify_qty": 171,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -11488,10 +11488,10 @@
 "variant_id": "58741979611471",
 "sku": "5740007846489",
 "barcode": "5740007846489",
-"shopify_qty": 618,
+"shopify_qty": 616,
 "unit_cost": 69.21,
 "levels": {
-"Stockgroup": 618
+"Stockgroup": 616
 },
 "ean": "5740007846489",
 "components": null
@@ -11506,10 +11506,10 @@
 "variant_id": "58742007595343",
 "sku": "5740007846465",
 "barcode": "5740007846465",
-"shopify_qty": 177,
+"shopify_qty": 175,
 "unit_cost": 23.07,
 "levels": {
-"Stockgroup": 177
+"Stockgroup": 175
 },
 "ean": "5740007846465",
 "components": null
@@ -11542,10 +11542,10 @@
 "variant_id": "58742098985295",
 "sku": "5740007847097",
 "barcode": "5740007847097",
-"shopify_qty": 877,
+"shopify_qty": 844,
 "unit_cost": 28.84,
 "levels": {
-"Stockgroup": 877
+"Stockgroup": 844
 },
 "ean": "5740007847097",
 "components": null
@@ -11560,10 +11560,10 @@
 "variant_id": "58742128705871",
 "sku": "5740007846502",
 "barcode": "5740007846502",
-"shopify_qty": 708,
+"shopify_qty": 706,
 "unit_cost": 34.62,
 "levels": {
-"Stockgroup": 708
+"Stockgroup": 706
 },
 "ean": "5740007846502",
 "components": null
@@ -11578,10 +11578,10 @@
 "variant_id": "58742303949135",
 "sku": "5740007845703",
 "barcode": "5740007845703",
-"shopify_qty": 96,
+"shopify_qty": 88,
 "unit_cost": 115.39,
 "levels": {
-"Stockgroup": 96
+"Stockgroup": 88
 },
 "ean": "5740007845703",
 "components": null
@@ -11596,10 +11596,10 @@
 "variant_id": "58744891965775",
 "sku": "5740007846267",
 "barcode": "5740007846267",
-"shopify_qty": 240,
+"shopify_qty": 239,
 "unit_cost": 403.65,
 "levels": {
-"Stockgroup": 240
+"Stockgroup": 239
 },
 "ean": "5740007846267",
 "components": null
@@ -11614,10 +11614,10 @@
 "variant_id": "58744897175887",
 "sku": "5740007846724",
 "barcode": "5740007846724",
-"shopify_qty": 916,
+"shopify_qty": 896,
 "unit_cost": 11.53,
 "levels": {
-"Stockgroup": 916
+"Stockgroup": 896
 },
 "ean": "5740007846724",
 "components": null
@@ -11650,10 +11650,10 @@
 "variant_id": "58779174863183",
 "sku": "5740007844607",
 "barcode": "5740007844607",
-"shopify_qty": 830,
+"shopify_qty": 829,
 "unit_cost": 63.31,
 "levels": {
-"Stockgroup": 830
+"Stockgroup": 829
 },
 "ean": "5740007844607",
 "components": null
@@ -11686,10 +11686,10 @@
 "variant_id": "58779239481679",
 "sku": "5740007843877",
 "barcode": "5740007843877",
-"shopify_qty": 741,
+"shopify_qty": 740,
 "unit_cost": 172.72,
 "levels": {
-"Stockgroup": 741
+"Stockgroup": 740
 },
 "ean": "5740007843877",
 "components": null
@@ -11704,10 +11704,10 @@
 "variant_id": "58779261665615",
 "sku": "5740007846427",
 "barcode": "5740007846427",
-"shopify_qty": 1676,
+"shopify_qty": 1669,
 "unit_cost": 204.93,
 "levels": {
-"Stockgroup": 1676
+"Stockgroup": 1669
 },
 "ean": "5740007846427",
 "components": null
@@ -11740,7 +11740,7 @@
 "variant_id": "58972288909647",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1215,
+"shopify_qty": 1194,
 "unit_cost": 475.36,
 "levels": {
 "Stockgroup": null
@@ -11758,7 +11758,7 @@
 "variant_id": "59033483444559",
 "sku": null,
 "barcode": null,
-"shopify_qty": 219,
+"shopify_qty": 211,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -11776,10 +11776,10 @@
 "variant_id": "59056757342543",
 "sku": "1-pizzasten",
 "barcode": null,
-"shopify_qty": 146,
+"shopify_qty": 143,
 "unit_cost": 149.0,
 "levels": {
-"Stockgroup": 146
+"Stockgroup": 143
 },
 "ean": null,
 "components": null
@@ -11794,7 +11794,7 @@
 "variant_id": "59390676926799",
 "sku": null,
 "barcode": null,
-"shopify_qty": 86,
+"shopify_qty": 85,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -11812,7 +11812,7 @@
 "variant_id": "59390677123407",
 "sku": null,
 "barcode": null,
-"shopify_qty": 86,
+"shopify_qty": 85,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -11830,7 +11830,7 @@
 "variant_id": "59390677254479",
 "sku": null,
 "barcode": null,
-"shopify_qty": 50,
+"shopify_qty": 43,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -11896,7 +11896,7 @@
 "variant_id": "59181087850840",
 "sku": null,
 "barcode": null,
-"shopify_qty": 220,
+"shopify_qty": 218,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -11912,7 +11912,7 @@
 "variant_id": "59181088276824",
 "sku": null,
 "barcode": null,
-"shopify_qty": 330,
+"shopify_qty": 327,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -11928,7 +11928,7 @@
 "variant_id": "59181088309592",
 "sku": null,
 "barcode": null,
-"shopify_qty": 330,
+"shopify_qty": 327,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -11944,7 +11944,7 @@
 "variant_id": "59181088342360",
 "sku": null,
 "barcode": null,
-"shopify_qty": 330,
+"shopify_qty": 327,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -11960,7 +11960,7 @@
 "variant_id": "59181088375128",
 "sku": null,
 "barcode": null,
-"shopify_qty": 330,
+"shopify_qty": 327,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -11976,7 +11976,7 @@
 "variant_id": "59181088407896",
 "sku": null,
 "barcode": null,
-"shopify_qty": 288,
+"shopify_qty": 287,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -11992,7 +11992,7 @@
 "variant_id": "59181088440664",
 "sku": null,
 "barcode": null,
-"shopify_qty": 577,
+"shopify_qty": 574,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12008,7 +12008,7 @@
 "variant_id": "59181088244056",
 "sku": null,
 "barcode": null,
-"shopify_qty": 577,
+"shopify_qty": 574,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12024,7 +12024,7 @@
 "variant_id": "59181088473432",
 "sku": null,
 "barcode": null,
-"shopify_qty": 330,
+"shopify_qty": 327,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12040,7 +12040,7 @@
 "variant_id": "59181088506200",
 "sku": null,
 "barcode": null,
-"shopify_qty": 577,
+"shopify_qty": 574,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12056,7 +12056,7 @@
 "variant_id": "59181088538968",
 "sku": null,
 "barcode": null,
-"shopify_qty": 340,
+"shopify_qty": 338,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12072,7 +12072,7 @@
 "variant_id": "59181088571736",
 "sku": null,
 "barcode": null,
-"shopify_qty": 660,
+"shopify_qty": 655,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12088,7 +12088,7 @@
 "variant_id": "59181088604504",
 "sku": null,
 "barcode": null,
-"shopify_qty": 330,
+"shopify_qty": 327,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12104,7 +12104,7 @@
 "variant_id": "59181088637272",
 "sku": null,
 "barcode": null,
-"shopify_qty": 577,
+"shopify_qty": 574,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12120,7 +12120,7 @@
 "variant_id": "59181088670040",
 "sku": null,
 "barcode": null,
-"shopify_qty": 660,
+"shopify_qty": 655,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12136,7 +12136,7 @@
 "variant_id": "59181088702808",
 "sku": null,
 "barcode": null,
-"shopify_qty": 357,
+"shopify_qty": 356,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12152,7 +12152,7 @@
 "variant_id": "59181088735576",
 "sku": null,
 "barcode": null,
-"shopify_qty": 330,
+"shopify_qty": 327,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12168,7 +12168,7 @@
 "variant_id": "59181088768344",
 "sku": null,
 "barcode": null,
-"shopify_qty": 288,
+"shopify_qty": 287,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12184,7 +12184,7 @@
 "variant_id": "59181088801112",
 "sku": null,
 "barcode": null,
-"shopify_qty": 577,
+"shopify_qty": 574,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12200,7 +12200,7 @@
 "variant_id": "59181088833880",
 "sku": null,
 "barcode": null,
-"shopify_qty": 577,
+"shopify_qty": 574,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12216,7 +12216,7 @@
 "variant_id": "59288574525784",
 "sku": null,
 "barcode": null,
-"shopify_qty": 528,
+"shopify_qty": 492,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12232,7 +12232,7 @@
 "variant_id": "59288574656856",
 "sku": null,
 "barcode": null,
-"shopify_qty": 528,
+"shopify_qty": 492,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12248,7 +12248,7 @@
 "variant_id": "59288574722392",
 "sku": null,
 "barcode": null,
-"shopify_qty": 528,
+"shopify_qty": 492,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -12280,7 +12280,7 @@
 "variant_id": "59295598739800",
 "sku": null,
 "barcode": null,
-"shopify_qty": 972,
+"shopify_qty": 971,
 "unit_cost": 17.28,
 "levels": {},
 "ean": null,
@@ -12296,7 +12296,7 @@
 "variant_id": "59295599821144",
 "sku": null,
 "barcode": null,
-"shopify_qty": 982,
+"shopify_qty": 969,
 "unit_cost": 15.58,
 "levels": {},
 "ean": null,
@@ -12312,7 +12312,7 @@
 "variant_id": "59295599853912",
 "sku": null,
 "barcode": null,
-"shopify_qty": 289,
+"shopify_qty": 279,
 "unit_cost": 21.43,
 "levels": {},
 "ean": null,
@@ -12344,7 +12344,7 @@
 "variant_id": "59295599919448",
 "sku": null,
 "barcode": null,
-"shopify_qty": 539,
+"shopify_qty": 534,
 "unit_cost": 26.41,
 "levels": {},
 "ean": null,
@@ -12360,7 +12360,7 @@
 "variant_id": "59295599952216",
 "sku": null,
 "barcode": null,
-"shopify_qty": 528,
+"shopify_qty": 492,
 "unit_cost": 24.16,
 "levels": {},
 "ean": null,
@@ -12376,7 +12376,7 @@
 "variant_id": "59295600116056",
 "sku": null,
 "barcode": null,
-"shopify_qty": 664,
+"shopify_qty": 651,
 "unit_cost": 20.39,
 "levels": {},
 "ean": null,
@@ -12392,7 +12392,7 @@
 "variant_id": "59295599984984",
 "sku": null,
 "barcode": null,
-"shopify_qty": 3867,
+"shopify_qty": 3855,
 "unit_cost": 36.45,
 "levels": {},
 "ean": null,
@@ -12408,7 +12408,7 @@
 "variant_id": "59295600017752",
 "sku": null,
 "barcode": null,
-"shopify_qty": 680,
+"shopify_qty": 677,
 "unit_cost": 48.31,
 "levels": {},
 "ean": null,
@@ -12424,7 +12424,7 @@
 "variant_id": "59295600050520",
 "sku": null,
 "barcode": null,
-"shopify_qty": 50,
+"shopify_qty": 42,
 "unit_cost": 40.89,
 "levels": {},
 "ean": null,
@@ -12440,7 +12440,7 @@
 "variant_id": "59295600083288",
 "sku": null,
 "barcode": null,
-"shopify_qty": 680,
+"shopify_qty": 677,
 "unit_cost": 101.11,
 "levels": {},
 "ean": null,
