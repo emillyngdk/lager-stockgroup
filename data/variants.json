@@ -27,10 +27,10 @@
 "variant_id": "46739541164357",
 "sku": "5740007809514",
 "barcode": "5740007809514",
-"shopify_qty": 605,
+"shopify_qty": 599,
 "unit_cost": 160.5,
 "levels": {
-"Stockgroup": 605
+"Stockgroup": 599
 },
 "ean": "5740007809514",
 "components": null
@@ -45,10 +45,10 @@
 "variant_id": "46739541229893",
 "sku": "5740007809538",
 "barcode": "5740007809538",
-"shopify_qty": 375,
+"shopify_qty": 373,
 "unit_cost": 160.5,
 "levels": {
-"Stockgroup": 375
+"Stockgroup": 373
 },
 "ean": "5740007809538",
 "components": null
@@ -63,10 +63,10 @@
 "variant_id": "46739541262661",
 "sku": "5740007809552",
 "barcode": "5740007809552",
-"shopify_qty": 438,
+"shopify_qty": 110,
 "unit_cost": 160.5,
 "levels": {
-"Stockgroup": 438
+"Stockgroup": 110
 },
 "ean": "5740007809552",
 "components": null
@@ -81,10 +81,10 @@
 "variant_id": "46739541295429",
 "sku": "5740007809576",
 "barcode": "5740007809576",
-"shopify_qty": 264,
+"shopify_qty": 261,
 "unit_cost": 100.32,
 "levels": {
-"Stockgroup": 264
+"Stockgroup": 261
 },
 "ean": "5740007809576",
 "components": null
@@ -99,10 +99,10 @@
 "variant_id": "46741755429189",
 "sku": "5740007812583",
 "barcode": "5740007812583",
-"shopify_qty": 1991,
+"shopify_qty": 1963,
 "unit_cost": 112.2,
 "levels": {
-"Stockgroup": 1991
+"Stockgroup": 1963
 },
 "ean": "5740007812583",
 "components": null
@@ -117,10 +117,10 @@
 "variant_id": "46741789245765",
 "sku": "5740007812569",
 "barcode": "5740007812569",
-"shopify_qty": 1411,
+"shopify_qty": 1385,
 "unit_cost": 135.03,
 "levels": {
-"Stockgroup": 1411
+"Stockgroup": 1385
 },
 "ean": "5740007812569",
 "components": null
@@ -135,10 +135,10 @@
 "variant_id": "46739541852485",
 "sku": "5740007809859",
 "barcode": "5740007809859",
-"shopify_qty": 656,
+"shopify_qty": 648,
 "unit_cost": 179.77,
 "levels": {
-"Stockgroup": 656
+"Stockgroup": 648
 },
 "ean": "5740007809859",
 "components": null
@@ -153,10 +153,10 @@
 "variant_id": "46741385740613",
 "sku": "5740007809873",
 "barcode": "5740007809873",
-"shopify_qty": 1956,
+"shopify_qty": 1932,
 "unit_cost": 125.21,
 "levels": {
-"Stockgroup": 1956
+"Stockgroup": 1932
 },
 "ean": "5740007809873",
 "components": null
@@ -171,10 +171,10 @@
 "variant_id": "46741529362757",
 "sku": "5740007809897",
 "barcode": "5740007809897",
-"shopify_qty": 1674,
+"shopify_qty": 1660,
 "unit_cost": 150.11,
 "levels": {
-"Stockgroup": 1674
+"Stockgroup": 1660
 },
 "ean": "5740007809897",
 "components": null
@@ -189,10 +189,10 @@
 "variant_id": "46741562589509",
 "sku": "5740007809910",
 "barcode": "5740007809910",
-"shopify_qty": 1468,
+"shopify_qty": 1457,
 "unit_cost": 200.64,
 "levels": {
-"Stockgroup": 1468
+"Stockgroup": 1457
 },
 "ean": "5740007809910",
 "components": null
@@ -207,10 +207,10 @@
 "variant_id": "46741683700037",
 "sku": "5740007809934",
 "barcode": "5740007809934",
-"shopify_qty": 945,
+"shopify_qty": 926,
 "unit_cost": 89.57,
 "levels": {
-"Stockgroup": 945
+"Stockgroup": 926
 },
 "ean": "5740007809934",
 "components": null
@@ -225,10 +225,10 @@
 "variant_id": "46739542212933",
 "sku": "5740007809996",
 "barcode": "5740007809996",
-"shopify_qty": 2084,
+"shopify_qty": 2092,
 "unit_cost": 159.68,
 "levels": {
-"Stockgroup": 2084
+"Stockgroup": 2092
 },
 "ean": "5740007809996",
 "components": null
@@ -243,10 +243,10 @@
 "variant_id": "47651014082885",
 "sku": "5740007814440",
 "barcode": "5740007814440",
-"shopify_qty": 1827,
+"shopify_qty": 1813,
 "unit_cost": 96.28,
 "levels": {
-"Stockgroup": 1827
+"Stockgroup": 1813
 },
 "ean": "5740007814440",
 "components": null
@@ -297,10 +297,10 @@
 "variant_id": "46835527319877",
 "sku": "5740007810398",
 "barcode": "5740007810398",
-"shopify_qty": 997,
+"shopify_qty": 996,
 "unit_cost": 24.0,
 "levels": {
-"Stockgroup": 997
+"Stockgroup": 996
 },
 "ean": "5740007810398",
 "components": null
@@ -333,7 +333,7 @@
 "variant_id": "47027956187461",
 "sku": "",
 "barcode": null,
-"shopify_qty": 945,
+"shopify_qty": 926,
 "unit_cost": 201.94,
 "levels": {
 "Stockgroup": null
@@ -351,7 +351,7 @@
 "variant_id": "47027978568005",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1411,
+"shopify_qty": 1385,
 "unit_cost": 246.34,
 "levels": {
 "Stockgroup": null
@@ -369,7 +369,7 @@
 "variant_id": "47028042989893",
 "sku": "",
 "barcode": null,
-"shopify_qty": 945,
+"shopify_qty": 926,
 "unit_cost": 335.91,
 "levels": {
 "Stockgroup": null
@@ -387,7 +387,7 @@
 "variant_id": "47028047937861",
 "sku": "",
 "barcode": null,
-"shopify_qty": 656,
+"shopify_qty": 648,
 "unit_cost": 515.08,
 "levels": {
 "Stockgroup": null
@@ -405,7 +405,7 @@
 "variant_id": "47028055966021",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1827,
+"shopify_qty": 1813,
 "unit_cost": 221.49,
 "levels": {
 "Stockgroup": null
@@ -423,7 +423,7 @@
 "variant_id": "47028059144517",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1956,
+"shopify_qty": 1932,
 "unit_cost": 275.32,
 "levels": {
 "Stockgroup": null
@@ -441,7 +441,7 @@
 "variant_id": "47028060684613",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1827,
+"shopify_qty": 1813,
 "unit_cost": 371.6,
 "levels": {
 "Stockgroup": null
@@ -459,7 +459,7 @@
 "variant_id": "47028065730885",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1956,
+"shopify_qty": 1932,
 "unit_cost": 237.41,
 "levels": {
 "Stockgroup": null
@@ -477,7 +477,7 @@
 "variant_id": "47028066910533",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1411,
+"shopify_qty": 1385,
 "unit_cost": 285.14,
 "levels": {
 "Stockgroup": null
@@ -495,7 +495,7 @@
 "variant_id": "47028068352325",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1956,
+"shopify_qty": 1932,
 "unit_cost": 522.55,
 "levels": {
 "Stockgroup": null
@@ -513,7 +513,7 @@
 "variant_id": "47028069925189",
 "sku": "",
 "barcode": null,
-"shopify_qty": 2084,
+"shopify_qty": 2092,
 "unit_cost": 335.94,
 "levels": {
 "Stockgroup": null
@@ -765,7 +765,7 @@
 "variant_id": "47324771975493",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1468,
+"shopify_qty": 1457,
 "unit_cost": 1123.28,
 "levels": {
 "Stockgroup": null
@@ -783,7 +783,7 @@
 "variant_id": "47324878569797",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1468,
+"shopify_qty": 1457,
 "unit_cost": 350.75,
 "levels": {
 "Stockgroup": null
@@ -801,7 +801,7 @@
 "variant_id": "47324928835909",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1468,
+"shopify_qty": 1457,
 "unit_cost": 447.03,
 "levels": {
 "Stockgroup": null
@@ -819,7 +819,7 @@
 "variant_id": "47325019865413",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1468,
+"shopify_qty": 1457,
 "unit_cost": 597.88,
 "levels": {
 "Stockgroup": null
@@ -837,7 +837,7 @@
 "variant_id": "47346986877253",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1468,
+"shopify_qty": 1457,
 "unit_cost": 1248.49,
 "levels": {
 "Stockgroup": null
@@ -855,10 +855,10 @@
 "variant_id": "47366253871429",
 "sku": "5740007813993",
 "barcode": "5740007813993",
-"shopify_qty": 27,
+"shopify_qty": 33,
 "unit_cost": 28.0,
 "levels": {
-"Stockgroup": 27
+"Stockgroup": 33
 },
 "ean": "5740007813993",
 "components": null
@@ -873,10 +873,10 @@
 "variant_id": "47366255870277",
 "sku": "5740007814013",
 "barcode": "5740007814013",
-"shopify_qty": 97,
+"shopify_qty": 96,
 "unit_cost": 36.0,
 "levels": {
-"Stockgroup": 97
+"Stockgroup": 96
 },
 "ean": "5740007814013",
 "components": null
@@ -909,10 +909,10 @@
 "variant_id": "47535622750533",
 "sku": "5740007814839",
 "barcode": "5740007814839",
-"shopify_qty": 807,
+"shopify_qty": 799,
 "unit_cost": 158.38,
 "levels": {
-"Stockgroup": 807
+"Stockgroup": 799
 },
 "ean": "5740007814839",
 "components": null
@@ -927,10 +927,10 @@
 "variant_id": "47558812467525",
 "sku": "5740007817663",
 "barcode": "5740007817663",
-"shopify_qty": 177,
+"shopify_qty": 174,
 "unit_cost": 115.98,
 "levels": {
-"Stockgroup": 177
+"Stockgroup": 174
 },
 "ean": "5740007817663",
 "components": null
@@ -945,10 +945,10 @@
 "variant_id": "47619177382213",
 "sku": "5740007815720",
 "barcode": "5740007815720",
-"shopify_qty": 818,
+"shopify_qty": 814,
 "unit_cost": 212.0,
 "levels": {
-"Stockgroup": 818
+"Stockgroup": 814
 },
 "ean": "5740007815720",
 "components": null
@@ -963,10 +963,10 @@
 "variant_id": "47619215688005",
 "sku": "5740007815874",
 "barcode": "5740007815874",
-"shopify_qty": 1081,
+"shopify_qty": 1070,
 "unit_cost": 100.77,
 "levels": {
-"Stockgroup": 1081
+"Stockgroup": 1070
 },
 "ean": "5740007815874",
 "components": null
@@ -981,10 +981,10 @@
 "variant_id": "47619255533893",
 "sku": "5740007814808",
 "barcode": "5740007814808",
-"shopify_qty": 0,
+"shopify_qty": -1,
 "unit_cost": 179.18,
 "levels": {
-"Stockgroup": 0
+"Stockgroup": -1
 },
 "ean": "5740007814808",
 "components": null
@@ -999,10 +999,10 @@
 "variant_id": "47619277521221",
 "sku": "5740007816604",
 "barcode": "5740007816604",
-"shopify_qty": 563,
+"shopify_qty": 562,
 "unit_cost": 40.0,
 "levels": {
-"Stockgroup": 563
+"Stockgroup": 562
 },
 "ean": "5740007816604",
 "components": null
@@ -1017,10 +1017,10 @@
 "variant_id": "47619284730181",
 "sku": "5740007816611",
 "barcode": "5740007816611",
-"shopify_qty": 303,
+"shopify_qty": 301,
 "unit_cost": 40.0,
 "levels": {
-"Stockgroup": 303
+"Stockgroup": 301
 },
 "ean": "5740007816611",
 "components": null
@@ -1035,10 +1035,10 @@
 "variant_id": "47665825186117",
 "sku": "5740007812781",
 "barcode": "5740007812781",
-"shopify_qty": 3614,
+"shopify_qty": 3613,
 "unit_cost": 4.0,
 "levels": {
-"Stockgroup": 3614
+"Stockgroup": 3613
 },
 "ean": "5740007812781",
 "components": null
@@ -1053,10 +1053,10 @@
 "variant_id": "47665950884165",
 "sku": "5740007812811",
 "barcode": "5740007812811",
-"shopify_qty": 103,
+"shopify_qty": 102,
 "unit_cost": 60.0,
 "levels": {
-"Stockgroup": 103
+"Stockgroup": 102
 },
 "ean": "5740007812811",
 "components": null
@@ -1089,7 +1089,7 @@
 "variant_id": "48567880614213",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1468,
+"shopify_qty": 1457,
 "unit_cost": 475.96,
 "levels": {
 "Stockgroup": null
@@ -1107,7 +1107,7 @@
 "variant_id": "48567985635653",
 "sku": "",
 "barcode": null,
-"shopify_qty": 1468,
+"shopify_qty": 1457,
 "unit_cost": 817.61,
 "levels": {
 "Stockgroup": null
@@ -1125,7 +1125,7 @@
 "variant_id": "48807155794245",
 "sku": "",
 "barcode": null,
-"shopify_qty": 807,
+"shopify_qty": 799,
 "unit_cost": 494.28,
 "levels": {
 "Stockgroup": null
@@ -1269,10 +1269,10 @@
 "variant_id": "49819081670981",
 "sku": "5740007822353",
 "barcode": "5740007822353",
-"shopify_qty": 25,
+"shopify_qty": 24,
 "unit_cost": 12.0,
 "levels": {
-"Stockgroup": 25
+"Stockgroup": 24
 },
 "ean": "5740007822353",
 "components": null
@@ -1323,10 +1323,10 @@
 "variant_id": "50103317397829",
 "sku": "5740007819865",
 "barcode": "5740007819865",
-"shopify_qty": 382,
+"shopify_qty": 348,
 "unit_cost": 50.0,
 "levels": {
-"Stockgroup": 382
+"Stockgroup": 348
 },
 "ean": "5740007819865",
 "components": null
@@ -1341,10 +1341,10 @@
 "variant_id": "50103328080197",
 "sku": "5740007821509",
 "barcode": "5740007821509",
-"shopify_qty": 294,
+"shopify_qty": 293,
 "unit_cost": 220.0,
 "levels": {
-"Stockgroup": 294
+"Stockgroup": 293
 },
 "ean": "5740007821509",
 "components": null
@@ -1359,10 +1359,10 @@
 "variant_id": "50171129725253",
 "sku": "5740007822056",
 "barcode": "5740007822056",
-"shopify_qty": 387,
+"shopify_qty": 386,
 "unit_cost": 160.5,
 "levels": {
-"Stockgroup": 387
+"Stockgroup": 386
 },
 "ean": "5740007822056",
 "components": null
@@ -1575,10 +1575,10 @@
 "variant_id": "54527514837317",
 "sku": "5740007826023",
 "barcode": "5740007826023",
-"shopify_qty": 53,
+"shopify_qty": 51,
 "unit_cost": 425.0,
 "levels": {
-"Stockgroup": 53
+"Stockgroup": 51
 },
 "ean": "5740007826023",
 "components": null
@@ -1593,10 +1593,10 @@
 "variant_id": "54654058529093",
 "sku": "5740007825835",
 "barcode": "5740007825835",
-"shopify_qty": 1443,
+"shopify_qty": 1429,
 "unit_cost": 200.0,
 "levels": {
-"Stockgroup": 1443
+"Stockgroup": 1429
 },
 "ean": "5740007825835",
 "components": null
@@ -1683,10 +1683,10 @@
 "variant_id": "54727337836869",
 "sku": "5740007825859",
 "barcode": "5740007825859",
-"shopify_qty": 652,
+"shopify_qty": 651,
 "unit_cost": 332.0,
 "levels": {
-"Stockgroup": 652
+"Stockgroup": 651
 },
 "ean": "5740007825859",
 "components": null
@@ -1701,10 +1701,10 @@
 "variant_id": "54733357384005",
 "sku": "5740007830556",
 "barcode": "5740007830556",
-"shopify_qty": 297,
+"shopify_qty": 298,
 "unit_cost": 585.0,
 "levels": {
-"Stockgroup": 297
+"Stockgroup": 298
 },
 "ean": "5740007830556",
 "components": null
@@ -1755,10 +1755,10 @@
 "variant_id": "54739166298437",
 "sku": "5740007826276",
 "barcode": "5740007826276",
-"shopify_qty": 14,
+"shopify_qty": 13,
 "unit_cost": 44.0,
 "levels": {
-"Stockgroup": 14
+"Stockgroup": 13
 },
 "ean": "5740007826276",
 "components": null
@@ -1845,10 +1845,10 @@
 "variant_id": "55111509475653",
 "sku": "R3-5740007826023",
 "barcode": null,
-"shopify_qty": 207,
+"shopify_qty": 204,
 "unit_cost": 55.0,
 "levels": {
-"Stockgroup": 207
+"Stockgroup": 204
 },
 "ean": null,
 "components": null
@@ -1863,10 +1863,10 @@
 "variant_id": "55111512752453",
 "sku": "R2-5740007826023",
 "barcode": "5740007818875",
-"shopify_qty": 225,
+"shopify_qty": 223,
 "unit_cost": 55.0,
 "levels": {
-"Stockgroup": 225
+"Stockgroup": 223
 },
 "ean": "5740007818875",
 "components": null
@@ -1881,7 +1881,7 @@
 "variant_id": "55111516717381",
 "sku": null,
 "barcode": null,
-"shopify_qty": 207,
+"shopify_qty": 204,
 "unit_cost": 110.0,
 "levels": {
 "Stockgroup": null
@@ -1899,7 +1899,7 @@
 "variant_id": "55150658617669",
 "sku": null,
 "barcode": null,
-"shopify_qty": 53,
+"shopify_qty": 51,
 "unit_cost": 535.0,
 "levels": {
 "Stockgroup": null
@@ -1917,10 +1917,10 @@
 "variant_id": "55284253917509",
 "sku": "5740007828294",
 "barcode": "5740007828294",
-"shopify_qty": 11,
+"shopify_qty": 8,
 "unit_cost": 100.0,
 "levels": {
-"Stockgroup": 11
+"Stockgroup": 8
 },
 "ean": "5740007828294",
 "components": null
@@ -1971,10 +1971,10 @@
 "variant_id": "55535957737797",
 "sku": "5740007830136",
 "barcode": "5740007830136",
-"shopify_qty": 281,
+"shopify_qty": 280,
 "unit_cost": 60.0,
 "levels": {
-"Stockgroup": 281
+"Stockgroup": 280
 },
 "ean": "5740007830136",
 "components": null
@@ -2025,10 +2025,10 @@
 "variant_id": "55714183577925",
 "sku": "5740007826450",
 "barcode": "5740007826450",
-"shopify_qty": 1153,
+"shopify_qty": 1149,
 "unit_cost": 720.0,
 "levels": {
-"Stockgroup": 1153
+"Stockgroup": 1149
 },
 "ean": "5740007826450",
 "components": null
@@ -2043,10 +2043,10 @@
 "variant_id": "55714279227717",
 "sku": "5740007832765",
 "barcode": "5740007832765",
-"shopify_qty": 806,
+"shopify_qty": 725,
 "unit_cost": 135.0,
 "levels": {
-"Stockgroup": 806
+"Stockgroup": 725
 },
 "ean": "5740007832765",
 "components": null
@@ -2079,10 +2079,10 @@
 "variant_id": "55714312913221",
 "sku": "5740007832550",
 "barcode": "5740007832550",
-"shopify_qty": 2884,
+"shopify_qty": 2840,
 "unit_cost": 10.67,
 "levels": {
-"Stockgroup": 2884
+"Stockgroup": 2840
 },
 "ean": "5740007832550",
 "components": null
@@ -2097,10 +2097,10 @@
 "variant_id": "55714317304133",
 "sku": "5740007832543",
 "barcode": "5740007832543",
-"shopify_qty": 719,
+"shopify_qty": 705,
 "unit_cost": 16.0,
 "levels": {
-"Stockgroup": 719
+"Stockgroup": 705
 },
 "ean": "5740007832543",
 "components": null
@@ -2115,10 +2115,10 @@
 "variant_id": "55714517320005",
 "sku": "5740007832185",
 "barcode": "5740007832185",
-"shopify_qty": 88,
+"shopify_qty": 94,
 "unit_cost": 228.0,
 "levels": {
-"Stockgroup": 88
+"Stockgroup": 94
 },
 "ean": "5740007832185",
 "components": null
@@ -2133,10 +2133,10 @@
 "variant_id": "55714532360517",
 "sku": "5740007831812",
 "barcode": "5740007831812",
-"shopify_qty": 883,
+"shopify_qty": 877,
 "unit_cost": 240.0,
 "levels": {
-"Stockgroup": 883
+"Stockgroup": 877
 },
 "ean": "5740007831812",
 "components": null
@@ -2313,10 +2313,10 @@
 "variant_id": "56148965753157",
 "sku": "5740007832475",
 "barcode": "5740007832475",
-"shopify_qty": 594,
+"shopify_qty": 592,
 "unit_cost": 40.0,
 "levels": {
-"Stockgroup": 594
+"Stockgroup": 592
 },
 "ean": "5740007832475",
 "components": null
@@ -2331,10 +2331,10 @@
 "variant_id": "56183737057605",
 "sku": "5740007816666",
 "barcode": "5740007816666",
-"shopify_qty": 754,
+"shopify_qty": 752,
 "unit_cost": 140.0,
 "levels": {
-"Stockgroup": 754
+"Stockgroup": 752
 },
 "ean": "5740007816666",
 "components": null
@@ -2349,10 +2349,10 @@
 "variant_id": "56460912034117",
 "sku": "5740007829666",
 "barcode": "5740007829666",
-"shopify_qty": 405,
+"shopify_qty": 399,
 "unit_cost": 60.0,
 "levels": {
-"Stockgroup": 405
+"Stockgroup": 399
 },
 "ean": "5740007829666",
 "components": null
@@ -2367,10 +2367,10 @@
 "variant_id": "56544028459333",
 "sku": "5740007832703",
 "barcode": "5740007832703",
-"shopify_qty": 291,
+"shopify_qty": 294,
 "unit_cost": 32.0,
 "levels": {
-"Stockgroup": 291
+"Stockgroup": 294
 },
 "ean": "5740007832703",
 "components": null
@@ -2403,10 +2403,10 @@
 "variant_id": "56575226806597",
 "sku": "5740007831836",
 "barcode": "5740007831836",
-"shopify_qty": 441,
+"shopify_qty": 438,
 "unit_cost": 43.68,
 "levels": {
-"Stockgroup": 441
+"Stockgroup": 438
 },
 "ean": "5740007831836",
 "components": null
@@ -2421,7 +2421,7 @@
 "variant_id": "56585055338821",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1443,
+"shopify_qty": 1429,
 "unit_cost": 485.14,
 "levels": {
 "Stockgroup": null
@@ -2439,7 +2439,7 @@
 "variant_id": "56586206282053",
 "sku": null,
 "barcode": null,
-"shopify_qty": 605,
+"shopify_qty": 599,
 "unit_cost": 407.73,
 "levels": {
 "Stockgroup": null
@@ -2493,10 +2493,10 @@
 "variant_id": "57263591784773",
 "sku": "5740007834431",
 "barcode": "5740007834431",
-"shopify_qty": 164,
+"shopify_qty": 163,
 "unit_cost": 152.0,
 "levels": {
-"Stockgroup": 164
+"Stockgroup": 163
 },
 "ean": "5740007834431",
 "components": null
@@ -2511,10 +2511,10 @@
 "variant_id": "57281289552197",
 "sku": "5740007837326",
 "barcode": "5740007837326",
-"shopify_qty": 573,
+"shopify_qty": 607,
 "unit_cost": 44.0,
 "levels": {
-"Stockgroup": 573
+"Stockgroup": 607
 },
 "ean": "5740007837326",
 "components": null
@@ -2565,10 +2565,10 @@
 "variant_id": "57356235505989",
 "sku": "5740007831966",
 "barcode": "5740007831966",
-"shopify_qty": 517,
+"shopify_qty": 515,
 "unit_cost": 151.2,
 "levels": {
-"Stockgroup": 517
+"Stockgroup": 515
 },
 "ean": "5740007831966",
 "components": null
@@ -2583,10 +2583,10 @@
 "variant_id": "57356336365893",
 "sku": "5740007831973",
 "barcode": "5740007831973",
-"shopify_qty": 85,
+"shopify_qty": 84,
 "unit_cost": 127.2,
 "levels": {
-"Stockgroup": 85
+"Stockgroup": 84
 },
 "ean": "5740007831973",
 "components": null
@@ -2655,10 +2655,10 @@
 "variant_id": "57403739046213",
 "sku": "5740007840579",
 "barcode": "5740007840579",
-"shopify_qty": 1407,
+"shopify_qty": 1333,
 "unit_cost": 172.0,
 "levels": {
-"Stockgroup": 1407
+"Stockgroup": 1333
 },
 "ean": "5740007840579",
 "components": null
@@ -2673,10 +2673,10 @@
 "variant_id": "57403745239365",
 "sku": "5740007836657",
 "barcode": "5740007836657",
-"shopify_qty": 334,
+"shopify_qty": 331,
 "unit_cost": 100.0,
 "levels": {
-"Stockgroup": 334
+"Stockgroup": 331
 },
 "ean": "5740007836657",
 "components": null
@@ -2709,10 +2709,10 @@
 "variant_id": "57403761787205",
 "sku": "5740007838033",
 "barcode": "5740007838033",
-"shopify_qty": 510,
+"shopify_qty": 507,
 "unit_cost": 32.0,
 "levels": {
-"Stockgroup": 510
+"Stockgroup": 507
 },
 "ean": "5740007838033",
 "components": null
@@ -2745,10 +2745,10 @@
 "variant_id": "57477082906949",
 "sku": "5740007837296",
 "barcode": "5740007837296",
-"shopify_qty": 559,
+"shopify_qty": 553,
 "unit_cost": 60.0,
 "levels": {
-"Stockgroup": 559
+"Stockgroup": 553
 },
 "ean": "5740007837296",
 "components": null
@@ -2763,7 +2763,7 @@
 "variant_id": "57636103848261",
 "sku": null,
 "barcode": null,
-"shopify_qty": 297,
+"shopify_qty": 298,
 "unit_cost": 637.0,
 "levels": {
 "Stockgroup": null
@@ -2799,10 +2799,10 @@
 "variant_id": "57738891690309",
 "sku": "5740007838309",
 "barcode": "5740007838309",
-"shopify_qty": 108,
+"shopify_qty": 84,
 "unit_cost": 18.4,
 "levels": {
-"Stockgroup": 108
+"Stockgroup": 84
 },
 "ean": "5740007838309",
 "components": null
@@ -2817,10 +2817,10 @@
 "variant_id": "57766453969221",
 "sku": "5740007838378",
 "barcode": "5740007838378",
-"shopify_qty": 236,
+"shopify_qty": 235,
 "unit_cost": 24.0,
 "levels": {
-"Stockgroup": 236
+"Stockgroup": 235
 },
 "ean": "5740007838378",
 "components": null
@@ -2835,10 +2835,10 @@
 "variant_id": "57779794936133",
 "sku": "R1-5740007826023",
 "barcode": null,
-"shopify_qty": 51,
+"shopify_qty": 48,
 "unit_cost": null,
 "levels": {
-"Stockgroup": 51
+"Stockgroup": 48
 },
 "ean": null,
 "components": null
@@ -2917,24 +2917,6 @@
 },
 {
 "brand": "casper",
-"product_id": "15932044214597",
-"title": "Stria Stegepandesæt Ø20, Ø24 & Ø28",
-"created_at": "2026-06-08",
-"published_at": "2026-06-15",
-"product_type": "",
-"variant_id": "58205191209285",
-"sku": null,
-"barcode": null,
-"shopify_qty": 279,
-"unit_cost": 381.6,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "casper",
 "product_id": "15932051194181",
 "title": "Stria Grydesæt Ø20 & Ø24",
 "created_at": "2026-06-08",
@@ -2961,7 +2943,7 @@
 "variant_id": "58205225189701",
 "sku": null,
 "barcode": null,
-"shopify_qty": 85,
+"shopify_qty": 84,
 "unit_cost": 286.4,
 "levels": {
 "Stockgroup": null
@@ -2979,7 +2961,7 @@
 "variant_id": "58205236822341",
 "sku": null,
 "barcode": null,
-"shopify_qty": 85,
+"shopify_qty": 84,
 "unit_cost": 477.6,
 "levels": {
 "Stockgroup": null
@@ -2997,7 +2979,7 @@
 "variant_id": "58205244064069",
 "sku": null,
 "barcode": null,
-"shopify_qty": 85,
+"shopify_qty": 84,
 "unit_cost": 859.2,
 "levels": {
 "Stockgroup": null
@@ -3015,10 +2997,10 @@
 "variant_id": "58367222350149",
 "sku": "5740007845925",
 "barcode": "5740007845925",
-"shopify_qty": 94,
+"shopify_qty": 92,
 "unit_cost": 41.0,
 "levels": {
-"Stockgroup": 94
+"Stockgroup": 92
 },
 "ean": "5740007845925",
 "components": null
@@ -3033,10 +3015,10 @@
 "variant_id": "58372654432581",
 "sku": "5740007845949",
 "barcode": "5740007845949",
-"shopify_qty": 202,
+"shopify_qty": 201,
 "unit_cost": 41.0,
 "levels": {
-"Stockgroup": 202
+"Stockgroup": 201
 },
 "ean": "5740007845949",
 "components": null
@@ -3069,7 +3051,7 @@
 "variant_id": "58417819582789",
 "sku": null,
 "barcode": null,
-"shopify_qty": 94,
+"shopify_qty": 92,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -3087,7 +3069,7 @@
 "variant_id": "58419716620613",
 "sku": null,
 "barcode": null,
-"shopify_qty": 94,
+"shopify_qty": 92,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -3105,10 +3087,10 @@
 "variant_id": "58427704934725",
 "sku": "5740007840593",
 "barcode": "5740007840593",
-"shopify_qty": 113,
+"shopify_qty": 104,
 "unit_cost": 56.0,
 "levels": {
-"Stockgroup": 113
+"Stockgroup": 104
 },
 "ean": "5740007840593",
 "components": null
@@ -3123,10 +3105,10 @@
 "variant_id": "58427922841925",
 "sku": "5740007839795",
 "barcode": "5740007839795",
-"shopify_qty": 77,
+"shopify_qty": 74,
 "unit_cost": 48.0,
 "levels": {
-"Stockgroup": 77
+"Stockgroup": 74
 },
 "ean": "5740007839795",
 "components": null
@@ -3141,10 +3123,10 @@
 "variant_id": "58454090613061",
 "sku": "5740007839719",
 "barcode": "5740007839719",
-"shopify_qty": 233,
+"shopify_qty": 232,
 "unit_cost": 32.0,
 "levels": {
-"Stockgroup": 233
+"Stockgroup": 232
 },
 "ean": "5740007839719",
 "components": null
@@ -3177,10 +3159,10 @@
 "variant_id": "58522426507589",
 "sku": "5745001275211",
 "barcode": "5745001275211",
-"shopify_qty": 646,
+"shopify_qty": 645,
 "unit_cost": 49.6,
 "levels": {
-"Stockgroup": 646
+"Stockgroup": 645
 },
 "ean": "5745001275211",
 "components": null
@@ -3303,10 +3285,10 @@
 "variant_id": "58623077581125",
 "sku": "5701020877805",
 "barcode": "5701020877805",
-"shopify_qty": 62,
+"shopify_qty": 56,
 "unit_cost": 104.0,
 "levels": {
-"Stockgroup": 62
+"Stockgroup": 56
 },
 "ean": "5701020877805",
 "components": null
@@ -3331,33 +3313,15 @@
 },
 {
 "brand": "casper",
-"product_id": "16070640107845",
-"title": "Hybrid Stegepandesæt Ø24 & Ø28 – Eksklusiv",
-"created_at": "2026-08-06",
-"published_at": "2026-08-12",
-"product_type": "Hybrid pakkeløsninger",
-"variant_id": "58783509938501",
-"sku": null,
-"barcode": null,
-"shopify_qty": 1411,
-"unit_cost": 247.23,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "casper",
 "product_id": "16070640140613",
-"title": "Hybrid Ø24 + Sæt Med 3 Knive & Skærebræt – Eksklusiv",
+"title": "Hybrid Ø24 + Sæt Med 3 Knive & Skærebræt",
 "created_at": "2026-08-06",
 "published_at": "2026-08-12",
 "product_type": "Hybrid pakkeløsninger",
 "variant_id": "58783509971269",
 "sku": null,
 "barcode": null,
-"shopify_qty": 806,
+"shopify_qty": 725,
 "unit_cost": 247.2,
 "levels": {
 "Stockgroup": null
@@ -3368,14 +3332,14 @@
 {
 "brand": "casper",
 "product_id": "16070640173381",
-"title": "Hybrid Ø28 + Sæt Med 3 Knive & Skærebræt – Eksklusiv",
+"title": "Hybrid Ø28 + Sæt Med 3 Knive & Skærebræt",
 "created_at": "2026-08-06",
 "published_at": "2026-08-12",
 "product_type": "Hybrid pakkeløsninger",
 "variant_id": "58783510004037",
 "sku": null,
 "barcode": null,
-"shopify_qty": 806,
+"shopify_qty": 725,
 "unit_cost": 270.03,
 "levels": {
 "Stockgroup": null
@@ -3393,7 +3357,7 @@
 "variant_id": "58783510036805",
 "sku": null,
 "barcode": null,
-"shopify_qty": 806,
+"shopify_qty": 725,
 "unit_cost": 280.7,
 "levels": {
 "Stockgroup": null
@@ -3411,7 +3375,7 @@
 "variant_id": "58783513674053",
 "sku": null,
 "barcode": null,
-"shopify_qty": 517,
+"shopify_qty": 515,
 "unit_cost": 296.87,
 "levels": {
 "Stockgroup": null
@@ -3422,14 +3386,14 @@
 {
 "brand": "casper",
 "product_id": "16070640861509",
-"title": "Hybrid Stegepandesæt Ø24, Ø28 & Ø32 – Eksklusiv",
+"title": "Hybrid Stegepandesæt Ø24, Ø28 & Ø32",
 "created_at": "2026-08-06",
 "published_at": "2026-08-12",
 "product_type": "Hybrid pakkeløsninger",
 "variant_id": "58783513706821",
 "sku": null,
 "barcode": null,
-"shopify_qty": 807,
+"shopify_qty": 799,
 "unit_cost": 405.61,
 "levels": {
 "Stockgroup": null
@@ -3440,14 +3404,14 @@
 {
 "brand": "casper",
 "product_id": "16070640894277",
-"title": "Hybrid Høj Bradepande + Sæt Med 3 Knive & Skærebræt – Eksklusiv",
+"title": "Hybrid Høj Bradepande + Sæt Med 3 Knive & Skærebræt",
 "created_at": "2026-08-06",
 "published_at": "2026-08-12",
 "product_type": "Hybrid pakkeløsninger",
 "variant_id": "58783513739589",
 "sku": null,
 "barcode": null,
-"shopify_qty": 806,
+"shopify_qty": 725,
 "unit_cost": 375.0,
 "levels": {
 "Stockgroup": null
@@ -3458,7 +3422,7 @@
 {
 "brand": "casper",
 "product_id": "16070640927045",
-"title": "Stria Stegepandesæt Ø20, Ø24 & Ø28 – Eksklusiv",
+"title": "Stria Stegepandesæt Ø20, Ø24 & Ø28",
 "created_at": "2026-08-06",
 "published_at": "2026-08-12",
 "product_type": "Stria pakkeløsninger",
@@ -3483,10 +3447,10 @@
 "variant_id": "58877116088645",
 "sku": "5740007845802",
 "barcode": "5740007845802",
-"shopify_qty": 1093,
+"shopify_qty": 1092,
 "unit_cost": 28.0,
 "levels": {
-"Stockgroup": 1093
+"Stockgroup": 1092
 },
 "ean": "5740007845802",
 "components": null
@@ -3501,10 +3465,10 @@
 "variant_id": "58877118775621",
 "sku": "5740007845826",
 "barcode": "5740007845826",
-"shopify_qty": 1020,
+"shopify_qty": 1019,
 "unit_cost": 28.0,
 "levels": {
-"Stockgroup": 1020
+"Stockgroup": 1019
 },
 "ean": "5740007845826",
 "components": null
@@ -3519,10 +3483,10 @@
 "variant_id": "58877121462597",
 "sku": "5740007845789",
 "barcode": "5740007845789",
-"shopify_qty": 1105,
+"shopify_qty": 1104,
 "unit_cost": 28.0,
 "levels": {
-"Stockgroup": 1105
+"Stockgroup": 1104
 },
 "ean": "5740007845789",
 "components": null
@@ -3537,10 +3501,10 @@
 "variant_id": "58937433653573",
 "sku": "5740007843037",
 "barcode": "5740007843037",
-"shopify_qty": 347,
+"shopify_qty": 344,
 "unit_cost": 16.0,
 "levels": {
-"Stockgroup": 347
+"Stockgroup": 344
 },
 "ean": "5740007843037",
 "components": null
@@ -3555,10 +3519,10 @@
 "variant_id": "58938557268293",
 "sku": "5740007843679",
 "barcode": "5740007843679",
-"shopify_qty": 171,
+"shopify_qty": 166,
 "unit_cost": 24.0,
 "levels": {
-"Stockgroup": 171
+"Stockgroup": 166
 },
 "ean": "5740007843679",
 "components": null
@@ -3573,10 +3537,10 @@
 "variant_id": "58938561102149",
 "sku": "5740007843693",
 "barcode": "5740007843693",
-"shopify_qty": 57,
+"shopify_qty": 52,
 "unit_cost": 24.0,
 "levels": {
-"Stockgroup": 57
+"Stockgroup": 52
 },
 "ean": "5740007843693",
 "components": null
@@ -3591,10 +3555,10 @@
 "variant_id": "58938582925637",
 "sku": "5740007844379",
 "barcode": "5740007844379",
-"shopify_qty": 2723,
+"shopify_qty": 2703,
 "unit_cost": 16.0,
 "levels": {
-"Stockgroup": 2723
+"Stockgroup": 2703
 },
 "ean": "5740007844379",
 "components": null
@@ -3609,7 +3573,7 @@
 "variant_id": "58938593739077",
 "sku": null,
 "barcode": null,
-"shopify_qty": 57,
+"shopify_qty": 52,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -3645,10 +3609,10 @@
 "variant_id": "58974680908101",
 "sku": "5740007842290",
 "barcode": "5740007842290",
-"shopify_qty": 31,
+"shopify_qty": 19,
 "unit_cost": 64.0,
 "levels": {
-"Stockgroup": 31
+"Stockgroup": 19
 },
 "ean": "5740007842290",
 "components": null
@@ -3663,7 +3627,7 @@
 "variant_id": "58982625313093",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1020,
+"shopify_qty": 1019,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -3681,7 +3645,7 @@
 "variant_id": "59050642342213",
 "sku": null,
 "barcode": null,
-"shopify_qty": 264,
+"shopify_qty": 110,
 "unit_cost": 742.32,
 "levels": {
 "Stockgroup": null
@@ -3699,7 +3663,7 @@
 "variant_id": "59050642997573",
 "sku": null,
 "barcode": null,
-"shopify_qty": 264,
+"shopify_qty": 110,
 "unit_cost": 421.32,
 "levels": {
 "Stockgroup": null
@@ -3753,10 +3717,10 @@
 "variant_id": "59228689858885",
 "sku": "5740007842061",
 "barcode": "5740007842061",
-"shopify_qty": 754,
+"shopify_qty": 758,
 "unit_cost": 640.0,
 "levels": {
-"Stockgroup": 754
+"Stockgroup": 758
 },
 "ean": "5740007842061",
 "components": null
@@ -3897,7 +3861,7 @@
 "variant_id": "59288120656197",
 "sku": null,
 "barcode": null,
-"shopify_qty": 11,
+"shopify_qty": 8,
 "unit_cost": 221.57,
 "levels": {
 "Stockgroup": null
@@ -3915,7 +3879,7 @@
 "variant_id": "59288592318789",
 "sku": null,
 "barcode": null,
-"shopify_qty": 559,
+"shopify_qty": 553,
 "unit_cost": 452.72,
 "levels": {
 "Stockgroup": null
@@ -3933,7 +3897,7 @@
 "variant_id": "59288666276165",
 "sku": null,
 "barcode": null,
-"shopify_qty": 88,
+"shopify_qty": 94,
 "unit_cost": 590.5,
 "levels": {
 "Stockgroup": null
@@ -4113,10 +4077,10 @@
 "variant_id": "59359157944645",
 "sku": "R1-5740007818769",
 "barcode": null,
-"shopify_qty": 2,
+"shopify_qty": 1,
 "unit_cost": null,
 "levels": {
-"Stockgroup": 2
+"Stockgroup": 1
 },
 "ean": null,
 "components": null
@@ -4185,10 +4149,10 @@
 "variant_id": "59476319142213",
 "sku": "5740007843853",
 "barcode": "5740007843853",
-"shopify_qty": 548,
+"shopify_qty": 546,
 "unit_cost": 120.0,
 "levels": {
-"Stockgroup": 548
+"Stockgroup": 546
 },
 "ean": "5740007843853",
 "components": null
@@ -4203,10 +4167,10 @@
 "variant_id": "59477005992261",
 "sku": "5740007845727",
 "barcode": "5740007845727",
-"shopify_qty": 282,
+"shopify_qty": 267,
 "unit_cost": 80.0,
 "levels": {
-"Stockgroup": 282
+"Stockgroup": 267
 },
 "ean": "5740007845727",
 "components": null
@@ -4275,10 +4239,10 @@
 "variant_id": "59477030371653",
 "sku": "5740007846748",
 "barcode": "5740007846748",
-"shopify_qty": 0,
+"shopify_qty": -7,
 "unit_cost": 8.0,
 "levels": {
-"Stockgroup": 0
+"Stockgroup": -7
 },
 "ean": "5740007846748",
 "components": null
@@ -4293,10 +4257,10 @@
 "variant_id": "59586740191557",
 "sku": "5740007844737",
 "barcode": "5740007844737",
-"shopify_qty": 702,
+"shopify_qty": 701,
 "unit_cost": 168.0,
 "levels": {
-"Stockgroup": 702
+"Stockgroup": 701
 },
 "ean": "5740007844737",
 "components": null
@@ -4311,10 +4275,10 @@
 "variant_id": "59586833023301",
 "sku": "5740007841866",
 "barcode": "5740007841866",
-"shopify_qty": 154,
+"shopify_qty": 151,
 "unit_cost": 128.0,
 "levels": {
-"Stockgroup": 154
+"Stockgroup": 151
 },
 "ean": "5740007841866",
 "components": null
@@ -4347,7 +4311,7 @@
 "variant_id": "59835525890373",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1443,
+"shopify_qty": 1429,
 "unit_cost": 306.95,
 "levels": {
 "Stockgroup": null
@@ -4365,7 +4329,7 @@
 "variant_id": "59835525923141",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1827,
+"shopify_qty": 1813,
 "unit_cost": 436.83,
 "levels": {
 "Stockgroup": null
@@ -4383,7 +4347,7 @@
 "variant_id": "59835525955909",
 "sku": null,
 "barcode": null,
-"shopify_qty": 441,
+"shopify_qty": 438,
 "unit_cost": 748.51,
 "levels": {
 "Stockgroup": null
@@ -4401,7 +4365,7 @@
 "variant_id": "59835525988677",
 "sku": null,
 "barcode": null,
-"shopify_qty": 334,
+"shopify_qty": 331,
 "unit_cost": 1291.0,
 "levels": {
 "Stockgroup": null
@@ -4491,7 +4455,7 @@
 "variant_id": "59951976874309",
 "sku": null,
 "barcode": null,
-"shopify_qty": 441,
+"shopify_qty": 438,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -4509,7 +4473,7 @@
 "variant_id": "59951976939845",
 "sku": null,
 "barcode": null,
-"shopify_qty": 53,
+"shopify_qty": 51,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -4527,7 +4491,7 @@
 "variant_id": "60050761515333",
 "sku": null,
 "barcode": null,
-"shopify_qty": 563,
+"shopify_qty": 562,
 "unit_cost": 260.0,
 "levels": {
 "Stockgroup": null
@@ -4545,7 +4509,7 @@
 "variant_id": "60050761646405",
 "sku": null,
 "barcode": null,
-"shopify_qty": 53,
+"shopify_qty": 51,
 "unit_cost": 619.0,
 "levels": {
 "Stockgroup": null
@@ -4563,7 +4527,7 @@
 "variant_id": "60050761777477",
 "sku": null,
 "barcode": null,
-"shopify_qty": 53,
+"shopify_qty": 51,
 "unit_cost": 905.5,
 "levels": {
 "Stockgroup": null
@@ -4590,6 +4554,168 @@
 "components": null
 },
 {
+"brand": "casper",
+"product_id": "16409127387461",
+"title": "Airfryer Startsættet: Silikonesæt, Silikoneform, 300 Papirforme & Oliedispenser",
+"created_at": "2026-11-24",
+"published_at": "2026-11-30",
+"product_type": "",
+"variant_id": "60378603979077",
+"sku": null,
+"barcode": null,
+"shopify_qty": 84,
+"unit_cost": 106.4,
+"levels": {
+"Stockgroup": null
+},
+"ean": null,
+"components": null
+},
+{
+"brand": "casper",
+"product_id": "16409127420229",
+"title": "Køkkenredskabssættet: Premium Køkkenredskaber, Køkkentang & Pandebeskyttere",
+"created_at": "2026-11-24",
+"published_at": "2026-11-30",
+"product_type": "",
+"variant_id": "60378603913541",
+"sku": null,
+"barcode": null,
+"shopify_qty": 348,
+"unit_cost": 76.67,
+"levels": {
+"Stockgroup": null
+},
+"ean": null,
+"components": null
+},
+{
+"brand": "casper",
+"product_id": "16409127452997",
+"title": "Knivplejesættet: Knivsliber & Keramisk Strygestål",
+"created_at": "2026-11-24",
+"published_at": "2026-11-30",
+"product_type": "",
+"variant_id": "60378604011845",
+"sku": null,
+"barcode": null,
+"shopify_qty": 267,
+"unit_cost": 140.0,
+"levels": {
+"Stockgroup": null
+},
+"ean": null,
+"components": null
+},
+{
+"brand": "casper",
+"product_id": "16409127485765",
+"title": "Hybrid Startsættet: Stegepande Ø24, Køkkentang & Pandebeskyttere",
+"created_at": "2026-11-24",
+"published_at": "2026-11-30",
+"product_type": "",
+"variant_id": "60378604044613",
+"sku": null,
+"barcode": null,
+"shopify_qty": 2703,
+"unit_cost": 138.87,
+"levels": {
+"Stockgroup": null
+},
+"ean": null,
+"components": null
+},
+{
+"brand": "casper",
+"product_id": "16409127518533",
+"title": "Hybrid Wok-sættet: Wok Ø28, Køkkentang & Pandebeskyttere",
+"created_at": "2026-11-24",
+"published_at": "2026-11-30",
+"product_type": "",
+"variant_id": "60378604077381",
+"sku": null,
+"barcode": null,
+"shopify_qty": 2092,
+"unit_cost": 186.35,
+"levels": {
+"Stockgroup": null
+},
+"ean": null,
+"components": null
+},
+{
+"brand": "casper",
+"product_id": "16409127551301",
+"title": "Pandekagesættet: Hybrid Pandekagepande Ø24 & Premium Køkkenredskaber",
+"created_at": "2026-11-24",
+"published_at": "2026-11-30",
+"product_type": "",
+"variant_id": "60378604110149",
+"sku": null,
+"barcode": null,
+"shopify_qty": 348,
+"unit_cost": 150.77,
+"levels": {
+"Stockgroup": null
+},
+"ean": null,
+"components": null
+},
+{
+"brand": "casper",
+"product_id": "16409127584069",
+"title": "Hybrid Stegepande Ø20 & Pandekagepande Ø24",
+"created_at": "2026-11-24",
+"published_at": "2026-11-30",
+"product_type": "",
+"variant_id": "60378604142917",
+"sku": null,
+"barcode": null,
+"shopify_qty": 1070,
+"unit_cost": 190.34,
+"levels": {
+"Stockgroup": null
+},
+"ean": null,
+"components": null
+},
+{
+"brand": "casper",
+"product_id": "16409127616837",
+"title": "Hybrid Kasserolle Ø16 & Stegepande Ø20",
+"created_at": "2026-11-24",
+"published_at": "2026-11-30",
+"product_type": "",
+"variant_id": "60378604175685",
+"sku": null,
+"barcode": null,
+"shopify_qty": 1813,
+"unit_cost": 185.85,
+"levels": {
+"Stockgroup": null
+},
+"ean": null,
+"components": null
+},
+{
+"brand": "casper",
+"product_id": "16409127649605",
+"title": "Skæresættet: Damaskus Kokkekniv & Teak Skærebræt",
+"created_at": "2026-11-24",
+"published_at": "2026-11-30",
+"product_type": "",
+"variant_id": "60378604208453",
+"sku": null,
+"barcode": null,
+"shopify_qty": 546,
+"unit_cost": 280.5,
+"levels": {
+"Stockgroup": null
+},
+"ean": null,
+"components": null
+},
+{
 "brand": "gladkokken",
 "product_id": "15523185590607",
 "title": "Hybrid Slipp-Lett Stekepanne Ø20",
@@ -4599,10 +4725,10 @@
 "variant_id": "55674259538255",
 "sku": "5740007827457",
 "barcode": "5740007827457",
-"shopify_qty": 1325,
+"shopify_qty": 1301,
 "unit_cost": 129.82,
 "levels": {
-"Stockgroup": 1325
+"Stockgroup": 1301
 },
 "ean": "5740007827457",
 "components": null
@@ -4617,10 +4743,10 @@
 "variant_id": "55674311803215",
 "sku": "5740007827433",
 "barcode": "5740007827433",
-"shopify_qty": 1474,
+"shopify_qty": 1431,
 "unit_cost": 162.28,
 "levels": {
-"Stockgroup": 1474
+"Stockgroup": 1431
 },
 "ean": "5740007827433",
 "components": null
@@ -4635,10 +4761,10 @@
 "variant_id": "55714487894351",
 "sku": "5740007827396",
 "barcode": "5740007827396",
-"shopify_qty": 2220,
+"shopify_qty": 2219,
 "unit_cost": 229.53,
 "levels": {
-"Stockgroup": 2220
+"Stockgroup": 2219
 },
 "ean": "5740007827396",
 "components": null
@@ -4653,10 +4779,10 @@
 "variant_id": "55714491400527",
 "sku": "5740007827419",
 "barcode": "5740007827419",
-"shopify_qty": 1590,
+"shopify_qty": 1525,
 "unit_cost": 194.75,
 "levels": {
-"Stockgroup": 1590
+"Stockgroup": 1525
 },
 "ean": "5740007827419",
 "components": null
@@ -4671,10 +4797,10 @@
 "variant_id": "55714493956431",
 "sku": "5740007827471",
 "barcode": "5740007827471",
-"shopify_qty": 443,
+"shopify_qty": 435,
 "unit_cost": 289.86,
 "levels": {
-"Stockgroup": 443
+"Stockgroup": 435
 },
 "ean": "5740007827471",
 "components": null
@@ -4689,10 +4815,10 @@
 "variant_id": "55714494939471",
 "sku": "5740007827495",
 "barcode": "5740007827495",
-"shopify_qty": 342,
+"shopify_qty": 318,
 "unit_cost": 216.81,
 "levels": {
-"Stockgroup": 342
+"Stockgroup": 318
 },
 "ean": "5740007827495",
 "components": null
@@ -4707,10 +4833,10 @@
 "variant_id": "55714495922511",
 "sku": "5740007827518",
 "barcode": "5740007827518",
-"shopify_qty": 274,
+"shopify_qty": 249,
 "unit_cost": 180.87,
 "levels": {
-"Stockgroup": 274
+"Stockgroup": 249
 },
 "ean": "5740007827518",
 "components": null
@@ -4725,10 +4851,10 @@
 "variant_id": "55714503360847",
 "sku": "5740007827532",
 "barcode": "5740007827532",
-"shopify_qty": 251,
+"shopify_qty": 217,
 "unit_cost": 139.1,
 "levels": {
-"Stockgroup": 251
+"Stockgroup": 217
 },
 "ean": "5740007827532",
 "components": null
@@ -4743,10 +4869,10 @@
 "variant_id": "55714519286095",
 "sku": "5740007827556",
 "barcode": "5740007827556",
-"shopify_qty": 491,
+"shopify_qty": 481,
 "unit_cost": 227.21,
 "levels": {
-"Stockgroup": 491
+"Stockgroup": 481
 },
 "ean": "5740007827556",
 "components": null
@@ -4761,10 +4887,10 @@
 "variant_id": "55714527019343",
 "sku": "5740007827570",
 "barcode": "5740007827570",
-"shopify_qty": 2019,
+"shopify_qty": 1995,
 "unit_cost": 259.68,
 "levels": {
-"Stockgroup": 2019
+"Stockgroup": 1995
 },
 "ean": "5740007827570",
 "components": null
@@ -4779,10 +4905,10 @@
 "variant_id": "55714555625807",
 "sku": "5740007827594",
 "barcode": "5740007827594",
-"shopify_qty": 1470,
+"shopify_qty": 1452,
 "unit_cost": 307.25,
 "levels": {
-"Stockgroup": 1470
+"Stockgroup": 1452
 },
 "ean": "5740007827594",
 "components": null
@@ -4797,10 +4923,10 @@
 "variant_id": "55714581807439",
 "sku": "5740007827716",
 "barcode": "5740007827716",
-"shopify_qty": 1740,
+"shopify_qty": 1727,
 "unit_cost": 289.86,
 "levels": {
-"Stockgroup": 1740
+"Stockgroup": 1727
 },
 "ean": "5740007827716",
 "components": null
@@ -4815,10 +4941,10 @@
 "variant_id": "55714585510223",
 "sku": "5740007827730",
 "barcode": "5740007827730",
-"shopify_qty": 1141,
+"shopify_qty": 1140,
 "unit_cost": 481.16,
 "levels": {
-"Stockgroup": 1141
+"Stockgroup": 1140
 },
 "ean": "5740007827730",
 "components": null
@@ -4851,10 +4977,10 @@
 "variant_id": "55714596356431",
 "sku": "5740007827754",
 "barcode": "5740007827754",
-"shopify_qty": 564,
+"shopify_qty": 563,
 "unit_cost": 231.88,
 "levels": {
-"Stockgroup": 564
+"Stockgroup": 563
 },
 "ean": "5740007827754",
 "components": null
@@ -4905,10 +5031,10 @@
 "variant_id": "55714602582351",
 "sku": "5740007827990",
 "barcode": "5740007827990",
-"shopify_qty": 1194,
+"shopify_qty": 1175,
 "unit_cost": 144.93,
 "levels": {
-"Stockgroup": 1194
+"Stockgroup": 1175
 },
 "ean": "5740007827990",
 "components": null
@@ -4941,10 +5067,10 @@
 "variant_id": "55714619162959",
 "sku": "5740007829185",
 "barcode": "5740007829185",
-"shopify_qty": 103,
+"shopify_qty": 102,
 "unit_cost": 57.97,
 "levels": {
-"Stockgroup": 103
+"Stockgroup": 102
 },
 "ean": "5740007829185",
 "components": null
@@ -4959,10 +5085,10 @@
 "variant_id": "55714621555023",
 "sku": "5740007829147",
 "barcode": "5740007829147",
-"shopify_qty": 559,
+"shopify_qty": 555,
 "unit_cost": 174.7,
 "levels": {
-"Stockgroup": 559
+"Stockgroup": 555
 },
 "ean": "5740007829147",
 "components": null
@@ -4977,10 +5103,10 @@
 "variant_id": "55714643476815",
 "sku": "5740007828034",
 "barcode": "5740007828034",
-"shopify_qty": 644,
+"shopify_qty": 642,
 "unit_cost": 194.75,
 "levels": {
-"Stockgroup": 644
+"Stockgroup": 642
 },
 "ean": "5740007828034",
 "components": null
@@ -4995,10 +5121,10 @@
 "variant_id": "55714659008847",
 "sku": "5740007828058",
 "barcode": "5740007828058",
-"shopify_qty": 863,
+"shopify_qty": 861,
 "unit_cost": 259.68,
 "levels": {
-"Stockgroup": 863
+"Stockgroup": 861
 },
 "ean": "5740007828058",
 "components": null
@@ -5067,7 +5193,7 @@
 "variant_id": "55733996093775",
 "sku": null,
 "barcode": null,
-"shopify_qty": 342,
+"shopify_qty": 318,
 "unit_cost": 1936.68,
 "levels": {
 "Stockgroup": null
@@ -5085,7 +5211,7 @@
 "variant_id": "55734030238031",
 "sku": null,
 "barcode": null,
-"shopify_qty": 491,
+"shopify_qty": 481,
 "unit_cost": 529.5,
 "levels": {
 "Stockgroup": null
@@ -5103,7 +5229,7 @@
 "variant_id": "55734051602767",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1325,
+"shopify_qty": 1301,
 "unit_cost": 525.4,
 "levels": {
 "Stockgroup": null
@@ -5121,7 +5247,7 @@
 "variant_id": "55734082404687",
 "sku": null,
 "barcode": null,
-"shopify_qty": 342,
+"shopify_qty": 318,
 "unit_cost": 1002.58,
 "levels": {
 "Stockgroup": null
@@ -5139,7 +5265,7 @@
 "variant_id": "55734103376207",
 "sku": null,
 "barcode": null,
-"shopify_qty": 342,
+"shopify_qty": 318,
 "unit_cost": 460.5,
 "levels": {
 "Stockgroup": null
@@ -5157,7 +5283,7 @@
 "variant_id": "55734109602127",
 "sku": null,
 "barcode": null,
-"shopify_qty": 342,
+"shopify_qty": 318,
 "unit_cost": 474.6,
 "levels": {
 "Stockgroup": null
@@ -5175,7 +5301,7 @@
 "variant_id": "55734126051663",
 "sku": null,
 "barcode": null,
-"shopify_qty": 559,
+"shopify_qty": 555,
 "unit_cost": 454.2,
 "levels": {
 "Stockgroup": null
@@ -5193,7 +5319,7 @@
 "variant_id": "55734140764495",
 "sku": null,
 "barcode": null,
-"shopify_qty": 559,
+"shopify_qty": 555,
 "unit_cost": 384.3,
 "levels": {
 "Stockgroup": null
@@ -5211,7 +5337,7 @@
 "variant_id": "55796914127183",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1325,
+"shopify_qty": 1301,
 "unit_cost": 314.7,
 "levels": {
 "Stockgroup": null
@@ -5229,7 +5355,7 @@
 "variant_id": "55797453390159",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2019,
+"shopify_qty": 1995,
 "unit_cost": 805.7,
 "levels": {
 "Stockgroup": null
@@ -5247,7 +5373,7 @@
 "variant_id": "55797710258511",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2220,
+"shopify_qty": 2219,
 "unit_cost": 772.4,
 "levels": {
 "Stockgroup": null
@@ -5265,7 +5391,7 @@
 "variant_id": "55797934162255",
 "sku": null,
 "barcode": null,
-"shopify_qty": 251,
+"shopify_qty": 217,
 "unit_cost": 364.9,
 "levels": {
 "Stockgroup": null
@@ -5283,7 +5409,7 @@
 "variant_id": "55798098755919",
 "sku": null,
 "barcode": null,
-"shopify_qty": 342,
+"shopify_qty": 318,
 "unit_cost": 813.48,
 "levels": {
 "Stockgroup": null
@@ -5301,7 +5427,7 @@
 "variant_id": "55798352544079",
 "sku": null,
 "barcode": null,
-"shopify_qty": 342,
+"shopify_qty": 318,
 "unit_cost": 628.9,
 "levels": {
 "Stockgroup": null
@@ -5319,7 +5445,7 @@
 "variant_id": "55798479814991",
 "sku": null,
 "barcode": null,
-"shopify_qty": 274,
+"shopify_qty": 249,
 "unit_cost": 371.5,
 "levels": {
 "Stockgroup": null
@@ -5337,7 +5463,7 @@
 "variant_id": "55799104307535",
 "sku": null,
 "barcode": null,
-"shopify_qty": 342,
+"shopify_qty": 318,
 "unit_cost": 846.1,
 "levels": {
 "Stockgroup": null
@@ -5355,7 +5481,7 @@
 "variant_id": "55799158374735",
 "sku": null,
 "barcode": null,
-"shopify_qty": 342,
+"shopify_qty": 318,
 "unit_cost": 1002.58,
 "levels": {
 "Stockgroup": null
@@ -5373,7 +5499,7 @@
 "variant_id": "55799186817359",
 "sku": null,
 "barcode": null,
-"shopify_qty": 342,
+"shopify_qty": 318,
 "unit_cost": 1683.7,
 "levels": {
 "Stockgroup": null
@@ -5391,7 +5517,7 @@
 "variant_id": "55889921573199",
 "sku": null,
 "barcode": null,
-"shopify_qty": 342,
+"shopify_qty": 318,
 "unit_cost": 403.7,
 "levels": {
 "Stockgroup": null
@@ -5409,7 +5535,7 @@
 "variant_id": "55890193219919",
 "sku": null,
 "barcode": null,
-"shopify_qty": 491,
+"shopify_qty": 481,
 "unit_cost": 496.2,
 "levels": {
 "Stockgroup": null
@@ -5427,7 +5553,7 @@
 "variant_id": "55890230378831",
 "sku": null,
 "barcode": null,
-"shopify_qty": 443,
+"shopify_qty": 435,
 "unit_cost": 717.88,
 "levels": {
 "Stockgroup": null
@@ -5445,7 +5571,7 @@
 "variant_id": "55890388517199",
 "sku": null,
 "barcode": null,
-"shopify_qty": 559,
+"shopify_qty": 555,
 "unit_cost": 663.8,
 "levels": {
 "Stockgroup": null
@@ -5463,7 +5589,7 @@
 "variant_id": "55890449662287",
 "sku": null,
 "barcode": null,
-"shopify_qty": 274,
+"shopify_qty": 249,
 "unit_cost": 336.2,
 "levels": {
 "Stockgroup": null
@@ -5481,7 +5607,7 @@
 "variant_id": "55890478858575",
 "sku": null,
 "barcode": null,
-"shopify_qty": 443,
+"shopify_qty": 435,
 "unit_cost": 492.68,
 "levels": {
 "Stockgroup": null
@@ -5499,10 +5625,10 @@
 "variant_id": "55970748760399",
 "sku": "5740007827617",
 "barcode": "5740007827617",
-"shopify_qty": 630,
+"shopify_qty": 624,
 "unit_cost": 579.71,
 "levels": {
-"Stockgroup": 630
+"Stockgroup": 624
 },
 "ean": "5740007827617",
 "components": null
@@ -5517,10 +5643,10 @@
 "variant_id": "55986345148751",
 "sku": "5740007827693",
 "barcode": "5740007827693",
-"shopify_qty": 301,
+"shopify_qty": 299,
 "unit_cost": 775.0,
 "levels": {
-"Stockgroup": 301
+"Stockgroup": 299
 },
 "ean": "5740007827693",
 "components": null
@@ -5535,10 +5661,10 @@
 "variant_id": "55987865059663",
 "sku": "5740007827679",
 "barcode": "5740007827679",
-"shopify_qty": 8,
+"shopify_qty": 5,
 "unit_cost": 371.01,
 "levels": {
-"Stockgroup": 8
+"Stockgroup": 5
 },
 "ean": "5740007827679",
 "components": null
@@ -5661,10 +5787,10 @@
 "variant_id": "56089208422735",
 "sku": "Gavekort1500",
 "barcode": null,
-"shopify_qty": 0,
+"shopify_qty": -1,
 "unit_cost": null,
 "levels": {
-"Stockgroup": 0
+"Stockgroup": -1
 },
 "ean": null,
 "components": null
@@ -5805,10 +5931,10 @@
 "variant_id": "56127760793935",
 "sku": "5740007832598",
 "barcode": "5740007832598",
-"shopify_qty": 52,
+"shopify_qty": 42,
 "unit_cost": 23.19,
 "levels": {
-"Stockgroup": 52
+"Stockgroup": 42
 },
 "ean": "5740007832598",
 "components": null
@@ -5823,10 +5949,10 @@
 "variant_id": "56137843933519",
 "sku": "5740007832581",
 "barcode": "5740007832581",
-"shopify_qty": 538,
+"shopify_qty": 501,
 "unit_cost": 23.19,
 "levels": {
-"Stockgroup": 538
+"Stockgroup": 501
 },
 "ean": "5740007832581",
 "components": null
@@ -5841,10 +5967,10 @@
 "variant_id": "56138016063823",
 "sku": "5740007832574",
 "barcode": "5740007832574",
-"shopify_qty": 479,
+"shopify_qty": 458,
 "unit_cost": 23.19,
 "levels": {
-"Stockgroup": 479
+"Stockgroup": 458
 },
 "ean": "5740007832574",
 "components": null
@@ -5859,10 +5985,10 @@
 "variant_id": "56138189734223",
 "sku": "5740007832192",
 "barcode": "5740007832192",
-"shopify_qty": 2337,
+"shopify_qty": 2311,
 "unit_cost": 330.43,
 "levels": {
-"Stockgroup": 2337
+"Stockgroup": 2311
 },
 "ean": "5740007832192",
 "components": null
@@ -5877,10 +6003,10 @@
 "variant_id": "56138349478223",
 "sku": "5740007831829",
 "barcode": "5740007831829",
-"shopify_qty": 1891,
+"shopify_qty": 1885,
 "unit_cost": 347.83,
 "levels": {
-"Stockgroup": 1891
+"Stockgroup": 1885
 },
 "ean": "5740007831829",
 "components": null
@@ -5895,10 +6021,10 @@
 "variant_id": "56138864034127",
 "sku": "5740007832727",
 "barcode": "5740007832727",
-"shopify_qty": 186,
+"shopify_qty": 184,
 "unit_cost": 46.38,
 "levels": {
-"Stockgroup": 186
+"Stockgroup": 184
 },
 "ean": "5740007832727",
 "components": null
@@ -5913,10 +6039,10 @@
 "variant_id": "56148645380431",
 "sku": "5740007832840",
 "barcode": "5740007832840",
-"shopify_qty": 87,
+"shopify_qty": 85,
 "unit_cost": 69.57,
 "levels": {
-"Stockgroup": 87
+"Stockgroup": 85
 },
 "ean": "5740007832840",
 "components": null
@@ -5967,10 +6093,10 @@
 "variant_id": "56148692074831",
 "sku": "5740007832789",
 "barcode": "5740007832789",
-"shopify_qty": 113,
+"shopify_qty": 112,
 "unit_cost": 249.28,
 "levels": {
-"Stockgroup": 113
+"Stockgroup": 112
 },
 "ean": "5740007832789",
 "components": null
@@ -6021,10 +6147,10 @@
 "variant_id": "56163086958927",
 "sku": "5206492030111",
 "barcode": "5206492030111",
-"shopify_qty": 639,
+"shopify_qty": 638,
 "unit_cost": 7.25,
 "levels": {
-"Stockgroup": 639
+"Stockgroup": 638
 },
 "ean": "5206492030111",
 "components": null
@@ -6039,10 +6165,10 @@
 "variant_id": "56163782459727",
 "sku": "R2-5740007827617",
 "barcode": "5740007818899",
-"shopify_qty": 105,
+"shopify_qty": 102,
 "unit_cost": 92.75,
 "levels": {
-"Stockgroup": 105
+"Stockgroup": 102
 },
 "ean": "5740007818899",
 "components": null
@@ -6057,10 +6183,10 @@
 "variant_id": "56163782492495",
 "sku": "R1-5740007827617",
 "barcode": "5740007818875",
-"shopify_qty": 96,
+"shopify_qty": 93,
 "unit_cost": 92.75,
 "levels": {
-"Stockgroup": 96
+"Stockgroup": 93
 },
 "ean": "5740007818875",
 "components": null
@@ -6165,10 +6291,10 @@
 "variant_id": "56493071597903",
 "sku": "5740007832949",
 "barcode": "5740007832949",
-"shopify_qty": 222,
+"shopify_qty": 215,
 "unit_cost": 221.53,
 "levels": {
-"Stockgroup": 222
+"Stockgroup": 215
 },
 "ean": "5740007832949",
 "components": null
@@ -6201,10 +6327,10 @@
 "variant_id": "56548250222927",
 "sku": "5740007831836",
 "barcode": "5740007831836",
-"shopify_qty": 867,
+"shopify_qty": 838,
 "unit_cost": 43.43,
 "levels": {
-"Stockgroup": 867
+"Stockgroup": 838
 },
 "ean": "5740007831836",
 "components": null
@@ -6219,7 +6345,7 @@
 "variant_id": "56557458030927",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1474,
+"shopify_qty": 1431,
 "unit_cost": 385.6,
 "levels": {
 "Stockgroup": null
@@ -6237,10 +6363,10 @@
 "variant_id": "56767795462479",
 "sku": "5740007832505",
 "barcode": "5740007832505",
-"shopify_qty": 199,
+"shopify_qty": 195,
 "unit_cost": 86.96,
 "levels": {
-"Stockgroup": 199
+"Stockgroup": 195
 },
 "ean": "5740007832505",
 "components": null
@@ -6255,10 +6381,10 @@
 "variant_id": "57145152536911",
 "sku": "5740007834448",
 "barcode": "5740007834448",
-"shopify_qty": 279,
+"shopify_qty": 278,
 "unit_cost": 220.29,
 "levels": {
-"Stockgroup": 279
+"Stockgroup": 278
 },
 "ean": "5740007834448",
 "components": null
@@ -6273,10 +6399,10 @@
 "variant_id": "57146703446351",
 "sku": "5740007837326",
 "barcode": "5740007837326",
-"shopify_qty": 194,
+"shopify_qty": 188,
 "unit_cost": 43.48,
 "levels": {
-"Stockgroup": 194
+"Stockgroup": 188
 },
 "ean": "5740007837326",
 "components": null
@@ -6309,10 +6435,10 @@
 "variant_id": "57459268682063",
 "sku": "5740007838187",
 "barcode": "5740007838187",
-"shopify_qty": 204,
+"shopify_qty": 198,
 "unit_cost": 1449.28,
 "levels": {
-"Stockgroup": 204
+"Stockgroup": 198
 },
 "ean": "5740007838187",
 "components": null
@@ -6453,10 +6579,10 @@
 "variant_id": "57583399076175",
 "sku": "5740007841583",
 "barcode": "5740007841583",
-"shopify_qty": 43,
+"shopify_qty": 36,
 "unit_cost": 252.84,
 "levels": {
-"Stockgroup": 43
+"Stockgroup": 36
 },
 "ean": "5740007841583",
 "components": null
@@ -6471,10 +6597,10 @@
 "variant_id": "57797700026703",
 "sku": "5740007838163",
 "barcode": "5740007838163",
-"shopify_qty": 1205,
+"shopify_qty": 1194,
 "unit_cost": 231.88,
 "levels": {
-"Stockgroup": 1205
+"Stockgroup": 1194
 },
 "ean": "5740007838163",
 "components": null
@@ -6507,7 +6633,7 @@
 "variant_id": "57891858645327",
 "sku": null,
 "barcode": null,
-"shopify_qty": 96,
+"shopify_qty": 93,
 "unit_cost": 765.21,
 "levels": {
 "Stockgroup": null
@@ -6525,7 +6651,7 @@
 "variant_id": "57891903144271",
 "sku": null,
 "barcode": null,
-"shopify_qty": 96,
+"shopify_qty": 93,
 "unit_cost": 173.74,
 "levels": {
 "Stockgroup": null
@@ -6561,10 +6687,10 @@
 "variant_id": "58107307000143",
 "sku": "5740007839771",
 "barcode": "5740007839771",
-"shopify_qty": 644,
+"shopify_qty": 639,
 "unit_cost": 72.62,
 "levels": {
-"Stockgroup": 644
+"Stockgroup": 639
 },
 "ean": "5740007839771",
 "components": null
@@ -6579,10 +6705,10 @@
 "variant_id": "58116016931151",
 "sku": "5740007839719",
 "barcode": "5740007839719",
-"shopify_qty": 2067,
+"shopify_qty": 2066,
 "unit_cost": 48.14,
 "levels": {
-"Stockgroup": 2067
+"Stockgroup": 2066
 },
 "ean": "5740007839719",
 "components": null
@@ -6597,10 +6723,10 @@
 "variant_id": "58127137603919",
 "sku": "7072719024427",
 "barcode": "7072719024427",
-"shopify_qty": 56,
+"shopify_qty": 391,
 "unit_cost": 39.0,
 "levels": {
-"Stockgroup": 56
+"Stockgroup": 391
 },
 "ean": "7072719024427",
 "components": null
@@ -6615,10 +6741,10 @@
 "variant_id": "58127434252623",
 "sku": "7072719024465",
 "barcode": "7072719024465",
-"shopify_qty": 0,
+"shopify_qty": 437,
 "unit_cost": 39.0,
 "levels": {
-"Stockgroup": 0
+"Stockgroup": 437
 },
 "ean": "7072719024465",
 "components": null
@@ -6633,10 +6759,10 @@
 "variant_id": "58127540060495",
 "sku": "7072719024434",
 "barcode": "7072719024434",
-"shopify_qty": 78,
+"shopify_qty": 322,
 "unit_cost": 39.0,
 "levels": {
-"Stockgroup": 78
+"Stockgroup": 322
 },
 "ean": "7072719024434",
 "components": null
@@ -6651,10 +6777,10 @@
 "variant_id": "58127584133455",
 "sku": "7072719024458",
 "barcode": "7072719024458",
-"shopify_qty": 2,
+"shopify_qty": 356,
 "unit_cost": 39.0,
 "levels": {
-"Stockgroup": 2
+"Stockgroup": 356
 },
 "ean": "7072719024458",
 "components": null
@@ -6669,10 +6795,10 @@
 "variant_id": "58127588360527",
 "sku": "7072719024403",
 "barcode": "7072719024403",
-"shopify_qty": -3,
+"shopify_qty": 448,
 "unit_cost": 39.0,
 "levels": {
-"Stockgroup": -3
+"Stockgroup": 448
 },
 "ean": "7072719024403",
 "components": null
@@ -6687,10 +6813,10 @@
 "variant_id": "58127604711759",
 "sku": "7072719024441",
 "barcode": "7072719024441",
-"shopify_qty": 14,
+"shopify_qty": 364,
 "unit_cost": 39.0,
 "levels": {
-"Stockgroup": 14
+"Stockgroup": 364
 },
 "ean": "7072719024441",
 "components": null
@@ -6705,7 +6831,7 @@
 "variant_id": "58127612543311",
 "sku": null,
 "barcode": null,
-"shopify_qty": -3,
+"shopify_qty": 322,
 "unit_cost": 204.0,
 "levels": {
 "Stockgroup": null
@@ -6723,10 +6849,10 @@
 "variant_id": "58216102560079",
 "sku": "5740007843112",
 "barcode": "5740007843112",
-"shopify_qty": 1119,
+"shopify_qty": 1117,
 "unit_cost": 17.93,
 "levels": {
-"Stockgroup": 1119
+"Stockgroup": 1117
 },
 "ean": "5740007843112",
 "components": null
@@ -6741,10 +6867,10 @@
 "variant_id": "58290568134991",
 "sku": "5740007836671",
 "barcode": "5740007836671",
-"shopify_qty": 162,
+"shopify_qty": 160,
 "unit_cost": 147.04,
 "levels": {
-"Stockgroup": 162
+"Stockgroup": 160
 },
 "ean": "5740007836671",
 "components": null
@@ -6759,10 +6885,10 @@
 "variant_id": "58345930326351",
 "sku": "5740007841569",
 "barcode": "5740007841569",
-"shopify_qty": 2144,
+"shopify_qty": 2143,
 "unit_cost": 181.05,
 "levels": {
-"Stockgroup": 2144
+"Stockgroup": 2143
 },
 "ean": "5740007841569",
 "components": null
@@ -6795,10 +6921,10 @@
 "variant_id": "58437821432143",
 "sku": "5740007842535",
 "barcode": "5740007842535",
-"shopify_qty": 37,
+"shopify_qty": 33,
 "unit_cost": 187.93,
 "levels": {
-"Stockgroup": 37
+"Stockgroup": 33
 },
 "ean": "5740007842535",
 "components": null
@@ -6813,10 +6939,10 @@
 "variant_id": "58437875335503",
 "sku": "5740007843051",
 "barcode": "5740007843051",
-"shopify_qty": 1735,
+"shopify_qty": 1733,
 "unit_cost": 23.5,
 "levels": {
-"Stockgroup": 1735
+"Stockgroup": 1733
 },
 "ean": "5740007843051",
 "components": null
@@ -6831,10 +6957,10 @@
 "variant_id": "58437911150927",
 "sku": "5740007843754",
 "barcode": "5740007843754",
-"shopify_qty": 421,
+"shopify_qty": 417,
 "unit_cost": 35.24,
 "levels": {
-"Stockgroup": 421
+"Stockgroup": 417
 },
 "ean": "5740007843754",
 "components": null
@@ -6849,10 +6975,10 @@
 "variant_id": "58437913084239",
 "sku": "5740007843778",
 "barcode": "5740007843778",
-"shopify_qty": 559,
+"shopify_qty": 557,
 "unit_cost": 35.24,
 "levels": {
-"Stockgroup": 559
+"Stockgroup": 557
 },
 "ean": "5740007843778",
 "components": null
@@ -6867,7 +6993,7 @@
 "variant_id": "58438085738831",
 "sku": null,
 "barcode": null,
-"shopify_qty": 421,
+"shopify_qty": 417,
 "unit_cost": null,
 "levels": {
 "Stockgroup": null
@@ -6885,12 +7011,534 @@
 "variant_id": "58473912140111",
 "sku": "5740007844096",
 "barcode": "5740007844096",
-"shopify_qty": 286,
+"shopify_qty": 280,
 "unit_cost": 76.14,
 "levels": {
-"Stockgroup": 286
+"Stockgroup": 280
 },
 "ean": "5740007844096",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16274669764943",
+"title": "Premium Universalskum – 1000 ml",
+"created_at": "2026-08-14",
+"published_at": "2026-08-21",
+"product_type": "Kjøkkenredskaper",
+"variant_id": "58474307354959",
+"sku": "5740007845840",
+"barcode": "5740007845840",
+"shopify_qty": 735,
+"unit_cost": 40.95,
+"levels": {
+"Stockgroup": 735
+},
+"ean": "5740007845840",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16274669928783",
+"title": "Premium Universalavfetter – 1000 ml",
+"created_at": "2026-08-14",
+"published_at": "2026-08-21",
+"product_type": "Kjøkkenredskaper",
+"variant_id": "58474308075855",
+"sku": "5740007845864",
+"barcode": "5740007845864",
+"shopify_qty": 674,
+"unit_cost": 40.95,
+"levels": {
+"Stockgroup": 674
+},
+"ean": "5740007845864",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16274669994319",
+"title": "Premium Grill- og Ovnsrens – 1000 ml",
+"created_at": "2026-08-14",
+"published_at": "2026-08-21",
+"product_type": "Kjøkkenredskaper",
+"variant_id": "58474308239695",
+"sku": "5740007845888",
+"barcode": "5740007845888",
+"shopify_qty": 50,
+"unit_cost": 40.95,
+"levels": {
+"Stockgroup": 50
+},
+"ean": "5740007845888",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16276628308303",
+"title": "Premium Kjøkkenrengjøring – sett med 3 deler",
+"created_at": "2026-08-16",
+"published_at": "2026-08-21",
+"product_type": "Rengjøring",
+"variant_id": "58488070308175",
+"sku": null,
+"barcode": null,
+"shopify_qty": 50,
+"unit_cost": null,
+"levels": {
+"Stockgroup": null
+},
+"ean": null,
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16288483803471",
+"title": "Bakebollesett med lokk – 3 stk",
+"created_at": "2026-08-24",
+"published_at": "2026-11-24",
+"product_type": "Kjøkkenredskaper",
+"variant_id": "58551211065679",
+"sku": "5740007842610",
+"barcode": "5740007842610",
+"shopify_qty": 217,
+"unit_cost": 93.02,
+"levels": {
+"Stockgroup": 217
+},
+"ean": "5740007842610",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16293373542735",
+"title": "Stavmiksersett 1450 W – 3 deler",
+"created_at": "2026-08-27",
+"published_at": "2026-09-10",
+"product_type": "Kjøkkenmaskiner",
+"variant_id": "58579473695055",
+"sku": "5740007841286",
+"barcode": "5740007841286",
+"shopify_qty": 418,
+"unit_cost": 186.21,
+"levels": {
+"Stockgroup": 418
+},
+"ean": "5740007841286",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16293384323407",
+"title": "Pannebeskytter - 3 stk i 3 størrelser",
+"created_at": "2026-08-27",
+"published_at": "2026-09-10",
+"product_type": "Kjøkkenredskaper",
+"variant_id": "58579628556623",
+"sku": "5740007844430",
+"barcode": "5740007844430",
+"shopify_qty": 1925,
+"unit_cost": 23.34,
+"levels": {
+"Stockgroup": 1925
+},
+"ean": "5740007844430",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16316449063247",
+"title": "San Marzano DOP tomater 400 g – Solania",
+"created_at": "2026-09-09",
+"published_at": "2026-09-09",
+"product_type": "Pizzautstyr",
+"variant_id": "58724167418191",
+"sku": "8032685820040",
+"barcode": "8032685820040",
+"shopify_qty": 326,
+"unit_cost": 17.0,
+"levels": {
+"Stockgroup": 326
+},
+"ean": "8032685820040",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16316467118415",
+"title": "Pizzaovn – med 2 bokser San Marzano DOP på kjøpet",
+"created_at": "2026-09-09",
+"published_at": "2026-09-09",
+"product_type": "",
+"variant_id": "58724331716943",
+"sku": null,
+"barcode": null,
+"shopify_qty": 163,
+"unit_cost": null,
+"levels": {
+"Stockgroup": null
+},
+"ean": null,
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16319478726991",
+"title": "Hevekasse for pizzadeig med lokk - 40x30x9 cm",
+"created_at": "2026-09-10",
+"published_at": "2026-10-26",
+"product_type": "Pizzautstyr",
+"variant_id": "58741979611471",
+"sku": "5740007846489",
+"barcode": "5740007846489",
+"shopify_qty": 615,
+"unit_cost": 69.21,
+"levels": {
+"Stockgroup": 615
+},
+"ean": "5740007846489",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16319482069327",
+"title": "Pizzaskjærer",
+"created_at": "2026-09-10",
+"published_at": "2026-10-26",
+"product_type": "Pizzautstyr",
+"variant_id": "58742007595343",
+"sku": "5740007846465",
+"barcode": "5740007846465",
+"shopify_qty": 168,
+"unit_cost": 23.07,
+"levels": {
+"Stockgroup": 168
+},
+"ean": "5740007846465",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16319487902031",
+"title": "Perforert Pizzaspade i aluminium - 30,5x74 cm",
+"created_at": "2026-09-10",
+"published_at": "2026-10-10",
+"product_type": "Pizzautstyr",
+"variant_id": "58742040592719",
+"sku": "5740007846441",
+"barcode": "5740007846441",
+"shopify_qty": 501,
+"unit_cost": 126.89,
+"levels": {
+"Stockgroup": 501
+},
+"ean": "5740007846441",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16319495078223",
+"title": "Matboks til pizzadeig - 700 ml",
+"created_at": "2026-09-10",
+"published_at": "2026-10-26",
+"product_type": "Pizzautstyr",
+"variant_id": "58742098985295",
+"sku": "5740007847097",
+"barcode": "5740007847097",
+"shopify_qty": 810,
+"unit_cost": 28.84,
+"levels": {
+"Stockgroup": 810
+},
+"ean": "5740007847097",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16319501893967",
+"title": "Pizzaspartel",
+"created_at": "2026-09-10",
+"published_at": "2026-10-26",
+"product_type": "Pizzautstyr",
+"variant_id": "58742128705871",
+"sku": "5740007846502",
+"barcode": "5740007846502",
+"shopify_qty": 703,
+"unit_cost": 34.62,
+"levels": {
+"Stockgroup": 703
+},
+"ean": "5740007846502",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16319525257551",
+"title": "Knivsliper",
+"created_at": "2026-09-10",
+"published_at": "2026-10-07",
+"product_type": "Kjøkkenredskaper",
+"variant_id": "58742303949135",
+"sku": "5740007845703",
+"barcode": "5740007845703",
+"shopify_qty": 74,
+"unit_cost": 115.39,
+"levels": {
+"Stockgroup": 74
+},
+"ean": "5740007845703",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16320157516111",
+"title": "Pro Paninigrill - 2000W",
+"created_at": "2026-09-11",
+"published_at": "2026-10-07",
+"product_type": "Kjøkkenmaskiner",
+"variant_id": "58744891965775",
+"sku": "5740007846267",
+"barcode": "5740007846267",
+"shopify_qty": 240,
+"unit_cost": 403.65,
+"levels": {
+"Stockgroup": 240
+},
+"ean": "5740007846267",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16320161644879",
+"title": "Mirakel stålsvamp – 3-pakning",
+"created_at": "2026-09-11",
+"published_at": "2026-10-20",
+"product_type": "Kjøkkenredskaper",
+"variant_id": "58744897175887",
+"sku": "5740007846724",
+"barcode": "5740007846724",
+"shopify_qty": 878,
+"unit_cost": 11.53,
+"levels": {
+"Stockgroup": 878
+},
+"ean": "5740007846724",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16326434292047",
+"title": "Digital Blender - 1200W",
+"created_at": "2026-09-14",
+"published_at": "2026-10-07",
+"product_type": "Kjøkkenmaskiner",
+"variant_id": "58779113750863",
+"sku": "5740007839757",
+"barcode": "5740007839757",
+"shopify_qty": 0,
+"unit_cost": 316.49,
+"levels": {
+"Stockgroup": 0
+},
+"ean": "5740007839757",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16326444187983",
+"title": "Kjøkkenforkle i bomull",
+"created_at": "2026-09-14",
+"published_at": "2026-10-07",
+"product_type": "Kjøkkenredskaper",
+"variant_id": "58779174863183",
+"sku": "5740007844607",
+"barcode": "5740007844607",
+"shopify_qty": 827,
+"unit_cost": 63.31,
+"levels": {
+"Stockgroup": 827
+},
+"ean": "5740007844607",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16326462603599",
+"title": "Hybrid Slipp-Lett Langpanne XL - 37x32x8cm",
+"created_at": "2026-09-14",
+"published_at": "2026-10-10",
+"product_type": "Hybrid",
+"variant_id": "58779229716815",
+"sku": "5740007844287",
+"barcode": "5740007844287",
+"shopify_qty": 0,
+"unit_cost": 460.57,
+"levels": {
+"Stockgroup": 0
+},
+"ean": "5740007844287",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16326468239695",
+"title": "Skjærefjøl Teak med Saftrille - 45x30x2,5cm",
+"created_at": "2026-09-14",
+"published_at": "2026-10-07",
+"product_type": "Kjøkkenredskaper",
+"variant_id": "58779239481679",
+"sku": "5740007843877",
+"barcode": "5740007843877",
+"shopify_qty": 739,
+"unit_cost": 172.72,
+"levels": {
+"Stockgroup": 739
+},
+"ean": "5740007843877",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16326479970639",
+"title": "Limited Edition Hybrid Slipp-Lett Stekepanne Ø28 - Grønn",
+"created_at": "2026-09-14",
+"published_at": "2026-10-26",
+"product_type": "Hybrid",
+"variant_id": "58779261665615",
+"sku": "5740007846427",
+"barcode": "5740007846427",
+"shopify_qty": 1665,
+"unit_cost": 204.93,
+"levels": {
+"Stockgroup": 1665
+},
+"ean": "5740007846427",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16326480036175",
+"title": "Limited Edition Hybrid Slipp-Lett Stekepanne Ø28 - Hvit",
+"created_at": "2026-09-14",
+"published_at": "2026-10-26",
+"product_type": "Hybrid",
+"variant_id": "58779261731151",
+"sku": "5740007846403",
+"barcode": "5740007846403",
+"shopify_qty": 1967,
+"unit_cost": 204.93,
+"levels": {
+"Stockgroup": 1967
+},
+"ean": "5740007846403",
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16359606092111",
+"title": "Hybrid Plancha – med Premium Kjøkkenredskaper på kjøpet",
+"created_at": "2026-10-01",
+"published_at": "2026-10-01",
+"product_type": "Stekepanne",
+"variant_id": "58972288909647",
+"sku": null,
+"barcode": null,
+"shopify_qty": 1175,
+"unit_cost": 475.36,
+"levels": {
+"Stockgroup": null
+},
+"ean": null,
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16370912002383",
+"title": "Matboks til pizzadeig – 4-pakning",
+"created_at": "2026-10-07",
+"published_at": "2026-10-26",
+"product_type": "Pizzautstyr",
+"variant_id": "59033483444559",
+"sku": null,
+"barcode": null,
+"shopify_qty": 202,
+"unit_cost": null,
+"levels": {
+"Stockgroup": null
+},
+"ean": null,
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16375142580559",
+"title": "Biscotto-pizzastein Ø33 cm – håndlaget i Sorrento",
+"created_at": "2026-10-08",
+"published_at": "2026-10-08",
+"product_type": "Pizzautstyr",
+"variant_id": "59056757342543",
+"sku": "1-pizzasten",
+"barcode": null,
+"shopify_qty": 143,
+"unit_cost": 149.0,
+"levels": {
+"Stockgroup": 143
+},
+"ean": null,
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16449097498959",
+"title": "Pizza Startpakke – Pizzaovn, pizzaspade, pizzaskjærer & 4 × San Marzano",
+"created_at": "2026-11-04",
+"published_at": "2026-11-04",
+"product_type": "Kjøkkenmaskiner",
+"variant_id": "59390676926799",
+"sku": null,
+"barcode": null,
+"shopify_qty": 81,
+"unit_cost": null,
+"levels": {
+"Stockgroup": null
+},
+"ean": null,
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16449097531727",
+"title": "Pizza Ekspertpakke – Pizzaovn, Biscotto-stein, pizzaspade, hevekasse, pizzaskjærer, pizzaspartel & 4 × San Marzano",
+"created_at": "2026-11-04",
+"published_at": "2026-11-04",
+"product_type": "Kjøkkenmaskiner",
+"variant_id": "59390677123407",
+"sku": null,
+"barcode": null,
+"shopify_qty": 81,
+"unit_cost": null,
+"levels": {
+"Stockgroup": null
+},
+"ean": null,
+"components": null
+},
+{
+"brand": "gladkokken",
+"product_id": "16449097630031",
+"title": "12-i-1 Multicooker 3 L + Rustfrie kjøkkenredskaper i stål 6 deler",
+"created_at": "2026-11-04",
+"published_at": "2026-11-04",
+"product_type": "Kjøkkenmaskiner",
+"variant_id": "59390677254479",
+"sku": null,
+"barcode": null,
+"shopify_qty": 36,
+"unit_cost": null,
+"levels": {
+"Stockgroup": null
+},
+"ean": null,
 "components": null
 },
 {
@@ -6903,7 +7551,7 @@
 "variant_id": "56524910035288",
 "sku": "5740007835223",
 "barcode": "5740007835223",
-"shopify_qty": 7042,
+"shopify_qty": 7015,
 "unit_cost": 11.98,
 "levels": {},
 "ean": "5740007835223",
@@ -6919,7 +7567,7 @@
 "variant_id": "56524922913112",
 "sku": "5740007835247",
 "barcode": "5740007835247",
-"shopify_qty": 10988,
+"shopify_qty": 10944,
 "unit_cost": 14.97,
 "levels": {},
 "ean": "5740007835247",
@@ -6935,7 +7583,7 @@
 "variant_id": "56524925370712",
 "sku": "5740007835261",
 "barcode": "5740007835261",
-"shopify_qty": 10846,
+"shopify_qty": 10790,
 "unit_cost": 17.96,
 "levels": {},
 "ean": "5740007835261",
@@ -6951,7 +7599,7 @@
 "variant_id": "56524928418136",
 "sku": "5740007836138",
 "barcode": "5740007836138",
-"shopify_qty": 2068,
+"shopify_qty": 2045,
 "unit_cost": 21.17,
 "levels": {},
 "ean": "5740007836138",
@@ -6967,7 +7615,7 @@
 "variant_id": "56524934644056",
 "sku": "5740007835346",
 "barcode": "5740007835346",
-"shopify_qty": 2231,
+"shopify_qty": 2217,
 "unit_cost": 12.88,
 "levels": {},
 "ean": "5740007835346",
@@ -6983,7 +7631,7 @@
 "variant_id": "56524935889240",
 "sku": "5740007835285",
 "barcode": "5740007835285",
-"shopify_qty": 2123,
+"shopify_qty": 2104,
 "unit_cost": 16.75,
 "levels": {},
 "ean": "5740007835285",
@@ -6999,7 +7647,7 @@
 "variant_id": "56524936282456",
 "sku": "5740007835308",
 "barcode": "5740007835308",
-"shopify_qty": 2385,
+"shopify_qty": 2370,
 "unit_cost": 20.08,
 "levels": {},
 "ean": "5740007835308",
@@ -7015,7 +7663,7 @@
 "variant_id": "56524937298264",
 "sku": "5740007835322",
 "barcode": "5740007835322",
-"shopify_qty": 1522,
+"shopify_qty": 1507,
 "unit_cost": 26.84,
 "levels": {},
 "ean": "5740007835322",
@@ -7031,7 +7679,7 @@
 "variant_id": "56524943327576",
 "sku": "5740007835360",
 "barcode": "5740007835360",
-"shopify_qty": 3452,
+"shopify_qty": 3426,
 "unit_cost": 21.04,
 "levels": {},
 "ean": "5740007835360",
@@ -7047,7 +7695,7 @@
 "variant_id": "56524944539992",
 "sku": "5740007835384",
 "barcode": "5740007835384",
-"shopify_qty": 5141,
+"shopify_qty": 5112,
 "unit_cost": 24.05,
 "levels": {},
 "ean": "5740007835384",
@@ -7063,7 +7711,7 @@
 "variant_id": "56539783299416",
 "sku": "5740007835407",
 "barcode": "5740007835407",
-"shopify_qty": 3723,
+"shopify_qty": 3720,
 "unit_cost": 30.6,
 "levels": {},
 "ean": "5740007835407",
@@ -7079,7 +7727,7 @@
 "variant_id": "56539783496024",
 "sku": "5740007835421",
 "barcode": "5740007835421",
-"shopify_qty": 3277,
+"shopify_qty": 3274,
 "unit_cost": 28.45,
 "levels": {},
 "ean": "5740007835421",
@@ -7095,7 +7743,7 @@
 "variant_id": "56539784675672",
 "sku": "5740007835445",
 "barcode": "5740007835445",
-"shopify_qty": 655,
+"shopify_qty": 644,
 "unit_cost": 21.47,
 "levels": {},
 "ean": "5740007835445",
@@ -7111,7 +7759,7 @@
 "variant_id": "56539785789784",
 "sku": "5740007835469",
 "barcode": "5740007835469",
-"shopify_qty": 574,
+"shopify_qty": 568,
 "unit_cost": 21.47,
 "levels": {},
 "ean": "5740007835469",
@@ -7127,7 +7775,7 @@
 "variant_id": "56539796373848",
 "sku": "5740007835483",
 "barcode": "5740007835483",
-"shopify_qty": 713,
+"shopify_qty": 709,
 "unit_cost": 21.47,
 "levels": {},
 "ean": "5740007835483",
@@ -7143,7 +7791,7 @@
 "variant_id": "56539799683416",
 "sku": "5740007835506",
 "barcode": "5740007835506",
-"shopify_qty": 607,
+"shopify_qty": 603,
 "unit_cost": 13.42,
 "levels": {},
 "ean": "5740007835506",
@@ -7159,7 +7807,7 @@
 "variant_id": "56539804762456",
 "sku": "5740007835520",
 "barcode": "5740007835520",
-"shopify_qty": 677,
+"shopify_qty": 669,
 "unit_cost": 21.47,
 "levels": {},
 "ean": "5740007835520",
@@ -7175,7 +7823,7 @@
 "variant_id": "56539814920536",
 "sku": "5740007835568",
 "barcode": "5740007835568",
-"shopify_qty": 651,
+"shopify_qty": 645,
 "unit_cost": 10.73,
 "levels": {},
 "ean": "5740007835568",
@@ -7191,7 +7839,7 @@
 "variant_id": "56539840282968",
 "sku": "5740007835827",
 "barcode": "5740007835827",
-"shopify_qty": 1990,
+"shopify_qty": 1991,
 "unit_cost": 77.85,
 "levels": {},
 "ean": "5740007835827",
@@ -7207,7 +7855,7 @@
 "variant_id": "56539849556312",
 "sku": "5740007835834",
 "barcode": "5740007835834",
-"shopify_qty": 2836,
+"shopify_qty": 2831,
 "unit_cost": 26.84,
 "levels": {},
 "ean": "5740007835834",
@@ -7223,7 +7871,7 @@
 "variant_id": "56539852407128",
 "sku": "5740007835858",
 "barcode": "5740007835858",
-"shopify_qty": 2507,
+"shopify_qty": 2504,
 "unit_cost": 44.56,
 "levels": {},
 "ean": "5740007835858",
@@ -7239,7 +7887,7 @@
 "variant_id": "56845343555928",
 "sku": null,
 "barcode": null,
-"shopify_qty": 10846,
+"shopify_qty": 10790,
 "unit_cost": 32.98,
 "levels": {},
 "ean": null,
@@ -7255,7 +7903,7 @@
 "variant_id": "56845652296024",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1522,
+"shopify_qty": 1507,
 "unit_cost": 38.77,
 "levels": {},
 "ean": null,
@@ -7271,7 +7919,7 @@
 "variant_id": "56845700563288",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2123,
+"shopify_qty": 2104,
 "unit_cost": 28.7,
 "levels": {},
 "ean": null,
@@ -7287,7 +7935,7 @@
 "variant_id": "56845714227544",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1522,
+"shopify_qty": 1507,
 "unit_cost": 56.34,
 "levels": {},
 "ean": null,
@@ -7303,7 +7951,7 @@
 "variant_id": "56845733036376",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2068,
+"shopify_qty": 2045,
 "unit_cost": 41.98,
 "levels": {},
 "ean": null,
@@ -7319,7 +7967,7 @@
 "variant_id": "56845747552600",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2385,
+"shopify_qty": 2370,
 "unit_cost": 32.02,
 "levels": {},
 "ean": null,
@@ -7335,7 +7983,7 @@
 "variant_id": "56845801357656",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2123,
+"shopify_qty": 2104,
 "unit_cost": 139.54,
 "levels": {},
 "ean": null,
@@ -7351,7 +7999,7 @@
 "variant_id": "56845820920152",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1522,
+"shopify_qty": 1507,
 "unit_cost": 79.79,
 "levels": {},
 "ean": null,
@@ -7367,7 +8015,7 @@
 "variant_id": "56845908509016",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2123,
+"shopify_qty": 2104,
 "unit_cost": 69.72,
 "levels": {},
 "ean": null,
@@ -7383,7 +8031,7 @@
 "variant_id": "56845996163416",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2123,
+"shopify_qty": 2104,
 "unit_cost": 31.7,
 "levels": {},
 "ean": null,
@@ -7399,7 +8047,7 @@
 "variant_id": "56846180614488",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2123,
+"shopify_qty": 2104,
 "unit_cost": 49.59,
 "levels": {},
 "ean": null,
@@ -7415,7 +8063,7 @@
 "variant_id": "56846239727960",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1522,
+"shopify_qty": 1507,
 "unit_cost": 63.52,
 "levels": {},
 "ean": null,
@@ -7431,7 +8079,7 @@
 "variant_id": "56846285799768",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2123,
+"shopify_qty": 2104,
 "unit_cost": 29.56,
 "levels": {},
 "ean": null,
@@ -7447,7 +8095,7 @@
 "variant_id": "56846319026520",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2068,
+"shopify_qty": 2045,
 "unit_cost": 65.96,
 "levels": {},
 "ean": null,
@@ -7463,7 +8111,7 @@
 "variant_id": "56846365360472",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1472,
+"shopify_qty": 1468,
 "unit_cost": 80.0,
 "levels": {},
 "ean": null,
@@ -7479,7 +8127,7 @@
 "variant_id": "56846403436888",
 "sku": null,
 "barcode": null,
-"shopify_qty": 7042,
+"shopify_qty": 7015,
 "unit_cost": 26.98,
 "levels": {},
 "ean": null,
@@ -7495,7 +8143,7 @@
 "variant_id": "56846459699544",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2385,
+"shopify_qty": 2370,
 "unit_cost": 38.02,
 "levels": {},
 "ean": null,
@@ -7511,7 +8159,7 @@
 "variant_id": "56846497251672",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2123,
+"shopify_qty": 2104,
 "unit_cost": 36.74,
 "levels": {},
 "ean": null,
@@ -7527,7 +8175,7 @@
 "variant_id": "56846543421784",
 "sku": null,
 "barcode": null,
-"shopify_qty": 7042,
+"shopify_qty": 7015,
 "unit_cost": 44.97,
 "levels": {},
 "ean": null,
@@ -7543,7 +8191,7 @@
 "variant_id": "56846612300120",
 "sku": null,
 "barcode": null,
-"shopify_qty": 3452,
+"shopify_qty": 3426,
 "unit_cost": 44.98,
 "levels": {},
 "ean": null,
@@ -7559,7 +8207,7 @@
 "variant_id": "56846684979544",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1522,
+"shopify_qty": 1507,
 "unit_cost": 187.31,
 "levels": {},
 "ean": null,
@@ -7591,7 +8239,7 @@
 "variant_id": "57044518142296",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2123,
+"shopify_qty": 2104,
 "unit_cost": 118.54,
 "levels": {},
 "ean": null,
@@ -7607,7 +8255,7 @@
 "variant_id": "57044753187160",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1522,
+"shopify_qty": 1507,
 "unit_cost": 166.31,
 "levels": {},
 "ean": null,
@@ -7735,7 +8383,7 @@
 "variant_id": "57199905243480",
 "sku": "5740007841361",
 "barcode": "5740007841361",
-"shopify_qty": 299,
+"shopify_qty": 3009,
 "unit_cost": 23.01,
 "levels": {},
 "ean": "5740007841361",
@@ -7751,7 +8399,7 @@
 "variant_id": "57230763426136",
 "sku": "5740007837449",
 "barcode": "5740007837449",
-"shopify_qty": 30,
+"shopify_qty": 28,
 "unit_cost": 3.31,
 "levels": {},
 "ean": "5740007837449",
@@ -7767,7 +8415,7 @@
 "variant_id": "57230779613528",
 "sku": "5740007837326",
 "barcode": "5740007837326",
-"shopify_qty": 42,
+"shopify_qty": 39,
 "unit_cost": 3.31,
 "levels": {},
 "ean": "5740007837326",
@@ -7783,7 +8431,7 @@
 "variant_id": "57230782300504",
 "sku": "5740007837425",
 "barcode": "5740007837425",
-"shopify_qty": 0,
+"shopify_qty": -1,
 "unit_cost": 3.31,
 "levels": {},
 "ean": "5740007837425",
@@ -7799,7 +8447,7 @@
 "variant_id": "57230785249624",
 "sku": "5740007837401",
 "barcode": "5740007837401",
-"shopify_qty": 95,
+"shopify_qty": 96,
 "unit_cost": 3.31,
 "levels": {},
 "ean": "5740007837401",
@@ -7815,7 +8463,7 @@
 "variant_id": "57230898037080",
 "sku": "5740007831836",
 "barcode": "5740007831836",
-"shopify_qty": 1472,
+"shopify_qty": 1468,
 "unit_cost": 6.63,
 "levels": {},
 "ean": "5740007831836",
@@ -7831,7 +8479,7 @@
 "variant_id": "57246109106520",
 "sku": "5740007835629",
 "barcode": "5740007835629",
-"shopify_qty": 1552,
+"shopify_qty": 1549,
 "unit_cost": 2.25,
 "levels": {},
 "ean": "5740007835629",
@@ -7847,7 +8495,7 @@
 "variant_id": "57246109434200",
 "sku": "5740007835643",
 "barcode": "5740007835643",
-"shopify_qty": 969,
+"shopify_qty": 962,
 "unit_cost": 2.25,
 "levels": {},
 "ean": "5740007835643",
@@ -7911,7 +8559,7 @@
 "variant_id": "57282980938072",
 "sku": "5740007835902",
 "barcode": "5740007835902",
-"shopify_qty": 279,
+"shopify_qty": 252,
 "unit_cost": 10.73,
 "levels": {},
 "ean": "5740007835902",
@@ -7927,7 +8575,7 @@
 "variant_id": "57410871722328",
 "sku": null,
 "barcode": null,
-"shopify_qty": 0,
+"shopify_qty": -1,
 "unit_cost": 6.62,
 "levels": {},
 "ean": null,
@@ -7943,7 +8591,7 @@
 "variant_id": "57410873229656",
 "sku": null,
 "barcode": null,
-"shopify_qty": 0,
+"shopify_qty": -1,
 "unit_cost": 6.62,
 "levels": {},
 "ean": null,
@@ -7959,7 +8607,7 @@
 "variant_id": "57517224132952",
 "sku": null,
 "barcode": null,
-"shopify_qty": 30,
+"shopify_qty": 28,
 "unit_cost": 21.34,
 "levels": {},
 "ean": null,
@@ -7975,7 +8623,7 @@
 "variant_id": "57517224198488",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2385,
+"shopify_qty": 2370,
 "unit_cost": 38.11,
 "levels": {},
 "ean": null,
@@ -7991,7 +8639,7 @@
 "variant_id": "57532210053464",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2068,
+"shopify_qty": 2045,
 "unit_cost": 39.24,
 "levels": {},
 "ean": null,
@@ -8007,7 +8655,7 @@
 "variant_id": "57544542224728",
 "sku": null,
 "barcode": null,
-"shopify_qty": 3452,
+"shopify_qty": 3426,
 "unit_cost": 39.07,
 "levels": {},
 "ean": null,
@@ -8023,7 +8671,7 @@
 "variant_id": "57544542585176",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2068,
+"shopify_qty": 2045,
 "unit_cost": 63.0,
 "levels": {},
 "ean": null,
@@ -8039,7 +8687,7 @@
 "variant_id": "57544543404376",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1522,
+"shopify_qty": 1507,
 "unit_cost": 84.52,
 "levels": {},
 "ean": null,
@@ -8055,7 +8703,7 @@
 "variant_id": "57544577417560",
 "sku": null,
 "barcode": null,
-"shopify_qty": 30,
+"shopify_qty": 28,
 "unit_cost": 24.35,
 "levels": {},
 "ean": null,
@@ -8071,7 +8719,7 @@
 "variant_id": "57544631026008",
 "sku": null,
 "barcode": null,
-"shopify_qty": 30,
+"shopify_qty": 28,
 "unit_cost": 59.43,
 "levels": {},
 "ean": null,
@@ -8087,7 +8735,7 @@
 "variant_id": "57669325259096",
 "sku": "5740007835780",
 "barcode": "5740007835780",
-"shopify_qty": 1874,
+"shopify_qty": 1872,
 "unit_cost": 53.69,
 "levels": {},
 "ean": "5740007835780",
@@ -8103,7 +8751,7 @@
 "variant_id": "57704661352792",
 "sku": "5740007843112",
 "barcode": "5740007843112",
-"shopify_qty": 971,
+"shopify_qty": 967,
 "unit_cost": 1.61,
 "levels": {},
 "ean": "5740007843112",
@@ -8119,7 +8767,7 @@
 "variant_id": "57709835452760",
 "sku": "5740007835605",
 "barcode": "5740007835605",
-"shopify_qty": 1233,
+"shopify_qty": 1231,
 "unit_cost": 7.52,
 "levels": {},
 "ean": "5740007835605",
@@ -8135,7 +8783,7 @@
 "variant_id": "57710225293656",
 "sku": "5740007835766",
 "barcode": "5740007835766",
-"shopify_qty": 1619,
+"shopify_qty": 1615,
 "unit_cost": 13.42,
 "levels": {},
 "ean": "5740007835766",
@@ -8151,7 +8799,7 @@
 "variant_id": "57762209726808",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1874,
+"shopify_qty": 1872,
 "unit_cost": 71.72,
 "levels": {},
 "ean": null,
@@ -8167,7 +8815,7 @@
 "variant_id": "57762210447704",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1874,
+"shopify_qty": 1872,
 "unit_cost": 86.75,
 "levels": {},
 "ean": null,
@@ -8183,7 +8831,7 @@
 "variant_id": "57762211561816",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1874,
+"shopify_qty": 1872,
 "unit_cost": 77.74,
 "levels": {},
 "ean": null,
@@ -8199,7 +8847,7 @@
 "variant_id": "57762211725656",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1874,
+"shopify_qty": 1872,
 "unit_cost": 80.53,
 "levels": {},
 "ean": null,
@@ -8215,7 +8863,7 @@
 "variant_id": "57762212053336",
 "sku": null,
 "barcode": null,
-"shopify_qty": 651,
+"shopify_qty": 645,
 "unit_cost": 85.36,
 "levels": {},
 "ean": null,
@@ -8231,7 +8879,7 @@
 "variant_id": "57813161869656",
 "sku": null,
 "barcode": null,
-"shopify_qty": 30,
+"shopify_qty": 28,
 "unit_cost": 6.62,
 "levels": {},
 "ean": null,
@@ -8247,7 +8895,7 @@
 "variant_id": "57813199815000",
 "sku": null,
 "barcode": null,
-"shopify_qty": 0,
+"shopify_qty": -1,
 "unit_cost": 9.93,
 "levels": {},
 "ean": null,
@@ -8263,7 +8911,7 @@
 "variant_id": "57813207679320",
 "sku": null,
 "barcode": null,
-"shopify_qty": 0,
+"shopify_qty": -1,
 "unit_cost": 13.24,
 "levels": {},
 "ean": null,
@@ -8279,7 +8927,7 @@
 "variant_id": "57821716447576",
 "sku": "5740007835247+5740007835261",
 "barcode": null,
-"shopify_qty": 10846,
+"shopify_qty": 10790,
 "unit_cost": 33.06,
 "levels": {},
 "ean": null,
@@ -8298,7 +8946,7 @@
 "variant_id": "57822031216984",
 "sku": "5740007835223+5740007835247",
 "barcode": null,
-"shopify_qty": 7042,
+"shopify_qty": 7015,
 "unit_cost": 27.06,
 "levels": {},
 "ean": null,
@@ -8317,7 +8965,7 @@
 "variant_id": "57822033936728",
 "sku": "5740007835261+5740007836138",
 "barcode": null,
-"shopify_qty": 2068,
+"shopify_qty": 2045,
 "unit_cost": 39.28,
 "levels": {},
 "ean": null,
@@ -8336,7 +8984,7 @@
 "variant_id": "57822035837272",
 "sku": "5740007835247+5740007835261+5740007836138",
 "barcode": null,
-"shopify_qty": 2068,
+"shopify_qty": 2045,
 "unit_cost": 54.31,
 "levels": {},
 "ean": null,
@@ -8356,7 +9004,7 @@
 "variant_id": "57931864211800",
 "sku": "5740007841934",
 "barcode": "5740007841934",
-"shopify_qty": 722,
+"shopify_qty": 708,
 "unit_cost": 10.7,
 "levels": {},
 "ean": "5740007841934",
@@ -8388,7 +9036,7 @@
 "variant_id": "57931936923992",
 "sku": "5740007842658",
 "barcode": "5740007842658",
-"shopify_qty": -1,
+"shopify_qty": 0,
 "unit_cost": 11.19,
 "levels": {},
 "ean": "5740007842658",
@@ -8420,7 +9068,7 @@
 "variant_id": "57931938988376",
 "sku": "5740007843099",
 "barcode": "5740007843099",
-"shopify_qty": 1830,
+"shopify_qty": 1820,
 "unit_cost": 2.14,
 "levels": {},
 "ean": "5740007843099",
@@ -8452,7 +9100,7 @@
 "variant_id": "58110808162648",
 "sku": null,
 "barcode": null,
-"shopify_qty": 5141,
+"shopify_qty": 5112,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8468,7 +9116,7 @@
 "variant_id": "58110808195416",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2068,
+"shopify_qty": 2045,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8484,7 +9132,7 @@
 "variant_id": "58110808228184",
 "sku": null,
 "barcode": null,
-"shopify_qty": 2068,
+"shopify_qty": 2045,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8500,7 +9148,7 @@
 "variant_id": "58110808260952",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1472,
+"shopify_qty": 1468,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8516,7 +9164,7 @@
 "variant_id": "58110808293720",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1522,
+"shopify_qty": 1507,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8548,7 +9196,7 @@
 "variant_id": "58420951810392",
 "sku": null,
 "barcode": null,
-"shopify_qty": -1,
+"shopify_qty": 0,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8580,7 +9228,7 @@
 "variant_id": "58420967113048",
 "sku": null,
 "barcode": null,
-"shopify_qty": -1,
+"shopify_qty": 0,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8596,7 +9244,7 @@
 "variant_id": "58439971995992",
 "sku": null,
 "barcode": null,
-"shopify_qty": 299,
+"shopify_qty": 3009,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8612,7 +9260,7 @@
 "variant_id": "58467325509976",
 "sku": "5740007844416",
 "barcode": null,
-"shopify_qty": 2999,
+"shopify_qty": 2983,
 "unit_cost": 1.35,
 "levels": {},
 "ean": "5740007844416",
@@ -8628,7 +9276,7 @@
 "variant_id": "58536224424280",
 "sku": "5740007843655",
 "barcode": null,
-"shopify_qty": 3855,
+"shopify_qty": 3848,
 "unit_cost": 21.48,
 "levels": {},
 "ean": "5740007843655",
@@ -8644,7 +9292,7 @@
 "variant_id": "58536224588120",
 "sku": "5740007843891",
 "barcode": null,
-"shopify_qty": 2471,
+"shopify_qty": 2463,
 "unit_cost": 16.11,
 "levels": {},
 "ean": "5740007843891",
@@ -8660,7 +9308,7 @@
 "variant_id": "58607974613336",
 "sku": "5740007844478",
 "barcode": null,
-"shopify_qty": 1641,
+"shopify_qty": 1638,
 "unit_cost": 18.15,
 "levels": {},
 "ean": "5740007844478",
@@ -8676,7 +9324,7 @@
 "variant_id": "58607981658456",
 "sku": "5740007844492",
 "barcode": null,
-"shopify_qty": 1297,
+"shopify_qty": 1293,
 "unit_cost": 24.16,
 "levels": {},
 "ean": "5740007844492",
@@ -8692,7 +9340,7 @@
 "variant_id": "58608049160536",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1619,
+"shopify_qty": 1615,
 "unit_cost": 44.02,
 "levels": {},
 "ean": null,
@@ -8708,7 +9356,7 @@
 "variant_id": "58682887602520",
 "sku": null,
 "barcode": null,
-"shopify_qty": 279,
+"shopify_qty": 252,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8724,7 +9372,7 @@
 "variant_id": "58784246890840",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1297,
+"shopify_qty": 1293,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8740,7 +9388,7 @@
 "variant_id": "58786116206936",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1641,
+"shopify_qty": 1638,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8756,7 +9404,7 @@
 "variant_id": "58787496001880",
 "sku": null,
 "barcode": null,
-"shopify_qty": 0,
+"shopify_qty": -1,
 "unit_cost": null,
 "levels": {},
 "ean": null,
@@ -8788,7 +9436,7 @@
 "variant_id": "58860373082456",
 "sku": "5740007845680",
 "barcode": "5740007845680",
-"shopify_qty": 492,
+"shopify_qty": 442,
 "unit_cost": 10.74,
 "levels": {},
 "ean": "5740007845680",
@@ -8804,7 +9452,7 @@
 "variant_id": "58860373147992",
 "sku": "5740007846281",
 "barcode": "5740007846281",
-"shopify_qty": 797,
+"shopify_qty": 796,
 "unit_cost": 37.58,
 "levels": {},
 "ean": "5740007846281",
@@ -8820,7 +9468,7 @@
 "variant_id": "58860373213528",
 "sku": "5740007841262",
 "barcode": "5740007841262",
-"shopify_qty": 2888,
+"shopify_qty": 2838,
 "unit_cost": 23.09,
 "levels": {},
 "ean": "5740007841262",
@@ -8836,7 +9484,7 @@
 "variant_id": "58860373442904",
 "sku": "5740007845765",
 "barcode": "5740007845765",
-"shopify_qty": 534,
+"shopify_qty": 530,
 "unit_cost": 13.53,
 "levels": {},
 "ean": "5740007845765",
@@ -8852,7 +9500,7 @@
 "variant_id": "58860373770584",
 "sku": "8721352810452",
 "barcode": "8721352810452",
-"shopify_qty": 1000,
+"shopify_qty": 927,
 "unit_cost": 2.5,
 "levels": {},
 "ean": "8721352810452",
@@ -8900,7 +9548,7 @@
 "variant_id": "58907804434776",
 "sku": null,
 "barcode": null,
-"shopify_qty": 3452,
+"shopify_qty": 3426,
 "unit_cost": 63.05,
 "levels": {},
 "ean": null,
@@ -8916,8 +9564,616 @@
 "variant_id": "58952915648856",
 "sku": null,
 "barcode": null,
+"shopify_qty": -1,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16227453632856",
+"title": "DualFry Fusion 4,5L Lade (Links 1)",
+"created_at": "2026-11-10",
+"published_at": null,
+"product_type": "Reserveonderdelen",
+"variant_id": "59085536919896",
+"sku": "5740007818899",
+"barcode": null,
+"shopify_qty": 311,
+"unit_cost": 7.37,
+"levels": {},
+"ean": "5740007818899",
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16227453665624",
+"title": "DualFry Fusion 4,5L Lade (Rechts 2)",
+"created_at": "2026-11-10",
+"published_at": null,
+"product_type": "Reserveonderdelen",
+"variant_id": "59085536952664",
+"sku": "5740007818875",
+"barcode": "5740007818875",
+"shopify_qty": 313,
+"unit_cost": 7.37,
+"levels": {},
+"ean": "5740007818875",
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16233842311512",
+"title": "DualFry Fusion Airfryer 10,5 Liter + 2 Extra 4,5L Lades",
+"created_at": "2026-11-12",
+"published_at": "2026-11-13",
+"product_type": "",
+"variant_id": "59104316391768",
+"sku": null,
+"barcode": null,
+"shopify_qty": 311,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181087850840",
+"sku": null,
+"barcode": null,
+"shopify_qty": 214,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088276824",
+"sku": null,
+"barcode": null,
+"shopify_qty": 322,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088309592",
+"sku": null,
+"barcode": null,
+"shopify_qty": 322,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088342360",
+"sku": null,
+"barcode": null,
+"shopify_qty": 322,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088375128",
+"sku": null,
+"barcode": null,
+"shopify_qty": 322,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088407896",
+"sku": null,
+"barcode": null,
+"shopify_qty": 284,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088440664",
+"sku": null,
+"barcode": null,
+"shopify_qty": 568,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088244056",
+"sku": null,
+"barcode": null,
+"shopify_qty": 568,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088473432",
+"sku": null,
+"barcode": null,
+"shopify_qty": 322,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088506200",
+"sku": null,
+"barcode": null,
+"shopify_qty": 568,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088538968",
+"sku": null,
+"barcode": null,
+"shopify_qty": 334,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088571736",
+"sku": null,
+"barcode": null,
+"shopify_qty": 644,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088604504",
+"sku": null,
+"barcode": null,
+"shopify_qty": 322,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088637272",
+"sku": null,
+"barcode": null,
+"shopify_qty": 568,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088670040",
+"sku": null,
+"barcode": null,
+"shopify_qty": 644,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088702808",
+"sku": null,
+"barcode": null,
+"shopify_qty": 354,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088735576",
+"sku": null,
+"barcode": null,
+"shopify_qty": 322,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088768344",
+"sku": null,
+"barcode": null,
+"shopify_qty": 284,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088801112",
+"sku": null,
+"barcode": null,
+"shopify_qty": 568,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16254016356696",
+"title": "Kies 3 Damascus-messen",
+"created_at": "2026-11-19",
+"published_at": "2026-11-25",
+"product_type": "",
+"variant_id": "59181088833880",
+"sku": null,
+"barcode": null,
+"shopify_qty": 568,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16282836435288",
+"title": "Damascus Koksmes 20 cm + Messenslijper",
+"created_at": "2026-11-29",
+"published_at": "2026-11-30",
+"product_type": "Messen",
+"variant_id": "59288574525784",
+"sku": null,
+"barcode": null,
+"shopify_qty": 442,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16282836500824",
+"title": "Snijplank van Teakhout + Messenslijper",
+"created_at": "2026-11-29",
+"published_at": "2026-11-30",
+"product_type": "Keukengerei",
+"variant_id": "59288574656856",
+"sku": null,
+"barcode": null,
+"shopify_qty": 442,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16282836566360",
+"title": "Damascus Koksmes 20 cm + Snijplank van Teakhout + Messenslijper",
+"created_at": "2026-11-29",
+"published_at": "2026-11-30",
+"product_type": "Messen",
+"variant_id": "59288574722392",
+"sku": null,
+"barcode": null,
+"shopify_qty": 442,
+"unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16282836599128",
+"title": "Het Grote Messenpakket: 6 Damascus Messen + Messenhouder, Messenslijper en Snijplank",
+"created_at": "2026-11-29",
+"published_at": "2026-11-30",
+"product_type": "Messen",
+"variant_id": "59288574820696",
+"sku": null,
+"barcode": null,
 "shopify_qty": 0,
 "unit_cost": null,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16284097872216",
+"title": "Roestvrijstalen keukengerei 6 stuks + Antislipmat + Dunschiller",
+"created_at": "2026-11-30",
+"published_at": "2026-11-30",
+"product_type": "Keukengerei",
+"variant_id": "59295598739800",
+"sku": null,
+"barcode": null,
+"shopify_qty": 967,
+"unit_cost": 17.28,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16284098691416",
+"title": "Hybride Koekenpan Ø20 + Pannenbeschermers + Keukenpincet",
+"created_at": "2026-11-30",
+"published_at": "2026-11-30",
+"product_type": "Hybride",
+"variant_id": "59295599821144",
+"sku": null,
+"barcode": null,
+"shopify_qty": 962,
+"unit_cost": 15.58,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16284098724184",
+"title": "Elektrische Zout- en Pepermolen + Premium Mandoline",
+"created_at": "2026-11-30",
+"published_at": "2026-11-30",
+"product_type": "Keukengerei",
+"variant_id": "59295599853912",
+"sku": null,
+"barcode": null,
+"shopify_qty": 252,
+"unit_cost": 21.43,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16284098756952",
+"title": "Hybride Koekenpan Ø24 + Glazen deksel Ø24",
+"created_at": "2026-11-30",
+"published_at": "2026-11-30",
+"product_type": "Hybride",
+"variant_id": "59295599886680",
+"sku": null,
+"barcode": null,
+"shopify_qty": -1,
+"unit_cost": 18.28,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16284098789720",
+"title": "Hybride Pannenkoekenpan Ø24 + Hybride Steelpan met Deksel Ø16",
+"created_at": "2026-11-30",
+"published_at": "2026-11-30",
+"product_type": "Hybride",
+"variant_id": "59295599919448",
+"sku": null,
+"barcode": null,
+"shopify_qty": 530,
+"unit_cost": 26.41,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16284098822488",
+"title": "Damascus Schilmes 13 cm + Messenslijper",
+"created_at": "2026-11-30",
+"published_at": "2026-11-30",
+"product_type": "Messen",
+"variant_id": "59295599952216",
+"sku": null,
+"barcode": null,
+"shopify_qty": 442,
+"unit_cost": 24.16,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16284098855256",
+"title": "Mengkomset met Deksels + Deegschraper + Glazen Opbergbakjes",
+"created_at": "2026-11-30",
+"published_at": "2026-11-30",
+"product_type": "Keukengerei",
+"variant_id": "59295600116056",
+"sku": null,
+"barcode": null,
+"shopify_qty": 645,
+"unit_cost": 20.39,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16284098888024",
+"title": "Hybride Koekenpan Ø24 + Hybride Hapjespan met Deksel Ø24",
+"created_at": "2026-11-30",
+"published_at": "2026-11-30",
+"product_type": "Hybride",
+"variant_id": "59295599984984",
+"sku": null,
+"barcode": null,
+"shopify_qty": 3848,
+"unit_cost": 36.45,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16284098920792",
+"title": "Damascus Trancheermes 20 cm + Draadloze Vleesthermometer",
+"created_at": "2026-11-30",
+"published_at": "2026-11-30",
+"product_type": "Messen",
+"variant_id": "59295600017752",
+"sku": null,
+"barcode": null,
+"shopify_qty": 669,
+"unit_cost": 48.31,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16284098953560",
+"title": "Hybride Wok Ø32 + Glazen deksel Ø32 + Roestvrijstalen keukengerei",
+"created_at": "2026-11-30",
+"published_at": "2026-11-30",
+"product_type": "Hybride",
+"variant_id": "59295600050520",
+"sku": null,
+"barcode": null,
+"shopify_qty": 39,
+"unit_cost": 40.89,
+"levels": {},
+"ean": null,
+"components": null
+},
+{
+"brand": "herman",
+"product_id": "16284098986328",
+"title": "Kerstdinerset: Hybride Braadslede + Deksel, Vleesthermometer en Trancheermes",
+"created_at": "2026-11-30",
+"published_at": "2026-11-30",
+"product_type": "Hybride",
+"variant_id": "59295600083288",
+"sku": null,
+"barcode": null,
+"shopify_qty": 669,
+"unit_cost": 101.11,
 "levels": {},
 "ean": null,
 "components": null
@@ -8950,10 +10206,10 @@
 "variant_id": "54804378124630",
 "sku": "5740007840265",
 "barcode": "5740007840265",
-"shopify_qty": 384,
+"shopify_qty": 381,
 "unit_cost": 21.04,
 "levels": {
-"3PL - Finland": 384
+"3PL - Finland": 381
 },
 "ean": "5740007840265",
 "components": null
@@ -8968,10 +10224,10 @@
 "variant_id": "54804378190166",
 "sku": "5740007841781",
 "barcode": "5740007841781",
-"shopify_qty": 182,
+"shopify_qty": 175,
 "unit_cost": 1.43,
 "levels": {
-"3PL - Finland": 182
+"3PL - Finland": 175
 },
 "ean": "5740007841781",
 "components": null
@@ -8986,10 +10242,10 @@
 "variant_id": "54804378222934",
 "sku": "5740007838910",
 "barcode": "5740007838910",
-"shopify_qty": 52,
+"shopify_qty": 50,
 "unit_cost": 21.47,
 "levels": {
-"3PL - Finland": 52
+"3PL - Finland": 50
 },
 "ean": "5740007838910",
 "components": null
@@ -9022,10 +10278,10 @@
 "variant_id": "54804388086102",
 "sku": "5740007838934",
 "barcode": "5740007838934",
-"shopify_qty": 190,
+"shopify_qty": 189,
 "unit_cost": 21.47,
 "levels": {
-"3PL - Finland": 190
+"3PL - Finland": 189
 },
 "ean": "5740007838934",
 "components": null
@@ -9040,10 +10296,10 @@
 "variant_id": "54804388151638",
 "sku": "5740007840326",
 "barcode": "5740007840326",
-"shopify_qty": 2193,
+"shopify_qty": 2191,
 "unit_cost": 28.45,
 "levels": {
-"3PL - Finland": 2193
+"3PL - Finland": 2191
 },
 "ean": "5740007840326",
 "components": null
@@ -9058,10 +10314,10 @@
 "variant_id": "54804388282710",
 "sku": "5740007838996",
 "barcode": "5740007838996",
-"shopify_qty": 91,
+"shopify_qty": 90,
 "unit_cost": 13.42,
 "levels": {
-"3PL - Finland": 91
+"3PL - Finland": 90
 },
 "ean": "5740007838996",
 "components": null
@@ -9130,10 +10386,10 @@
 "variant_id": "54804397490518",
 "sku": "5740007840234",
 "barcode": "5740007840234",
-"shopify_qty": 1065,
+"shopify_qty": 1064,
 "unit_cost": 12.88,
 "levels": {
-"3PL - Finland": 1065
+"3PL - Finland": 1064
 },
 "ean": "5740007840234",
 "components": null
@@ -9148,10 +10404,10 @@
 "variant_id": "54804397523286",
 "sku": "5740007840111",
 "barcode": "5740007840111",
-"shopify_qty": 290,
+"shopify_qty": 284,
 "unit_cost": 12.03,
 "levels": {
-"3PL - Finland": 290
+"3PL - Finland": 284
 },
 "ean": "5740007840111",
 "components": null
@@ -9166,10 +10422,10 @@
 "variant_id": "54804405190998",
 "sku": "5740007842511",
 "barcode": "5740007842511",
-"shopify_qty": 0,
+"shopify_qty": -1,
 "unit_cost": 17.12,
 "levels": {
-"3PL - Finland": 0
+"3PL - Finland": -1
 },
 "ean": "5740007842511",
 "components": null
@@ -9202,10 +10458,10 @@
 "variant_id": "54804405387606",
 "sku": "5740007840081",
 "barcode": "5740007840081",
-"shopify_qty": 399,
+"shopify_qty": 362,
 "unit_cost": 15.03,
 "levels": {
-"3PL - Finland": 399
+"3PL - Finland": 362
 },
 "ean": "5740007840081",
 "components": null
@@ -9238,10 +10494,10 @@
 "variant_id": "54804414497110",
 "sku": "5740007840050",
 "barcode": "5740007840050",
-"shopify_qty": 162,
+"shopify_qty": 109,
 "unit_cost": 18.03,
 "levels": {
-"3PL - Finland": 162
+"3PL - Finland": 109
 },
 "ean": "5740007840050",
 "components": null
@@ -9256,10 +10512,10 @@
 "variant_id": "54804414890326",
 "sku": "5740007840203",
 "barcode": "5740007840203",
-"shopify_qty": 973,
+"shopify_qty": 969,
 "unit_cost": 16.75,
 "levels": {
-"3PL - Finland": 973
+"3PL - Finland": 969
 },
 "ean": "5740007840203",
 "components": null
@@ -9292,10 +10548,10 @@
 "variant_id": "54804415381846",
 "sku": "5740007840029",
 "barcode": "5740007840029",
-"shopify_qty": 1239,
+"shopify_qty": 1237,
 "unit_cost": 21.25,
 "levels": {
-"3PL - Finland": 1239
+"3PL - Finland": 1237
 },
 "ean": "5740007840029",
 "components": null
@@ -9310,10 +10566,10 @@
 "variant_id": "54804435599702",
 "sku": "5740007840173",
 "barcode": "5740007840173",
-"shopify_qty": 940,
+"shopify_qty": 938,
 "unit_cost": 20.08,
 "levels": {
-"3PL - Finland": 940
+"3PL - Finland": 938
 },
 "ean": "5740007840173",
 "components": null
@@ -9328,10 +10584,10 @@
 "variant_id": "54804435632470",
 "sku": "5740007839535",
 "barcode": "5740007839535",
-"shopify_qty": 992,
+"shopify_qty": 990,
 "unit_cost": 26.84,
 "levels": {
-"3PL - Finland": 992
+"3PL - Finland": 990
 },
 "ean": "5740007839535",
 "components": null
@@ -9364,10 +10620,10 @@
 "variant_id": "54804435730774",
 "sku": "5740007840401",
 "barcode": "5740007840401",
-"shopify_qty": 956,
+"shopify_qty": 953,
 "unit_cost": 8.05,
 "levels": {
-"3PL - Finland": 956
+"3PL - Finland": 953
 },
 "ean": "5740007840401",
 "components": null
@@ -9382,10 +10638,10 @@
 "variant_id": "54804435763542",
 "sku": "5740007840296",
 "barcode": "5740007840296",
-"shopify_qty": 202,
+"shopify_qty": 190,
 "unit_cost": 24.05,
 "levels": {
-"3PL - Finland": 202
+"3PL - Finland": 190
 },
 "ean": "5740007840296",
 "components": null
@@ -9400,10 +10656,10 @@
 "variant_id": "54804435796310",
 "sku": "5740007840388",
 "barcode": "5740007840388",
-"shopify_qty": 3422,
+"shopify_qty": 3419,
 "unit_cost": 30.6,
 "levels": {
-"3PL - Finland": 3422
+"3PL - Finland": 3419
 },
 "ean": "5740007840388",
 "components": null
@@ -9418,10 +10674,10 @@
 "variant_id": "54804445430102",
 "sku": "5740007839429",
 "barcode": "5740007839429",
-"shopify_qty": 41,
+"shopify_qty": 35,
 "unit_cost": 10.73,
 "levels": {
-"3PL - Finland": 41
+"3PL - Finland": 35
 },
 "ean": "5740007839429",
 "components": null
@@ -9472,10 +10728,10 @@
 "variant_id": "54940824961366",
 "sku": "5740007839917",
 "barcode": "5740007839917",
-"shopify_qty": 765,
+"shopify_qty": 764,
 "unit_cost": 77.85,
 "levels": {
-"3PL - Finland": 765
+"3PL - Finland": 764
 },
 "ean": "5740007839917",
 "components": null
@@ -9490,10 +10746,10 @@
 "variant_id": "54940824994134",
 "sku": "5740007839634",
 "barcode": "5740007839634",
-"shopify_qty": 22,
+"shopify_qty": 15,
 "unit_cost": 5.83,
 "levels": {
-"3PL - Finland": 22
+"3PL - Finland": 15
 },
 "ean": "5740007839634",
 "components": null
@@ -9526,10 +10782,10 @@
 "variant_id": "54940825092438",
 "sku": "5740007839658",
 "barcode": "5740007839658",
-"shopify_qty": 84,
+"shopify_qty": 82,
 "unit_cost": 11.19,
 "levels": {
-"3PL - Finland": 84
+"3PL - Finland": 82
 },
 "ean": "5740007839658",
 "components": null
@@ -9544,10 +10800,10 @@
 "variant_id": "54940825157974",
 "sku": "5740007843075",
 "barcode": "5740007843075",
-"shopify_qty": 217,
+"shopify_qty": 215,
 "unit_cost": 2.14,
 "levels": {
-"3PL - Finland": 217
+"3PL - Finland": 215
 },
 "ean": "5740007843075",
 "components": null
@@ -9562,10 +10818,10 @@
 "variant_id": "54940825190742",
 "sku": "5740007841880",
 "barcode": "5740007841880",
-"shopify_qty": 74,
+"shopify_qty": 72,
 "unit_cost": 10.7,
 "levels": {
-"3PL - Finland": 74
+"3PL - Finland": 72
 },
 "ean": "5740007841880",
 "components": null
@@ -9580,10 +10836,10 @@
 "variant_id": "54940825813334",
 "sku": "5740007843730",
 "barcode": "5740007843730",
-"shopify_qty": 107,
+"shopify_qty": 106,
 "unit_cost": 3.22,
 "levels": {
-"3PL - Finland": 107
+"3PL - Finland": 106
 },
 "ean": "5740007843730",
 "components": null
@@ -9598,10 +10854,10 @@
 "variant_id": "54940825846102",
 "sku": "5740007843716",
 "barcode": "5740007843716",
-"shopify_qty": 1,
+"shopify_qty": 0,
 "unit_cost": 3.22,
 "levels": {
-"3PL - Finland": 1
+"3PL - Finland": 0
 },
 "ean": "5740007843716",
 "components": null
@@ -9634,10 +10890,10 @@
 "variant_id": "54940825911638",
 "sku": "5740007843969",
 "barcode": "5740007843969",
-"shopify_qty": 238,
+"shopify_qty": 236,
 "unit_cost": 5.37,
 "levels": {
-"3PL - Finland": 238
+"3PL - Finland": 236
 },
 "ean": "5740007843969",
 "components": null
@@ -9670,10 +10926,10 @@
 "variant_id": "54940826009942",
 "sku": "5740007843914",
 "barcode": "5740007843914",
-"shopify_qty": 152,
+"shopify_qty": 149,
 "unit_cost": 16.11,
 "levels": {
-"3PL - Finland": 152
+"3PL - Finland": 149
 },
 "ean": "5740007843914",
 "components": null
@@ -9688,10 +10944,10 @@
 "variant_id": "54940826042710",
 "sku": "5740007841248",
 "barcode": "5740007841248",
-"shopify_qty": 285,
+"shopify_qty": 283,
 "unit_cost": 18.79,
 "levels": {
-"3PL - Finland": 285
+"3PL - Finland": 283
 },
 "ean": "5740007841248",
 "components": null
@@ -9706,10 +10962,10 @@
 "variant_id": "54940826075478",
 "sku": "5740007844393",
 "barcode": "5740007844393",
-"shopify_qty": 1294,
+"shopify_qty": 1287,
 "unit_cost": 2.15,
 "levels": {
-"3PL - Finland": 1294
+"3PL - Finland": 1287
 },
 "ean": "5740007844393",
 "components": null
@@ -9760,10 +11016,10 @@
 "variant_id": "54941995762006",
 "sku": "5740007843112",
 "barcode": "5740007843112",
-"shopify_qty": 425,
+"shopify_qty": 424,
 "unit_cost": 1.61,
 "levels": {
-"3PL - Finland": 425
+"3PL - Finland": 424
 },
 "ean": "5740007843112",
 "components": null
@@ -9886,7 +11142,7 @@
 "variant_id": "54983403340118",
 "sku": null,
 "barcode": null,
-"shopify_qty": 290,
+"shopify_qty": 284,
 "unit_cost": 27.06,
 "levels": {
 "3PL - Finland": null
@@ -9904,7 +11160,7 @@
 "variant_id": "54983521468758",
 "sku": null,
 "barcode": null,
-"shopify_qty": 162,
+"shopify_qty": 109,
 "unit_cost": 33.06,
 "levels": {
 "3PL - Finland": null
@@ -9922,7 +11178,7 @@
 "variant_id": "54983521435990",
 "sku": null,
 "barcode": null,
-"shopify_qty": 162,
+"shopify_qty": 109,
 "unit_cost": 39.28,
 "levels": {
 "3PL - Finland": null
@@ -9940,7 +11196,7 @@
 "variant_id": "54983521403222",
 "sku": null,
 "barcode": null,
-"shopify_qty": 162,
+"shopify_qty": 109,
 "unit_cost": 45.09,
 "levels": {
 "3PL - Finland": null
@@ -9958,7 +11214,7 @@
 "variant_id": "54983521501526",
 "sku": null,
 "barcode": null,
-"shopify_qty": 162,
+"shopify_qty": 109,
 "unit_cost": 54.31,
 "levels": {
 "3PL - Finland": null
@@ -9976,7 +11232,7 @@
 "variant_id": "54983521534294",
 "sku": null,
 "barcode": null,
-"shopify_qty": 162,
+"shopify_qty": 109,
 "unit_cost": 66.34,
 "levels": {
 "3PL - Finland": null
@@ -9994,7 +11250,7 @@
 "variant_id": "54983521567062",
 "sku": null,
 "barcode": null,
-"shopify_qty": 162,
+"shopify_qty": 109,
 "unit_cost": 39.07,
 "levels": {
 "3PL - Finland": null
@@ -10012,7 +11268,7 @@
 "variant_id": "54983521599830",
 "sku": null,
 "barcode": null,
-"shopify_qty": 973,
+"shopify_qty": 969,
 "unit_cost": 29.63,
 "levels": {
 "3PL - Finland": null
@@ -10030,7 +11286,7 @@
 "variant_id": "54983521632598",
 "sku": null,
 "barcode": null,
-"shopify_qty": 940,
+"shopify_qty": 938,
 "unit_cost": 36.83,
 "levels": {
 "3PL - Finland": null
@@ -10048,7 +11304,7 @@
 "variant_id": "54983521665366",
 "sku": null,
 "barcode": null,
-"shopify_qty": 940,
+"shopify_qty": 938,
 "unit_cost": 49.71,
 "levels": {
 "3PL - Finland": null
@@ -10066,7 +11322,7 @@
 "variant_id": "54983521698134",
 "sku": null,
 "barcode": null,
-"shopify_qty": 202,
+"shopify_qty": 190,
 "unit_cost": 45.09,
 "levels": {
 "3PL - Finland": null
@@ -10102,7 +11358,7 @@
 "variant_id": "54983522648406",
 "sku": null,
 "barcode": null,
-"shopify_qty": 399,
+"shopify_qty": 362,
 "unit_cost": 31.78,
 "levels": {
 "3PL - Finland": null
@@ -10120,7 +11376,7 @@
 "variant_id": "54983522615638",
 "sku": null,
 "barcode": null,
-"shopify_qty": 162,
+"shopify_qty": 109,
 "unit_cost": 69.89,
 "levels": {
 "3PL - Finland": null
@@ -10156,7 +11412,7 @@
 "variant_id": "54983522681174",
 "sku": null,
 "barcode": null,
-"shopify_qty": 162,
+"shopify_qty": 109,
 "unit_cost": 48.63,
 "levels": {
 "3PL - Finland": null
@@ -10174,7 +11430,7 @@
 "variant_id": "54983522746710",
 "sku": null,
 "barcode": null,
-"shopify_qty": 162,
+"shopify_qty": 109,
 "unit_cost": 139.89,
 "levels": {
 "3PL - Finland": null
@@ -10192,7 +11448,7 @@
 "variant_id": "54983522877782",
 "sku": null,
 "barcode": null,
-"shopify_qty": 52,
+"shopify_qty": 50,
 "unit_cost": 99.3,
 "levels": {
 "3PL - Finland": null
@@ -10210,7 +11466,7 @@
 "variant_id": "54983525138774",
 "sku": null,
 "barcode": null,
-"shopify_qty": 22,
+"shopify_qty": 15,
 "unit_cost": 27.3,
 "levels": {
 "3PL - Finland": null
@@ -10246,7 +11502,7 @@
 "variant_id": "54983525204310",
 "sku": null,
 "barcode": null,
-"shopify_qty": 238,
+"shopify_qty": 236,
 "unit_cost": 83.22,
 "levels": {
 "3PL - Finland": null
@@ -10318,7 +11574,7 @@
 "variant_id": "54983525400918",
 "sku": null,
 "barcode": null,
-"shopify_qty": 22,
+"shopify_qty": 15,
 "unit_cost": 23.86,
 "levels": {
 "3PL - Finland": null
@@ -10336,10 +11592,10 @@
 "variant_id": "55254327198038",
 "sku": "5740007837401",
 "barcode": "5740007837401",
-"shopify_qty": 0,
+"shopify_qty": 199,
 "unit_cost": 3.75,
 "levels": {
-"3PL - Finland": 0
+"3PL - Finland": 199
 },
 "ean": "5740007837401",
 "components": null
@@ -10390,10 +11646,10 @@
 "variant_id": "55254374777174",
 "sku": "5740007837326",
 "barcode": "5740007837326",
-"shopify_qty": -1,
+"shopify_qty": 203,
 "unit_cost": 5.89,
 "levels": {
-"3PL - Finland": -1
+"3PL - Finland": 203
 },
 "ean": "5740007837326",
 "components": null
@@ -10426,10 +11682,10 @@
 "variant_id": "55254408266070",
 "sku": "5740007831836",
 "barcode": "5740007831836",
-"shopify_qty": 4,
+"shopify_qty": 2,
 "unit_cost": 5.84,
 "levels": {
-"3PL - Finland": 4
+"3PL - Finland": 2
 },
 "ean": "5740007831836",
 "components": null
@@ -10444,7 +11700,7 @@
 "variant_id": "55260337963350",
 "sku": null,
 "barcode": null,
-"shopify_qty": 52,
+"shopify_qty": 50,
 "unit_cost": 36.5,
 "levels": {
 "3PL - Finland": null
@@ -10534,7 +11790,7 @@
 "variant_id": "55260363653462",
 "sku": null,
 "barcode": null,
-"shopify_qty": 992,
+"shopify_qty": 990,
 "unit_cost": 55.29,
 "levels": {
 "3PL - Finland": null
@@ -10552,7 +11808,7 @@
 "variant_id": "55260363718998",
 "sku": null,
 "barcode": null,
-"shopify_qty": 84,
+"shopify_qty": 82,
 "unit_cost": 32.66,
 "levels": {
 "3PL - Finland": null
@@ -10570,7 +11826,7 @@
 "variant_id": "55260364538198",
 "sku": null,
 "barcode": null,
-"shopify_qty": 0,
+"shopify_qty": -1,
 "unit_cost": 52.01,
 "levels": {
 "3PL - Finland": null
@@ -10588,7 +11844,7 @@
 "variant_id": "55260364636502",
 "sku": null,
 "barcode": null,
-"shopify_qty": 1,
+"shopify_qty": 0,
 "unit_cost": 8.69,
 "levels": {
 "3PL - Finland": null
@@ -10624,7 +11880,7 @@
 "variant_id": "55359067488598",
 "sku": null,
 "barcode": null,
-"shopify_qty": 52,
+"shopify_qty": 50,
 "unit_cost": 34.27,
 "levels": {
 "3PL - Finland": null
@@ -10750,7 +12006,7 @@
 "variant_id": "55447136665942",
 "sku": null,
 "barcode": null,
-"shopify_qty": 22,
+"shopify_qty": 15,
 "unit_cost": 138.77,
 "levels": {
 "3PL - Finland": null
@@ -10768,7 +12024,7 @@
 "variant_id": "55513069683030",
 "sku": null,
 "barcode": null,
-"shopify_qty": 0,
+"shopify_qty": 199,
 "unit_cost": 15.78,
 "levels": {
 "3PL - Finland": null
@@ -10822,7 +12078,7 @@
 "variant_id": "55513072697686",
 "sku": null,
 "barcode": null,
-"shopify_qty": -1,
+"shopify_qty": 203,
 "unit_cost": 27.14,
 "levels": {
 "3PL - Finland": null
@@ -10876,7 +12132,7 @@
 "variant_id": "55513072927062",
 "sku": null,
 "barcode": null,
-"shopify_qty": 4,
+"shopify_qty": 2,
 "unit_cost": 34.29,
 "levels": {
 "3PL - Finland": null
@@ -10894,7 +12150,7 @@
 "variant_id": "55513072992598",
 "sku": null,
 "barcode": null,
-"shopify_qty": 4,
+"shopify_qty": 2,
 "unit_cost": 57.9,
 "levels": {
 "3PL - Finland": null
@@ -10930,7 +12186,7 @@
 "variant_id": "56277028962646",
 "sku": null,
 "barcode": null,
-"shopify_qty": 162,
+"shopify_qty": 109,
 "unit_cost": 42.08,
 "levels": {
 "3PL - Finland": null
@@ -10984,7 +12240,7 @@
 "variant_id": "56928731300182",
 "sku": null,
 "barcode": null,
-"shopify_qty": 992,
+"shopify_qty": 990,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11002,7 +12258,7 @@
 "variant_id": "56928739656022",
 "sku": null,
 "barcode": null,
-"shopify_qty": 41,
+"shopify_qty": 35,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11020,7 +12276,7 @@
 "variant_id": "56928742605142",
 "sku": null,
 "barcode": null,
-"shopify_qty": 162,
+"shopify_qty": 109,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11038,7 +12294,7 @@
 "variant_id": "56928743915862",
 "sku": null,
 "barcode": null,
-"shopify_qty": 182,
+"shopify_qty": 175,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11056,7 +12312,7 @@
 "variant_id": "56928749093206",
 "sku": null,
 "barcode": null,
-"shopify_qty": 162,
+"shopify_qty": 109,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11074,7 +12330,7 @@
 "variant_id": "56929871987030",
 "sku": null,
 "barcode": null,
-"shopify_qty": 162,
+"shopify_qty": 109,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11092,7 +12348,7 @@
 "variant_id": "56929876050262",
 "sku": null,
 "barcode": null,
-"shopify_qty": 202,
+"shopify_qty": 190,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11110,7 +12366,7 @@
 "variant_id": "56929882702166",
 "sku": null,
 "barcode": null,
-"shopify_qty": 190,
+"shopify_qty": 189,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11128,7 +12384,7 @@
 "variant_id": "56929887977814",
 "sku": null,
 "barcode": null,
-"shopify_qty": 74,
+"shopify_qty": 72,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
@@ -11146,1303 +12402,11 @@
 "variant_id": "56929891942742",
 "sku": null,
 "barcode": null,
-"shopify_qty": 162,
+"shopify_qty": 109,
 "unit_cost": null,
 "levels": {
 "3PL - Finland": null
 },
-"ean": null,
-"components": null
-},
-{
-"brand": "casper",
-"product_id": "16409127387461",
-"title": "Airfryer Startsættet: Silikonesæt, Silikoneform, 300 Papirforme & Oliedispenser",
-"created_at": "2026-11-24",
-"published_at": "2026-11-30",
-"product_type": "",
-"variant_id": "60378603979077",
-"sku": null,
-"barcode": null,
-"shopify_qty": 108,
-"unit_cost": 106.4,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "casper",
-"product_id": "16409127420229",
-"title": "Køkkenredskabssættet: Premium Køkkenredskaber, Køkkentang & Pandebeskyttere",
-"created_at": "2026-11-24",
-"published_at": "2026-11-30",
-"product_type": "",
-"variant_id": "60378603913541",
-"sku": null,
-"barcode": null,
-"shopify_qty": 382,
-"unit_cost": 76.67,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "casper",
-"product_id": "16409127452997",
-"title": "Knivplejesættet: Knivsliber & Keramisk Strygestål",
-"created_at": "2026-11-24",
-"published_at": "2026-11-30",
-"product_type": "",
-"variant_id": "60378604011845",
-"sku": null,
-"barcode": null,
-"shopify_qty": 282,
-"unit_cost": 140.0,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "casper",
-"product_id": "16409127485765",
-"title": "Hybrid Startsættet: Stegepande Ø24, Køkkentang & Pandebeskyttere",
-"created_at": "2026-11-24",
-"published_at": "2026-11-30",
-"product_type": "",
-"variant_id": "60378604044613",
-"sku": null,
-"barcode": null,
-"shopify_qty": 2723,
-"unit_cost": 138.87,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "casper",
-"product_id": "16409127518533",
-"title": "Hybrid Wok-sættet: Wok Ø28, Køkkentang & Pandebeskyttere",
-"created_at": "2026-11-24",
-"published_at": "2026-11-30",
-"product_type": "",
-"variant_id": "60378604077381",
-"sku": null,
-"barcode": null,
-"shopify_qty": 2084,
-"unit_cost": 186.35,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "casper",
-"product_id": "16409127551301",
-"title": "Pandekagesættet: Hybrid Pandekagepande Ø24 & Premium Køkkenredskaber",
-"created_at": "2026-11-24",
-"published_at": "2026-11-30",
-"product_type": "",
-"variant_id": "60378604110149",
-"sku": null,
-"barcode": null,
-"shopify_qty": 382,
-"unit_cost": 150.77,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "casper",
-"product_id": "16409127584069",
-"title": "Hybrid Stegepande Ø20 & Pandekagepande Ø24",
-"created_at": "2026-11-24",
-"published_at": "2026-11-30",
-"product_type": "",
-"variant_id": "60378604142917",
-"sku": null,
-"barcode": null,
-"shopify_qty": 1081,
-"unit_cost": 190.34,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "casper",
-"product_id": "16409127616837",
-"title": "Hybrid Kasserolle Ø16 & Stegepande Ø20",
-"created_at": "2026-11-24",
-"published_at": "2026-11-30",
-"product_type": "",
-"variant_id": "60378604175685",
-"sku": null,
-"barcode": null,
-"shopify_qty": 1827,
-"unit_cost": 185.85,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "casper",
-"product_id": "16409127649605",
-"title": "Skæresættet: Damaskus Kokkekniv & Teak Skærebræt",
-"created_at": "2026-11-24",
-"published_at": "2026-11-30",
-"product_type": "",
-"variant_id": "60378604208453",
-"sku": null,
-"barcode": null,
-"shopify_qty": 548,
-"unit_cost": 280.5,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16274669764943",
-"title": "Premium Universalskum – 1000 ml",
-"created_at": "2026-08-14",
-"published_at": "2026-08-21",
-"product_type": "Kjøkkenredskaper",
-"variant_id": "58474307354959",
-"sku": "5740007845840",
-"barcode": "5740007845840",
-"shopify_qty": 736,
-"unit_cost": 40.95,
-"levels": {
-"Stockgroup": 736
-},
-"ean": "5740007845840",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16274669928783",
-"title": "Premium Universalavfetter – 1000 ml",
-"created_at": "2026-08-14",
-"published_at": "2026-08-21",
-"product_type": "Kjøkkenredskaper",
-"variant_id": "58474308075855",
-"sku": "5740007845864",
-"barcode": "5740007845864",
-"shopify_qty": 675,
-"unit_cost": 40.95,
-"levels": {
-"Stockgroup": 675
-},
-"ean": "5740007845864",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16274669994319",
-"title": "Premium Grill- og Ovnsrens – 1000 ml",
-"created_at": "2026-08-14",
-"published_at": "2026-08-21",
-"product_type": "Kjøkkenredskaper",
-"variant_id": "58474308239695",
-"sku": "5740007845888",
-"barcode": "5740007845888",
-"shopify_qty": 0,
-"unit_cost": 40.95,
-"levels": {
-"Stockgroup": 0
-},
-"ean": "5740007845888",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16276628308303",
-"title": "Premium Kjøkkenrengjøring – sett med 3 deler",
-"created_at": "2026-08-16",
-"published_at": "2026-08-21",
-"product_type": "Rengjøring",
-"variant_id": "58488070308175",
-"sku": null,
-"barcode": null,
-"shopify_qty": 0,
-"unit_cost": null,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16288483803471",
-"title": "Bakebollesett med lokk – 3 stk",
-"created_at": "2026-08-24",
-"published_at": "2026-11-24",
-"product_type": "Kjøkkenredskaper",
-"variant_id": "58551211065679",
-"sku": "5740007842610",
-"barcode": "5740007842610",
-"shopify_qty": 239,
-"unit_cost": 93.02,
-"levels": {
-"Stockgroup": 239
-},
-"ean": "5740007842610",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16293373542735",
-"title": "Stavmiksersett 1450 W – 3 deler",
-"created_at": "2026-08-27",
-"published_at": "2026-09-10",
-"product_type": "Kjøkkenmaskiner",
-"variant_id": "58579473695055",
-"sku": "5740007841286",
-"barcode": "5740007841286",
-"shopify_qty": 420,
-"unit_cost": 186.21,
-"levels": {
-"Stockgroup": 420
-},
-"ean": "5740007841286",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16293384323407",
-"title": "Pannebeskytter - 3 stk i 3 størrelser",
-"created_at": "2026-08-27",
-"published_at": "2026-09-10",
-"product_type": "Kjøkkenredskaper",
-"variant_id": "58579628556623",
-"sku": "5740007844430",
-"barcode": "5740007844430",
-"shopify_qty": 1970,
-"unit_cost": 23.34,
-"levels": {
-"Stockgroup": 1970
-},
-"ean": "5740007844430",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16316449063247",
-"title": "San Marzano DOP tomater 400 g – Solania",
-"created_at": "2026-09-09",
-"published_at": "2026-09-09",
-"product_type": "Pizzautstyr",
-"variant_id": "58724167418191",
-"sku": "8032685820040",
-"barcode": "8032685820040",
-"shopify_qty": 343,
-"unit_cost": 17.0,
-"levels": {
-"Stockgroup": 343
-},
-"ean": "8032685820040",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16316467118415",
-"title": "Pizzaovn – med 2 bokser San Marzano DOP på kjøpet",
-"created_at": "2026-09-09",
-"published_at": "2026-09-09",
-"product_type": "",
-"variant_id": "58724331716943",
-"sku": null,
-"barcode": null,
-"shopify_qty": 171,
-"unit_cost": null,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16319478726991",
-"title": "Hevekasse for pizzadeig med lokk - 40x30x9 cm",
-"created_at": "2026-09-10",
-"published_at": "2026-10-26",
-"product_type": "Pizzautstyr",
-"variant_id": "58741979611471",
-"sku": "5740007846489",
-"barcode": "5740007846489",
-"shopify_qty": 616,
-"unit_cost": 69.21,
-"levels": {
-"Stockgroup": 616
-},
-"ean": "5740007846489",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16319482069327",
-"title": "Pizzaskjærer",
-"created_at": "2026-09-10",
-"published_at": "2026-10-26",
-"product_type": "Pizzautstyr",
-"variant_id": "58742007595343",
-"sku": "5740007846465",
-"barcode": "5740007846465",
-"shopify_qty": 175,
-"unit_cost": 23.07,
-"levels": {
-"Stockgroup": 175
-},
-"ean": "5740007846465",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16319487902031",
-"title": "Perforert Pizzaspade i aluminium - 30,5x74 cm",
-"created_at": "2026-09-10",
-"published_at": "2026-10-10",
-"product_type": "Pizzautstyr",
-"variant_id": "58742040592719",
-"sku": "5740007846441",
-"barcode": "5740007846441",
-"shopify_qty": 503,
-"unit_cost": 126.89,
-"levels": {
-"Stockgroup": 503
-},
-"ean": "5740007846441",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16319495078223",
-"title": "Matboks til pizzadeig - 700 ml",
-"created_at": "2026-09-10",
-"published_at": "2026-10-26",
-"product_type": "Pizzautstyr",
-"variant_id": "58742098985295",
-"sku": "5740007847097",
-"barcode": "5740007847097",
-"shopify_qty": 844,
-"unit_cost": 28.84,
-"levels": {
-"Stockgroup": 844
-},
-"ean": "5740007847097",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16319501893967",
-"title": "Pizzaspartel",
-"created_at": "2026-09-10",
-"published_at": "2026-10-26",
-"product_type": "Pizzautstyr",
-"variant_id": "58742128705871",
-"sku": "5740007846502",
-"barcode": "5740007846502",
-"shopify_qty": 706,
-"unit_cost": 34.62,
-"levels": {
-"Stockgroup": 706
-},
-"ean": "5740007846502",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16319525257551",
-"title": "Knivsliper",
-"created_at": "2026-09-10",
-"published_at": "2026-10-07",
-"product_type": "Kjøkkenredskaper",
-"variant_id": "58742303949135",
-"sku": "5740007845703",
-"barcode": "5740007845703",
-"shopify_qty": 88,
-"unit_cost": 115.39,
-"levels": {
-"Stockgroup": 88
-},
-"ean": "5740007845703",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16320157516111",
-"title": "Pro Paninigrill - 2000W",
-"created_at": "2026-09-11",
-"published_at": "2026-10-07",
-"product_type": "Kjøkkenmaskiner",
-"variant_id": "58744891965775",
-"sku": "5740007846267",
-"barcode": "5740007846267",
-"shopify_qty": 239,
-"unit_cost": 403.65,
-"levels": {
-"Stockgroup": 239
-},
-"ean": "5740007846267",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16320161644879",
-"title": "Mirakel stålsvamp – 3-pakning",
-"created_at": "2026-09-11",
-"published_at": "2026-10-20",
-"product_type": "Kjøkkenredskaper",
-"variant_id": "58744897175887",
-"sku": "5740007846724",
-"barcode": "5740007846724",
-"shopify_qty": 896,
-"unit_cost": 11.53,
-"levels": {
-"Stockgroup": 896
-},
-"ean": "5740007846724",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16326434292047",
-"title": "Digital Blender - 1200W",
-"created_at": "2026-09-14",
-"published_at": "2026-10-07",
-"product_type": "Kjøkkenmaskiner",
-"variant_id": "58779113750863",
-"sku": "5740007839757",
-"barcode": "5740007839757",
-"shopify_qty": 0,
-"unit_cost": 316.49,
-"levels": {
-"Stockgroup": 0
-},
-"ean": "5740007839757",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16326444187983",
-"title": "Kjøkkenforkle i bomull",
-"created_at": "2026-09-14",
-"published_at": "2026-10-07",
-"product_type": "Kjøkkenredskaper",
-"variant_id": "58779174863183",
-"sku": "5740007844607",
-"barcode": "5740007844607",
-"shopify_qty": 829,
-"unit_cost": 63.31,
-"levels": {
-"Stockgroup": 829
-},
-"ean": "5740007844607",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16326462603599",
-"title": "Hybrid Slipp-Lett Langpanne XL - 37x32x8cm",
-"created_at": "2026-09-14",
-"published_at": "2026-10-10",
-"product_type": "Hybrid",
-"variant_id": "58779229716815",
-"sku": "5740007844287",
-"barcode": "5740007844287",
-"shopify_qty": 0,
-"unit_cost": 460.57,
-"levels": {
-"Stockgroup": 0
-},
-"ean": "5740007844287",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16326468239695",
-"title": "Skjærefjøl Teak med Saftrille - 45x30x2,5cm",
-"created_at": "2026-09-14",
-"published_at": "2026-10-07",
-"product_type": "Kjøkkenredskaper",
-"variant_id": "58779239481679",
-"sku": "5740007843877",
-"barcode": "5740007843877",
-"shopify_qty": 740,
-"unit_cost": 172.72,
-"levels": {
-"Stockgroup": 740
-},
-"ean": "5740007843877",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16326479970639",
-"title": "Limited Edition Hybrid Slipp-Lett Stekepanne Ø28 - Grønn",
-"created_at": "2026-09-14",
-"published_at": "2026-10-26",
-"product_type": "Hybrid",
-"variant_id": "58779261665615",
-"sku": "5740007846427",
-"barcode": "5740007846427",
-"shopify_qty": 1669,
-"unit_cost": 204.93,
-"levels": {
-"Stockgroup": 1669
-},
-"ean": "5740007846427",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16326480036175",
-"title": "Limited Edition Hybrid Slipp-Lett Stekepanne Ø28 - Hvit",
-"created_at": "2026-09-14",
-"published_at": "2026-10-26",
-"product_type": "Hybrid",
-"variant_id": "58779261731151",
-"sku": "5740007846403",
-"barcode": "5740007846403",
-"shopify_qty": 1967,
-"unit_cost": 204.93,
-"levels": {
-"Stockgroup": 1967
-},
-"ean": "5740007846403",
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16359606092111",
-"title": "Hybrid Plancha – med Premium Kjøkkenredskaper på kjøpet",
-"created_at": "2026-10-01",
-"published_at": "2026-10-01",
-"product_type": "Stekepanne",
-"variant_id": "58972288909647",
-"sku": null,
-"barcode": null,
-"shopify_qty": 1194,
-"unit_cost": 475.36,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16370912002383",
-"title": "Matboks til pizzadeig – 4-pakning",
-"created_at": "2026-10-07",
-"published_at": "2026-10-26",
-"product_type": "Pizzautstyr",
-"variant_id": "59033483444559",
-"sku": null,
-"barcode": null,
-"shopify_qty": 211,
-"unit_cost": null,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16375142580559",
-"title": "Biscotto-pizzastein Ø33 cm – håndlaget i Sorrento",
-"created_at": "2026-10-08",
-"published_at": "2026-10-08",
-"product_type": "Pizzautstyr",
-"variant_id": "59056757342543",
-"sku": "1-pizzasten",
-"barcode": null,
-"shopify_qty": 143,
-"unit_cost": 149.0,
-"levels": {
-"Stockgroup": 143
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16449097498959",
-"title": "Pizza Startpakke – Pizzaovn, pizzaspade, pizzaskjærer & 4 × San Marzano",
-"created_at": "2026-11-04",
-"published_at": "2026-11-04",
-"product_type": "Kjøkkenmaskiner",
-"variant_id": "59390676926799",
-"sku": null,
-"barcode": null,
-"shopify_qty": 85,
-"unit_cost": null,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16449097531727",
-"title": "Pizza Ekspertpakke – Pizzaovn, Biscotto-stein, pizzaspade, hevekasse, pizzaskjærer, pizzaspartel & 4 × San Marzano",
-"created_at": "2026-11-04",
-"published_at": "2026-11-04",
-"product_type": "Kjøkkenmaskiner",
-"variant_id": "59390677123407",
-"sku": null,
-"barcode": null,
-"shopify_qty": 85,
-"unit_cost": null,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "gladkokken",
-"product_id": "16449097630031",
-"title": "12-i-1 Multicooker 3 L + Rustfrie kjøkkenredskaper i stål 6 deler",
-"created_at": "2026-11-04",
-"published_at": "2026-11-04",
-"product_type": "Kjøkkenmaskiner",
-"variant_id": "59390677254479",
-"sku": null,
-"barcode": null,
-"shopify_qty": 43,
-"unit_cost": null,
-"levels": {
-"Stockgroup": null
-},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16227453632856",
-"title": "DualFry Fusion 4,5L Lade (Links 1)",
-"created_at": "2026-11-10",
-"published_at": null,
-"product_type": "Reserveonderdelen",
-"variant_id": "59085536919896",
-"sku": "5740007818899",
-"barcode": null,
-"shopify_qty": 312,
-"unit_cost": 7.37,
-"levels": {},
-"ean": "5740007818899",
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16227453665624",
-"title": "DualFry Fusion 4,5L Lade (Rechts 2)",
-"created_at": "2026-11-10",
-"published_at": null,
-"product_type": "Reserveonderdelen",
-"variant_id": "59085536952664",
-"sku": "5740007818875",
-"barcode": "5740007818875",
-"shopify_qty": 312,
-"unit_cost": 7.37,
-"levels": {},
-"ean": "5740007818875",
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16233842311512",
-"title": "DualFry Fusion Airfryer 10,5 Liter + 2 Extra 4,5L Lades",
-"created_at": "2026-11-12",
-"published_at": "2026-11-13",
-"product_type": "",
-"variant_id": "59104316391768",
-"sku": null,
-"barcode": null,
-"shopify_qty": 312,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181087850840",
-"sku": null,
-"barcode": null,
-"shopify_qty": 218,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088276824",
-"sku": null,
-"barcode": null,
-"shopify_qty": 327,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088309592",
-"sku": null,
-"barcode": null,
-"shopify_qty": 327,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088342360",
-"sku": null,
-"barcode": null,
-"shopify_qty": 327,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088375128",
-"sku": null,
-"barcode": null,
-"shopify_qty": 327,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088407896",
-"sku": null,
-"barcode": null,
-"shopify_qty": 287,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088440664",
-"sku": null,
-"barcode": null,
-"shopify_qty": 574,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088244056",
-"sku": null,
-"barcode": null,
-"shopify_qty": 574,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088473432",
-"sku": null,
-"barcode": null,
-"shopify_qty": 327,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088506200",
-"sku": null,
-"barcode": null,
-"shopify_qty": 574,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088538968",
-"sku": null,
-"barcode": null,
-"shopify_qty": 338,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088571736",
-"sku": null,
-"barcode": null,
-"shopify_qty": 655,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088604504",
-"sku": null,
-"barcode": null,
-"shopify_qty": 327,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088637272",
-"sku": null,
-"barcode": null,
-"shopify_qty": 574,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088670040",
-"sku": null,
-"barcode": null,
-"shopify_qty": 655,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088702808",
-"sku": null,
-"barcode": null,
-"shopify_qty": 356,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088735576",
-"sku": null,
-"barcode": null,
-"shopify_qty": 327,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088768344",
-"sku": null,
-"barcode": null,
-"shopify_qty": 287,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088801112",
-"sku": null,
-"barcode": null,
-"shopify_qty": 574,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16254016356696",
-"title": "Kies 3 Damascus-messen",
-"created_at": "2026-11-19",
-"published_at": "2026-11-25",
-"product_type": "",
-"variant_id": "59181088833880",
-"sku": null,
-"barcode": null,
-"shopify_qty": 574,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16282836435288",
-"title": "Damascus Koksmes 20 cm + Messenslijper",
-"created_at": "2026-11-29",
-"published_at": "2026-11-30",
-"product_type": "Messen",
-"variant_id": "59288574525784",
-"sku": null,
-"barcode": null,
-"shopify_qty": 492,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16282836500824",
-"title": "Snijplank van Teakhout + Messenslijper",
-"created_at": "2026-11-29",
-"published_at": "2026-11-30",
-"product_type": "Keukengerei",
-"variant_id": "59288574656856",
-"sku": null,
-"barcode": null,
-"shopify_qty": 492,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16282836566360",
-"title": "Damascus Koksmes 20 cm + Snijplank van Teakhout + Messenslijper",
-"created_at": "2026-11-29",
-"published_at": "2026-11-30",
-"product_type": "Messen",
-"variant_id": "59288574722392",
-"sku": null,
-"barcode": null,
-"shopify_qty": 492,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16282836599128",
-"title": "Het Grote Messenpakket: 6 Damascus Messen + Messenhouder, Messenslijper en Snijplank",
-"created_at": "2026-11-29",
-"published_at": "2026-11-30",
-"product_type": "Messen",
-"variant_id": "59288574820696",
-"sku": null,
-"barcode": null,
-"shopify_qty": 0,
-"unit_cost": null,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16284097872216",
-"title": "Roestvrijstalen keukengerei 6 stuks + Antislipmat + Dunschiller",
-"created_at": "2026-11-30",
-"published_at": "2026-11-30",
-"product_type": "Keukengerei",
-"variant_id": "59295598739800",
-"sku": null,
-"barcode": null,
-"shopify_qty": 971,
-"unit_cost": 17.28,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16284098691416",
-"title": "Hybride Koekenpan Ø20 + Pannenbeschermers + Keukenpincet",
-"created_at": "2026-11-30",
-"published_at": "2026-11-30",
-"product_type": "Hybride",
-"variant_id": "59295599821144",
-"sku": null,
-"barcode": null,
-"shopify_qty": 969,
-"unit_cost": 15.58,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16284098724184",
-"title": "Elektrische Zout- en Pepermolen + Premium Mandoline",
-"created_at": "2026-11-30",
-"published_at": "2026-11-30",
-"product_type": "Keukengerei",
-"variant_id": "59295599853912",
-"sku": null,
-"barcode": null,
-"shopify_qty": 279,
-"unit_cost": 21.43,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16284098756952",
-"title": "Hybride Koekenpan Ø24 + Glazen deksel Ø24",
-"created_at": "2026-11-30",
-"published_at": "2026-11-30",
-"product_type": "Hybride",
-"variant_id": "59295599886680",
-"sku": null,
-"barcode": null,
-"shopify_qty": 0,
-"unit_cost": 18.28,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16284098789720",
-"title": "Hybride Pannenkoekenpan Ø24 + Hybride Steelpan met Deksel Ø16",
-"created_at": "2026-11-30",
-"published_at": "2026-11-30",
-"product_type": "Hybride",
-"variant_id": "59295599919448",
-"sku": null,
-"barcode": null,
-"shopify_qty": 534,
-"unit_cost": 26.41,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16284098822488",
-"title": "Damascus Schilmes 13 cm + Messenslijper",
-"created_at": "2026-11-30",
-"published_at": "2026-11-30",
-"product_type": "Messen",
-"variant_id": "59295599952216",
-"sku": null,
-"barcode": null,
-"shopify_qty": 492,
-"unit_cost": 24.16,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16284098855256",
-"title": "Mengkomset met Deksels + Deegschraper + Glazen Opbergbakjes",
-"created_at": "2026-11-30",
-"published_at": "2026-11-30",
-"product_type": "Keukengerei",
-"variant_id": "59295600116056",
-"sku": null,
-"barcode": null,
-"shopify_qty": 651,
-"unit_cost": 20.39,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16284098888024",
-"title": "Hybride Koekenpan Ø24 + Hybride Hapjespan met Deksel Ø24",
-"created_at": "2026-11-30",
-"published_at": "2026-11-30",
-"product_type": "Hybride",
-"variant_id": "59295599984984",
-"sku": null,
-"barcode": null,
-"shopify_qty": 3855,
-"unit_cost": 36.45,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16284098920792",
-"title": "Damascus Trancheermes 20 cm + Draadloze Vleesthermometer",
-"created_at": "2026-11-30",
-"published_at": "2026-11-30",
-"product_type": "Messen",
-"variant_id": "59295600017752",
-"sku": null,
-"barcode": null,
-"shopify_qty": 677,
-"unit_cost": 48.31,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16284098953560",
-"title": "Hybride Wok Ø32 + Glazen deksel Ø32 + Roestvrijstalen keukengerei",
-"created_at": "2026-11-30",
-"published_at": "2026-11-30",
-"product_type": "Hybride",
-"variant_id": "59295600050520",
-"sku": null,
-"barcode": null,
-"shopify_qty": 42,
-"unit_cost": 40.89,
-"levels": {},
-"ean": null,
-"components": null
-},
-{
-"brand": "herman",
-"product_id": "16284098986328",
-"title": "Kerstdinerset: Hybride Braadslede + Deksel, Vleesthermometer en Trancheermes",
-"created_at": "2026-11-30",
-"published_at": "2026-11-30",
-"product_type": "Hybride",
-"variant_id": "59295600083288",
-"sku": null,
-"barcode": null,
-"shopify_qty": 677,
-"unit_cost": 101.11,
-"levels": {},
 "ean": null,
 "components": null
 }
